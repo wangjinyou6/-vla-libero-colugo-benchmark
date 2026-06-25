@@ -1,0 +1,11 @@
+seed,successes,trials,success_rate,open_loop_steps,max_steps,run_dir
+553091,442,500,0.884,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_01_seed_553091
+533610,438,500,0.876,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_02_seed_533610
+155670,446,500,0.892,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_03_seed_155670
+903185,450,500,0.9,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_04_seed_903185
+543675,438,500,0.876,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_05_seed_543675
+984888,436,500,0.872,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_06_seed_984888
+538167,441,500,0.882,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_07_seed_538167
+971472,451,500,0.902,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_08_seed_971472
+264464,434,500,0.868,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_09_seed_264464
+626000,440,500,0.88,8,,/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_10_seed_626000

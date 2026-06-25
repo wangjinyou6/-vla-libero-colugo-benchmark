@@ -1,0 +1,7 @@
+model,episodes,successes,success_rate
+openvla,500,267,0.534
+openvla-oft,500,67,0.134
+pi0,500,405,0.81
+pi0-fast,500,10,0.02
+pi0.5,500,462,0.924
+univla,500,453,0.906

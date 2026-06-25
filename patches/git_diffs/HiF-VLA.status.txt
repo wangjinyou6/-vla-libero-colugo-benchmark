@@ -1,0 +1,10 @@
+# HiF-VLA
+
+## Remote
+origin	https://github.com/OpenHelix-Team/HiF-VLA.git (fetch)
+origin	https://github.com/OpenHelix-Team/HiF-VLA.git (push)
+
+## HEAD
+a76afc997b1924de619f6d3b288adeeb6c55dade
+
+## Status

@@ -1,0 +1,40 @@
+{
+  "args": {
+    "checkpoint": "/root/autodl-fs/xyx_file/colugo_pretrained/checkpoints/step-020000-epoch-18-loss=0.0713.pt",
+    "stats_path": "/root/autodl-fs/xyx_file/colugo_pretrained/dataset_statistics_libero.json",
+    "unnorm_key": "libero_10_no_noops",
+    "colugo_root": "/root/autodl-tmp/Colugo",
+    "libero_root": "/root/autodl-tmp/LIBERO",
+    "task_suite_name": "libero_10",
+    "num_trials_per_task": 1,
+    "task_ids": "0",
+    "gpus": "0",
+    "output_dir": "/root/autodl-fs/xyx_file/libero_eval/smoke_colugo_libero10_20260527_195752",
+    "local_log_dir": "/root/autodl-fs/xyx_file/libero_eval",
+    "num_steps_wait": 10,
+    "max_steps": null,
+    "env_img_res": 256,
+    "open_loop_steps": 8,
+    "seed": 7,
+    "action_model_type": "DiT-L",
+    "action_dim": 7,
+    "Ta": 16,
+    "use_bf16": false,
+    "save_videos": "none",
+    "load_stagger_seconds": 0.0,
+    "cpu_threads_per_worker": 8,
+    "resume": false,
+    "worker": false,
+    "assignment_file": "",
+    "worker_rank": 0,
+    "gpu_id": ""
+  },
+  "gpus": [
+    "0"
+  ],
+  "num_assignments": 1,
+  "assignments_per_worker": [
+    1
+  ],
+  "started_at": "2026-05-27T19:57:52"
+}

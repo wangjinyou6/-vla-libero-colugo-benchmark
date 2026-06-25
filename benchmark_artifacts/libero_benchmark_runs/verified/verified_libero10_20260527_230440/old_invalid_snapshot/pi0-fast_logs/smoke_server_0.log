@@ -1,0 +1,10 @@
+/root/autodl-tmp/libero_benchmark_runs/envs/openpi_eval_venv/lib/python3.11/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO:root:Loaded FAST tokenizer for action detokenization
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+INFO:root:Creating server (host: autodl-container-saw1l6b25s-12735ccf, ip: 127.0.0.1, port: 18000)
+INFO:websockets.server:server listening on 0.0.0.0:18000
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 35294) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 35294) closed

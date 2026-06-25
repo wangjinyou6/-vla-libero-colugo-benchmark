@@ -1,0 +1,48 @@
+diff --git a/libero/libero/benchmark/__init__.py b/libero/libero/benchmark/__init__.py
+index 2b833d0..fcc8395 100644
+--- a/libero/libero/benchmark/__init__.py
++++ b/libero/libero/benchmark/__init__.py
+@@ -161,7 +161,10 @@ class Benchmark(abc.ABC):
+             self.tasks[i].problem_folder,
+             self.tasks[i].init_states_file,
+         )
+-        init_states = torch.load(init_states_path)
++        try:
++            init_states = torch.load(init_states_path, weights_only=False)
++        except TypeError:
++            init_states = torch.load(init_states_path)
+         return init_states
+ 
+     def set_task_embs(self, task_embs):
+diff --git a/libero/lifelong/evaluate.py b/libero/lifelong/evaluate.py
+index d4db4dd..e6e207f 100644
+--- a/libero/lifelong/evaluate.py
++++ b/libero/lifelong/evaluate.py
+@@ -251,7 +251,10 @@ def main():
+         init_states_path = os.path.join(
+             cfg.init_states_folder, task.problem_folder, task.init_states_file
+         )
+-        init_states = torch.load(init_states_path)
++        try:
++            init_states = torch.load(init_states_path, weights_only=False)
++        except TypeError:
++            init_states = torch.load(init_states_path)
+         indices = np.arange(env_num) % init_states.shape[0]
+         init_states_ = init_states[indices]
+ 
+diff --git a/libero/lifelong/metric.py b/libero/lifelong/metric.py
+index 9777577..e6075a4 100644
+--- a/libero/lifelong/metric.py
++++ b/libero/lifelong/metric.py
+@@ -104,7 +104,10 @@ def evaluate_one_task_success(
+         init_states_path = os.path.join(
+             cfg.init_states_folder, task.problem_folder, task.init_states_file
+         )
+-        init_states = torch.load(init_states_path)
++        try:
++            init_states = torch.load(init_states_path, weights_only=False)
++        except TypeError:
++            init_states = torch.load(init_states_path)
+         num_success = 0
+         for i in range(eval_loop_num):
+             env.reset()

@@ -1,0 +1,12 @@
+# calvin
+
+## Remote
+origin	https://github.com/mees/calvin.git (fetch)
+origin	https://github.com/mees/calvin.git (push)
+
+## HEAD
+fa03f01f19c65920e18cf37398a9ce859274af76
+
+## Status
+ M calvin_models/requirements.txt
+ M install.sh

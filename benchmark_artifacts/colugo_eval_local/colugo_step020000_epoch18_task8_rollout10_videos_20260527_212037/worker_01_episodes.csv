@@ -1,0 +1,6 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+8,Libero,put both moka pots on the stove,1,1,0,530,,18.580,1,1
+8,Libero,put both moka pots on the stove,3,3,0,530,,17.704,1,1
+8,Libero,put both moka pots on the stove,5,5,1,529,,18.161,1,1
+8,Libero,put both moka pots on the stove,7,7,0,530,,17.683,1,1
+8,Libero,put both moka pots on the stove,9,9,0,530,,17.834,1,1

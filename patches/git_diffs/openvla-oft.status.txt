@@ -1,0 +1,11 @@
+# openvla-oft
+
+## Remote
+origin	https://github.com/moojink/openvla-oft.git (fetch)
+origin	https://github.com/moojink/openvla-oft.git (push)
+
+## HEAD
+e4287e94541f459edc4feabc4e181f537cd569a8
+
+## Status
+ M experiments/robot/openvla_utils.py

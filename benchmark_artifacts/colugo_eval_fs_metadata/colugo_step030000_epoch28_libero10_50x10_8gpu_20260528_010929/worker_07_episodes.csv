@@ -1,0 +1,21 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,7,7,1,252,,10.237,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,15,15,1,270,,10.550,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,23,23,1,268,,10.851,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,31,31,1,278,,10.704,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,39,39,1,346,,13.224,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,47,47,1,287,,11.180,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,5,5,1,252,,9.503,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,13,13,1,296,,11.124,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,21,21,1,279,,10.580,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,29,29,1,290,,10.951,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,37,37,1,258,,9.988,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,45,45,1,247,,9.805,7,7
+2,Libero,turn on the stove and put the moka pot on it,3,3,1,276,,9.404,7,7
+2,Libero,turn on the stove and put the moka pot on it,11,11,1,259,,9.007,7,7
+2,Libero,turn on the stove and put the moka pot on it,19,19,1,276,,9.455,7,7
+2,Libero,turn on the stove and put the moka pot on it,27,27,1,251,,8.649,7,7
+2,Libero,turn on the stove and put the moka pot on it,35,35,1,307,,10.310,7,7
+2,Libero,turn on the stove and put the moka pot on it,43,43,1,263,,8.871,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,1,1,1,238,,8.710,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,9,9,0,530,,17.565,7,7

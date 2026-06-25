@@ -1,0 +1,47 @@
+diff --git a/root/autodl-tmp/Colugo/finetune_libero.sh b/root/autodl-tmp/Colugo/finetune_libero.sh
+new file mode 100755
+index 0000000..a05a850
+--- /dev/null
++++ b/root/autodl-tmp/Colugo/finetune_libero.sh
+@@ -0,0 +1,41 @@
++#!/bin/bash
++set -euo pipefail
++
++cd /root/autodl-tmp/Colugo
++
++eval "$(/root/miniconda3/bin/conda shell.bash hook)"
++conda activate colugo
++
++export TF_NUM_INTRAOP_THREADS=12
++export TF_NUM_INTEROP_THREADS=4
++export OMP_NUM_THREADS=12
++export MKL_NUM_THREADS=12
++export OPENBLAS_NUM_THREADS=12
++export NUMEXPR_NUM_THREADS=12
++export MALLOC_ARENA_MAX=2
++
++torchrun --standalone --nnodes 1 --nproc-per-node 8 scripts/train.py \
++  --vla.type prism-dinosiglip-224px+oxe+diffusion \
++  --vla.data_mix libero \
++  --vla.data_pipeline fast \
++  --vla.fast_shuffle_buffer_size 64 \
++  --vla.expected_world_size 8 \
++  --vla.global_batch_size 256 \
++  --vla.per_device_batch_size 32 \
++  --vla.lr_scheduler_type constant \
++  --vla.max_steps 50000 \
++  --vla.learning_rate 1e-4 \
++  --backbone_learning_rate 1e-5 \
++  --data_root_dir /root/autodl-tmp/datasets/modified_libero_rlds \
++  --run_root_dir /root/autodl-tmp/Colugo/run \
++  --pretrained_checkpoint /root/autodl-fs/xyx_file/colugo_pretrained/checkpoints/step-010000-epoch-00-loss=0.2461.pt \
++  --run_id colugo-libero-finetune-50k \
++  --image_aug False \
++  --wandb_project colugo \
++  --wandb_entity yuxiangxu0109-ucas \
++  --save_interval 10000 \
++  --repeated_diffusion_steps 16 \
++  --Ta 16 \
++  --obs_loss_weight 1.0 \
++  --action_model_type DiT-L \
++  --is_resume False

@@ -1,0 +1,11 @@
+# WorldVLA-official
+
+## Remote
+origin	https://github.com/alibaba-damo-academy/WorldVLA.git (fetch)
+origin	https://github.com/alibaba-damo-academy/WorldVLA.git (push)
+
+## HEAD
+e548ccc2977ba4fc06013de18192fa6245e454a4
+
+## Status
+?? ckpts/

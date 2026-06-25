@@ -1,0 +1,535 @@
+/root/autodl-tmp/libero_benchmark_runs/envs/openpi_eval_venv/lib/python3.11/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO:root:Loading model...
+INFO:2026-05-27 05:12:32,984:jax._src.xla_bridge:925: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:jax._src.xla_bridge:Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-05-27 05:12:32,985:jax._src.xla_bridge:925: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:jax._src.xla_bridge:Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at 0x7f48557b1c90>
+INFO:absl:Restoring checkpoint from /root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0][thread=MainThread] No metadata found for any process_index, checkpoint_dir=/root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/params. time elapsed=0.0011298656463623047 seconds. If the checkpoint does not contain jax.Array then it is expected. If checkpoint contains jax.Array then it should lead to an error eventually; if no error is raised then it is a bug.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 757.6 MiB/s (total bytes: 5.4 GiB) (time elapsed: 7 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 7.36 seconds from /root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/params.
+A new version of the following files was downloaded from https://huggingface.co/physical-intelligence/fast:
+- processing_action_tokenizer.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/physical-intelligence/fast:
+- processing_action_tokenizer.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+INFO:root:Norm stats not found in /root/autodl-tmp/openpi/assets/pi0_fast_libero/physical-intelligence/libero, skipping.
+INFO:root:Loaded norm stats from /root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/assets/physical-intelligence/libero
+INFO:root:Creating server (host: autodl-container-saw1l6b25s-12735ccf, ip: 127.0.0.1)
+INFO:websockets.server:server listening on 0.0.0.0:20006
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 58592) opened
+Error decoding tokens: cannot reshape array of size 76 into shape (7)
+Tokens: [217423, 1896, 334, 309, 1632, 449, 378, 271, 356, 268, 242, 777, 1603, 862, 265, 258, 438, 266, 1602, 777, 326, 258, 403, 258, 679]
+Error decoding tokens: cannot reshape array of size 99 into shape (7)
+Tokens: [309, 415, 289, 518, 389, 308, 424, 549, 291, 278, 310, 356, 1261, 413, 261, 777, 256]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [35253, 748, 424, 1536, 425, 402, 974, 355, 290, 693, 273, 395, 392, 499]
+Error decoding tokens: cannot reshape array of size 74 into shape (7)
+Tokens: [1502, 308, 391, 363, 294, 369, 335, 976, 290, 1469, 310, 257, 335, 777, 334, 279, 1506, 266, 288, 637, 258, 438, 777, 1698, 286]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [344, 1447, 369, 389, 373, 429, 300, 543, 279, 259, 440, 953, 416, 953, 395, 276]
+Error decoding tokens: cannot reshape array of size 86 into shape (7)
+Tokens: [372, 271, 339, 371, 414, 324, 45803, 1367, 315]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [371, 319, 424, 335, 1494, 710, 558, 282, 258, 417, 700, 274, 1213, 355, 499]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [429, 1179, 314, 273, 425, 289, 273, 693, 413, 413, 413, 396]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [363, 303, 424, 335, 300, 309, 278, 340, 289, 636, 392, 290, 355, 416, 273, 416, 315]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [404, 1659, 273, 611, 444, 282, 268, 104, 265, 273, 268, 103, 278, 1931, 777, 294, 777, 289, 258, 679, 2022, 413]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [238341, 22285, 748, 317, 424, 424, 283, 430, 360, 324, 279, 619, 416, 456, 416, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [309, 455, 472, 85952, 424, 429, 666, 283, 278, 380, 279, 926, 395, 416, 416, 416, 689]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [369, 209113, 1940, 295, 404, 429, 359, 317, 300, 274, 257, 883, 324, 407, 280, 392, 272, 392, 1711, 395, 515, 288]
+Error decoding tokens: cannot reshape array of size 95 into shape (7)
+Tokens: [291, 1947, 998, 341, 404, 429, 303, 364, 282, 524, 437, 430, 278, 310, 290, 355, 277, 395, 530, 307]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [118900, 1367, 258, 256]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [118900, 1367, 258, 256]
+Error decoding tokens: cannot reshape array of size 76 into shape (7)
+Tokens: [490, 282, 351, 303, 391, 429, 334, 558, 268, 247, 399, 837, 400, 266, 535, 1034, 268, 106, 340, 428, 303, 777, 303, 777, 295, 777, 298, 777, 302]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [405, 1037, 424, 266, 2006, 290, 291, 424, 266, 356, 279, 425, 279, 521, 279, 521, 413, 355, 619, 428, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [369, 117166, 969, 748, 290, 880, 405, 353, 693, 273, 268, 246, 288, 437, 1879, 1926]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [35253, 748, 344, 334, 341, 309, 1964, 290, 378, 265, 292, 268, 242, 1227, 589, 274, 1858, 316, 1506, 278, 589, 297, 693, 279, 875, 278, 862]
+Error decoding tokens: cannot reshape array of size 93 into shape (7)
+Tokens: [35253, 1947, 302, 421, 424, 424, 341, 291, 1310, 290, 488, 258, 972, 355, 413, 416, 416, 413, 273, 428, 256]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [378, 1367, 258, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [378, 2010, 314, 319, 429, 303, 754, 449, 273, 258, 611, 266, 258, 610, 288, 485, 777, 295, 1926, 777, 291]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [371, 378, 49810, 334, 319, 319, 429, 322, 322, 458, 274, 558, 278, 353, 360, 279, 951, 953, 953, 416, 288]
+Error decoding tokens: cannot reshape array of size 19 into shape (7)
+Tokens: [405, 1883, 52773, 965, 256]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [58735, 319, 335, 1827, 364, 295, 359, 313, 389, 266, 382, 268, 247, 324, 258, 295, 505, 1931, 296, 259, 1169, 777, 394, 1602, 258, 682]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [369, 334, 334, 612, 748, 424, 1496, 290, 521, 272, 297, 287, 301, 279, 345, 395, 296, 355, 416, 416, 413, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [421, 1914, 429, 317, 309, 783, 293, 403, 528, 278, 293, 333, 258, 516, 258, 516, 700, 274, 360, 515, 288]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [389, 652, 588, 748, 424, 280, 437, 420, 274, 466, 258, 420, 700, 274, 355, 416, 416, 413, 413, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [322, 439, 1335, 308, 335, 369, 328, 1819, 351, 271, 794, 257, 335, 358, 290, 2019, 278, 875, 272, 297, 1213, 589, 279, 1169, 265, 273, 862, 2044]
+Error decoding tokens: cannot reshape array of size 95 into shape (7)
+Tokens: [256, 1038, 319, 344, 391, 359, 369, 265, 309, 1469, 274, 351, 266, 805, 268, 242, 283, 297, 268, 104, 265, 258, 358, 278, 258, 420, 589, 301, 258, 291, 278, 862, 420, 593]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [377, 572, 40486, 357, 372, 400, 424, 303, 303, 999, 301, 358, 390, 278, 293, 417, 287, 301, 258, 505, 392, 395, 276]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [377, 572, 32877, 372, 370, 424, 303, 314, 308, 451, 438, 394, 258, 563, 277, 258, 354, 392, 296, 636, 392, 416, 945]
+Error decoding tokens: cannot reshape array of size 95 into shape (7)
+Tokens: [328, 1947, 377, 369, 1007, 302, 1366, 1572, 257, 389, 300, 417, 2002, 444, 297, 257, 642, 258, 485, 277, 324, 695, 258, 291, 273, 1194, 274, 1194, 273, 1906]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [357, 40486, 295, 256, 469, 450, 424, 1495, 1015, 273, 718, 295, 657, 362, 258, 358, 274, 392, 395, 274, 729, 416, 288]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [319, 344, 334, 578, 965, 1481, 1481, 689]
+Error decoding tokens: cannot reshape array of size 97 into shape (7)
+Tokens: [309, 2040, 429, 371, 372, 300, 424, 321, 335, 430, 274, 316, 327, 589, 430, 360, 290, 834, 392, 1116, 416, 258, 256]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [294, 309, 1355, 371, 450, 302, 362, 268, 121, 149825, 257, 1317, 289, 345, 1145, 296, 287, 299, 296, 259, 1155, 2022, 2044, 258, 682]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [369, 1367, 257]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [294, 1896, 748, 280, 278, 389, 321, 442, 313, 303, 279, 1506, 290, 258, 299, 316, 428, 289, 777, 390, 1646, 258, 682]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [496, 389, 304, 29510, 748, 302, 286, 405, 453, 273, 677, 258, 988, 530, 258, 294, 1879, 1926]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [378, 376, 371, 578, 965, 1261, 1261, 1261, 1261, 315]
+Error decoding tokens: cannot reshape array of size 40 into shape (7)
+Tokens: [319, 427, 319, 722, 965, 700, 301, 395, 258, 420, 274, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [266, 1896, 424, 348, 272, 300, 753, 1679, 382, 862, 292, 258, 516, 700, 274, 1261, 355, 413, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [309, 26483, 1099, 299, 369, 300, 334, 897, 292, 351, 266, 721, 335, 777, 1134, 258, 358, 274, 933, 1194, 273, 258, 291, 274, 1858, 290, 1193]
+Error decoding tokens: cannot reshape array of size 89 into shape (7)
+Tokens: [35253, 21731, 21775, 294, 334, 302, 497, 193339, 1777, 273, 360, 601, 258, 505, 355, 432, 288]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [328, 572, 24770, 334, 317, 424, 303, 1215, 854, 358, 294, 767, 257, 431, 279, 353, 274, 287, 413, 273, 636, 416, 288]
+Error decoding tokens: cannot reshape array of size 78 into shape (7)
+Tokens: [2005, 550]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [319, 34296, 652, 324, 1632, 1636, 296, 405, 266, 754, 449, 407, 268, 246, 340, 1213, 1498, 274, 953, 258, 291, 1926]
+Error decoding tokens: cannot reshape array of size 96 into shape (7)
+Tokens: [303, 1417, 1352, 317, 424, 314, 1827, 316, 293, 524, 287, 382, 732, 296, 360, 530, 413, 456, 258, 256]
+Error decoding tokens: cannot reshape array of size 113 into shape (7)
+Tokens: [308, 1417, 291, 103727, 334, 364, 271, 309, 1001, 291, 379, 293, 2006, 301, 258, 303, 290, 286, 303, 451, 278, 294, 279, 589, 265, 601, 408]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [748, 363, 420, 405, 326, 302, 290, 611, 1092, 1909, 266, 292, 1909, 278, 428, 289, 279, 589, 279, 593, 279, 875]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [271, 1896, 748, 280, 268, 123, 294, 1683, 904, 297, 1506, 265, 274, 1909, 265, 274, 428, 289, 2022, 2044, 258, 682]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [309, 43287, 474, 450, 423, 450, 429, 369, 303, 301, 593, 358, 258, 570, 1193, 274, 636, 392, 274, 360, 416, 413, 777]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [459, 489, 317, 518, 530, 271, 1919, 286, 417, 360, 261, 257]
+Error decoding tokens: cannot reshape array of size 53 into shape (7)
+Tokens: [400, 1665, 853, 777]
+Error decoding tokens: cannot reshape array of size 149 into shape (7)
+Tokens: [309, 1039, 853, 273, 258]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [322, 33308, 489, 179246, 429, 429, 348, 1170, 451, 311, 440, 278, 310, 449, 582, 395, 530, 307]
+Error decoding tokens: cannot reshape array of size 45 into shape (7)
+Tokens: [238341, 22285, 21775, 319, 965, 827]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [377, 557, 159229, 370, 400, 418, 429, 282, 882, 297, 362, 382, 1380, 380, 729, 953, 953, 307]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [317, 363, 391, 265, 429, 266, 309, 382, 274, 345, 931, 456, 413, 307]
+Error decoding tokens: cannot reshape array of size 54 into shape (7)
+Tokens: [46063, 965, 261, 1608]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [133000, 1896, 424, 266, 544, 296, 278, 416, 619, 413, 396]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [58735, 391, 398, 291, 317, 400, 280, 770, 290, 378, 265, 420, 257, 334, 286, 500, 297, 258, 458, 258, 438, 2044, 931, 777, 460, 258, 356]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [299, 118441, 748, 429, 265, 413, 413, 261, 260]
+Error decoding tokens: cannot reshape array of size 76 into shape (7)
+Tokens: [314, 2010, 369, 389, 266, 311, 273, 611, 280, 293, 268, 247, 777, 952, 258, 486, 777, 294, 777, 291, 258, 679, 2044, 413]
+Error decoding tokens: cannot reshape array of size 60 into shape (7)
+Tokens: [309, 33727, 748, 429, 265, 1200, 471, 315]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [317, 42523, 827]
+Error decoding tokens: Decoded DCT coefficients have shape (13, 7), expected (10, 7)
+Tokens: [282, 61211, 1947, 1745, 424, 331, 827]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [404, 405, 328, 456, 1261, 355, 413, 499]
+Error decoding tokens: cannot reshape array of size 62 into shape (7)
+Tokens: [304, 994, 1914, 261, 1447]
+Error decoding tokens: Decoded DCT coefficients have shape (5, 7), expected (10, 7)
+Tokens: [393, 473, 348, 447, 827]
+Error decoding tokens: cannot reshape array of size 54 into shape (7)
+Tokens: [335, 370, 422, 722, 748, 680, 2008, 2008, 1546, 479, 417, 345, 290, 257, 256]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [335, 400, 304, 588, 393, 263, 226, 1087, 396]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [317, 412, 291, 635, 317, 263, 226, 1087, 396]
+Error decoding tokens: cannot reshape array of size 92 into shape (7)
+Tokens: [304, 364, 280, 1050, 368, 222, 429, 261, 827]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [472, 1044, 304, 625, 429, 341, 599, 278, 485, 690, 278, 395, 1502, 261, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [372, 266, 304, 690, 510, 278, 982, 375, 278, 483, 258, 1795, 700, 274, 360, 416, 416, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [1495, 322, 576, 429, 1905, 291, 449, 403, 297, 1245, 700, 297, 360, 1128, 392, 530, 288]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [280, 427, 370, 2044, 278, 293, 401, 1213, 360, 413, 416, 413, 945]
+Error decoding tokens: cannot reshape array of size 62 into shape (7)
+Tokens: [272, 421, 370, 2044, 278, 748, 273, 362, 733, 636, 729, 392, 276]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [468, 291, 450, 29510, 748, 776, 278, 423, 265, 822, 287, 268, 105, 274, 259, 1506, 1926, 1879]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [302, 335, 282, 418, 265, 335, 424, 847, 304, 896, 292, 525, 677, 483, 274, 619, 261, 256]
+Error decoding tokens: cannot reshape array of size 36 into shape (7)
+Tokens: [359, 450, 404, 393, 321, 52773, 827]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [1200, 400, 271, 439, 424, 311, 300, 274, 258, 326, 531, 530, 261]
+Error decoding tokens: cannot reshape array of size 1061 into shape (7)
+Tokens: [265, 302, 303, 473, 389, 694, 424, 596, 304, 279, 1372, 360, 395, 296, 261, 777, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [266, 769, 328, 52423, 424, 673, 988, 297, 702, 582, 456, 261, 256]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [300, 443, 322, 664, 663, 429, 396]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [400, 455, 404, 1447, 512, 429, 289, 309, 1601, 1464, 296, 1193, 273, 731, 416, 416, 416, 689]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [299, 455, 370, 1044, 748, 978, 1396, 403, 948, 292, 355, 279, 392, 1139, 392, 413, 945]
+Error decoding tokens: cannot reshape array of size 54 into shape (7)
+Tokens: [339, 302, 373, 1213, 1200, 256, 424, 266, 265, 521, 279, 258, 1804, 258]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [439, 422, 459, 616, 2010, 302, 914, 279, 282, 290, 286, 430, 819, 360, 515, 266, 811, 428, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [319, 502, 46203, 424, 266, 429, 303, 314, 999, 301, 403, 303, 516, 924, 777, 327, 395, 395, 274, 395, 689]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [572, 321, 93548, 748, 1788, 553, 301, 418, 289, 449, 296, 1233, 488, 1957, 258, 485, 327, 392, 258, 1471, 1646, 2022, 258, 679]
+Error decoding tokens: cannot reshape array of size 31 into shape (7)
+Tokens: [827]
+Error decoding tokens: cannot reshape array of size 78 into shape (7)
+Tokens: [404, 409, 322, 594, 429, 277, 324, 375, 362, 702, 353, 286, 353, 286, 353, 1872, 413, 413, 288]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [304, 429, 423, 578, 456, 693, 1139, 481, 689]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [439, 339, 364, 1820, 308, 429, 728, 307]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [452, 1055, 328, 283, 429, 294, 1639, 315]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [393, 168158, 421, 302, 335, 429, 300, 357, 440, 290, 552, 273, 407, 290, 395, 413, 456, 471, 258, 256]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [371, 429, 384, 282, 317, 278, 775, 300, 755, 340, 334, 295, 333, 268, 247, 1246, 268, 104, 742, 1169, 290, 1858, 290, 259, 480, 258, 356]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [322, 321, 344, 298, 429, 1099, 1078, 293, 313, 360, 953, 413, 416, 413, 689]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [319, 1037, 424, 300, 357, 280, 353, 438, 283, 458, 290, 259, 516, 258, 420, 953, 395, 413, 395, 274, 258]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [344, 1037, 424, 300, 334, 280, 278, 403, 295, 382, 290, 259, 742, 953, 360, 499]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [398, 981, 376, 57709, 429, 1335, 583, 875, 280, 324, 693, 416, 395, 1128, 416, 689]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [523, 437, 424, 424, 821, 429, 298, 1008, 258, 511, 286, 1139, 274, 425, 274, 395, 416, 689]
+Error decoding tokens: cannot reshape array of size 76 into shape (7)
+Tokens: [294, 2040, 853, 471, 689]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [229046, 289, 357, 369, 378, 429, 309, 394, 258, 295, 755, 258, 324, 844, 297, 700, 951, 274, 360, 416, 945]
+Error decoding tokens: cannot reshape array of size 53 into shape (7)
+Tokens: [157182, 1896, 853, 416, 413, 945]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [391, 2010, 357, 317, 424, 295, 1801, 258, 295, 297, 258, 801, 700, 296, 650, 811, 392, 515, 288]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [389, 1221, 678, 96358, 429, 1494, 390, 293, 358, 289, 274, 287, 951, 290, 636, 811, 307]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [294, 308, 404, 629, 748, 424, 266, 294, 460, 273, 310, 563, 278, 554, 274, 287, 837, 480, 395, 274, 360, 413, 777, 326, 258, 256]
+Error decoding tokens: cannot reshape array of size 102 into shape (7)
+Tokens: [339, 1480, 566, 564, 452, 424, 1277, 783, 274, 438, 313, 457, 333, 360, 290, 953, 360, 499]
+Error decoding tokens: cannot reshape array of size 65 into shape (7)
+Tokens: [462, 364, 328, 2021, 304, 429, 291, 86296, 1053, 1269, 360, 396]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [118900, 748, 429, 429, 265, 563, 710, 274, 326, 278, 313, 811, 395, 261, 257]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [405, 1914, 429, 321, 295, 382, 290, 438, 272, 1550, 311, 333, 278, 558, 953, 953, 953, 395, 416, 777]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [427, 1960, 389, 414, 364, 424, 265, 416, 413, 416, 413, 261, 257]
+Error decoding tokens: cannot reshape array of size 76 into shape (7)
+Tokens: [424, 2010, 389, 450, 424, 266, 1341, 2011, 850, 286, 729, 395, 416, 274, 360, 276]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [363, 1367, 257]
+Error decoding tokens: cannot reshape array of size 25 into shape (7)
+Tokens: [299, 523, 321, 404, 300, 503, 429, 402, 316, 408, 1608]
+Error decoding tokens: cannot reshape array of size 1 into shape (7)
+Tokens: [445, 21710]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [334, 1896, 429, 303, 334, 282, 340, 304, 399, 286, 304, 777, 847, 258, 486, 777, 295, 777, 291, 258, 682, 2044, 416]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [411, 122881, 377, 389, 294, 335, 282, 847, 257, 418, 277, 310, 268, 247, 316, 1498, 272, 258, 485, 265, 288, 291, 2044, 2022, 258, 679]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [472, 136516, 1200, 853, 471, 945]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [377, 1040, 371, 424, 271, 319, 302, 340, 486, 301, 258, 505, 700, 301, 413, 360, 499]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [1819, 256, 424, 341, 277, 407, 1635, 258, 1011, 286, 602, 258, 525, 258, 558, 392, 416, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [494, 33308, 303, 314, 389, 429, 348, 321, 290, 1498, 283, 1185, 358, 333, 258, 375, 395, 272, 392, 515, 689]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [496, 502, 280, 363, 328, 421, 429, 265, 301, 748, 767, 301, 290, 1037, 360, 413, 416, 276]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [298, 1841, 369, 376, 271, 424, 300, 544, 278, 1139, 293, 442, 360, 416, 416, 274, 396]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [317, 418, 277, 321, 389, 309, 718, 265, 2002, 516, 268, 247, 742, 268, 248, 265, 273, 1909, 777, 295, 777, 291, 258, 682, 2044, 416]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [445, 371, 427, 450, 334, 372, 1127, 362, 378, 303, 751, 268, 242, 265, 1602, 807, 862, 274, 258, 295, 278, 589, 266, 258, 525, 258, 358, 326, 1858]
+Error decoding tokens: cannot reshape array of size 81 into shape (7)
+Tokens: [319, 1207, 1983, 315, 807, 278, 389, 777, 303, 279, 1506, 265, 258, 358, 777, 295, 777, 294, 931]
+Error decoding tokens: cannot reshape array of size 24 into shape (7)
+Tokens: [335, 294, 474, 497, 965, 1253, 257, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [1819, 378, 424, 303, 317, 302, 506, 389, 265, 310, 268, 247, 777, 295, 273, 258, 298, 274, 259, 1169, 273, 1194, 274, 1194, 274, 1906]
+Error decoding tokens: cannot reshape array of size 78 into shape (7)
+Tokens: [308, 1708, 594, 424, 283, 982, 345, 488, 1261, 355, 1706, 416, 416, 315]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [371, 357, 93548, 1896, 844, 399, 258, 401, 844, 1711, 395, 416, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [1242, 56332, 256, 424, 424, 297, 299, 279, 425, 729, 1139, 953, 392, 416, 689]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [400, 302, 450, 462, 46728, 424, 482, 280, 1194, 310, 700, 293, 693, 273, 1261, 1213, 360, 276]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [302, 334, 314, 693, 297, 258, 458, 291, 1213, 951, 360, 619, 360, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [450, 303, 429, 45468, 319, 429, 309, 713, 278, 485, 397, 700, 333, 933, 395, 395, 413, 276]
+Error decoding tokens: cannot reshape array of size 62 into shape (7)
+Tokens: [422, 271, 373, 625, 840, 331, 550]
+Error decoding tokens: Decoded DCT coefficients have shape (5, 7), expected (10, 7)
+Tokens: [439, 328, 373, 678, 827]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [303, 344, 282, 351, 339, 1383, 945]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [489, 1037, 424, 266, 665, 340, 311, 525, 273, 407, 700, 416, 273, 1269, 413, 315]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [364, 295, 459, 624, 471, 550]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [378, 319, 1447, 317, 334, 424, 335, 399, 353, 358, 293, 278, 340, 392, 274, 360, 416, 416, 276]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [373, 1821, 384, 369, 369, 300, 308, 362, 351, 266, 326, 268, 242, 420, 268, 104, 265, 273, 875, 265, 273, 392, 1194, 777, 291, 777, 476, 1646]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [518, 302, 339, 501, 64837, 429, 341, 301, 258, 309, 440, 258, 295, 297, 1193, 297, 700, 274, 360, 416, 416, 945]
+Error decoding tokens: cannot reshape array of size 60 into shape (7)
+Tokens: [429, 1008, 357, 462, 988, 239249, 1053, 261, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [253701, 254397, 748, 334, 424, 1803, 258, 1434, 282, 279, 403, 297, 693, 296, 395, 395, 413, 416, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [461, 295, 49810, 1242, 429, 295, 322, 458, 268, 247, 272, 324, 287, 2044, 274, 953, 700, 274, 551, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [253701, 254397, 748, 424, 424, 280, 513, 274, 488, 1213, 360, 471, 499]
+Error decoding tokens: cannot reshape array of size 53 into shape (7)
+Tokens: [101776, 1896, 261, 1608]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [421, 294, 391, 489, 748, 424, 1102, 290, 875, 440, 700, 290, 534, 416, 274, 534, 945]
+Error decoding tokens: cannot reshape array of size 34 into shape (7)
+Tokens: [377, 405, 344, 424, 389, 965, 297, 550]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [304, 489, 272, 532, 193339, 424, 293, 298, 451, 380, 261, 864]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [357, 469, 348, 607, 619, 429, 277, 777, 327, 268, 105, 288, 438, 1926, 1879]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [271, 328, 427, 450, 265, 377, 308, 303, 273, 1959, 277, 390, 258, 1776, 268, 246, 266, 416, 258, 437, 1879, 1926]
+Error decoding tokens: cannot reshape array of size 66 into shape (7)
+Tokens: [371, 303, 424, 359, 295, 317, 274, 257, 466, 277, 258, 417, 360, 931, 456, 471, 777]
+Error decoding tokens: cannot reshape array of size 76 into shape (7)
+Tokens: [424, 2010, 378, 304, 424, 321, 317, 299, 279, 292, 333, 488, 272, 392, 274, 258, 516, 355, 1711, 413, 395, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [389, 1896, 429, 321, 322, 280, 316, 400, 764, 287, 334, 333, 1193, 333, 258, 482, 258, 437, 777, 382, 844, 296, 1858, 296, 1906]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [455, 139145, 424, 405, 588, 424, 321, 555, 273, 682, 274, 700, 274, 700, 416, 416, 416, 276]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [464, 139042, 532, 600, 391, 283, 424, 321, 290, 420, 593, 265, 408, 416, 274, 360, 416, 416, 276]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [462, 1036, 162902, 424, 271, 298, 303, 451, 486, 265, 297, 593, 266, 844, 951, 951, 416, 416, 945]
+Error decoding tokens: cannot reshape array of size 89 into shape (7)
+Tokens: [1200, 424, 588, 612, 393, 477, 277, 279, 400, 265, 293, 268, 108, 290, 1193, 258, 682, 777, 294, 2044, 951, 258, 679, 258, 682]
+Error decoding tokens: cannot reshape array of size 36 into shape (7)
+Tokens: [501, 334, 308, 629, 840, 315]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [965, 429, 1965, 807, 610, 271, 326, 268, 104, 296, 258, 770, 258, 485, 777, 295, 777, 289, 258, 682, 2022, 416]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [334, 26598, 827]
+Error decoding tokens: cannot reshape array of size 93 into shape (7)
+Tokens: [427, 501, 378, 676, 1947, 265, 382, 733, 362, 290, 1360, 274, 731, 395, 416, 416, 276]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [334, 669, 512, 601, 424, 359, 1148, 933, 355, 413, 273, 729, 413, 392, 416, 945]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [299, 827]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [359, 429, 411, 450, 283, 556, 389, 369, 334, 277, 316, 303, 303, 1127, 268, 247, 417, 268, 103, 277, 460, 268, 248, 397, 258, 298, 326, 258, 295, 777, 289, 273, 1906, 2022, 416]
+Error decoding tokens: cannot reshape array of size 78 into shape (7)
+Tokens: [1819, 469, 424, 369, 334, 334, 442, 257, 351, 266, 1148, 297, 913, 430, 274, 2019, 345, 875, 292, 258, 772, 1194, 296, 258, 291, 258, 679, 2044]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [319, 1896, 429, 359, 302, 324, 292, 1469, 360, 1469, 258, 1522, 265, 258, 438, 777, 333, 258, 558, 258, 438, 777, 382, 258, 485]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [421, 458, 317, 344, 600, 424, 265, 303, 39893, 1764, 258, 405, 283, 297, 700, 258, 775, 272, 297, 1269, 268, 248, 451, 428, 303, 777, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [443, 1896, 424, 321, 297, 258, 295, 713, 258, 291, 297, 1906, 297, 1193, 297, 700, 297, 1261, 360, 945]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [308, 400, 377, 1447, 518, 424, 341, 283, 348, 837, 362, 458, 589, 290, 395, 296, 287, 290, 360, 413, 274, 416, 428, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [302, 1896, 424, 370, 272, 300, 996, 610, 713, 296, 506, 301, 278, 311, 274, 258, 420, 700, 274, 1261, 416, 428, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [411, 49909, 472, 389, 478, 429, 348, 335, 356, 293, 402, 296, 279, 310, 449, 360, 933, 392, 530, 933, 416, 258, 256]
+Error decoding tokens: cannot reshape array of size 88 into shape (7)
+Tokens: [448, 81099, 1054, 532, 625, 612, 429, 321, 295, 296, 293, 545, 296, 279, 1136, 457, 292, 360, 345, 392, 416, 413, 945]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [400, 265, 300, 163547, 389, 429, 400, 304, 1246, 257, 1443, 258, 555, 834, 273, 700, 274, 1213, 355, 416, 416, 777]
+Error decoding tokens: cannot reshape array of size 86 into shape (7)
+Tokens: [322, 404, 341, 678, 308, 1703, 424, 1817, 925, 268, 104, 563, 279, 311, 345, 677, 413, 413, 392, 416, 945]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [501, 1905, 653, 748, 988, 458, 310, 423, 266, 286, 358, 293, 278, 308, 333, 286, 311, 274, 1506, 266, 416, 258, 1584, 288, 291]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [537, 148045, 987, 339, 334, 423, 429, 266, 1220, 293, 1683, 521, 1261, 360, 261, 257]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [501, 139145, 424, 369, 291, 424, 2034, 296, 257, 458, 277, 278, 483, 278, 521, 1261, 413, 396]
+Error decoding tokens: cannot reshape array of size 46 into shape (7)
+Tokens: [512, 61019, 566, 965, 827]
+Error decoding tokens: cannot reshape array of size 25 into shape (7)
+Tokens: [501, 1905, 653, 748, 315]
+Error decoding tokens: cannot reshape array of size 75 into shape (7)
+Tokens: [642, 282, 678, 351, 65124, 1896, 256, 424, 764, 382, 287, 258, 666, 272, 297, 360, 258, 485, 1879, 1926]
+Error decoding tokens: cannot reshape array of size 93 into shape (7)
+Tokens: [532, 748, 351, 48108, 1947, 265, 399, 273, 1055, 767, 1583, 1193, 279, 1360, 395, 416, 416, 945]
+Error decoding tokens: Decoded DCT coefficients have shape (5, 7), expected (10, 7)
+Tokens: [564, 376, 319, 678, 827]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [255434, 151192, 748, 364, 429, 314, 273, 1035, 310, 1683, 310, 296, 392, 261, 259]
+Error decoding tokens: cannot reshape array of size 37 into shape (7)
+Tokens: [253701, 254397, 1613, 257, 256]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [461, 373, 344, 359, 398, 429, 369, 300, 904, 326, 351, 1147, 290, 257, 335, 277, 326, 268, 104, 516, 875, 265, 273, 258, 516, 589, 296, 258, 291, 258, 679, 2044]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [253701, 254397, 748, 429, 429, 370, 265, 382, 862, 290, 258, 505, 355, 416, 416, 1502, 531, 777]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [422, 450, 300, 497, 456, 550]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [411, 459, 317, 578, 594, 364, 1918, 353, 277, 301, 286, 296, 258, 516, 392, 456, 413, 288]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [439, 434, 300, 619, 501, 1820, 1235, 500, 296, 279, 304, 301, 278, 488, 279, 513, 286, 313, 395, 273, 360, 777]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [489, 1037, 424, 1871, 308, 681, 438, 513, 274, 316, 844, 301, 953, 258, 417, 315]
+Error decoding tokens: cannot reshape array of size 26 into shape (7)
+Tokens: [376, 1037, 424, 315]
+Error decoding tokens: cannot reshape array of size 23 into shape (7)
+Tokens: [344, 489, 277, 1926, 278, 257, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [319, 443, 304, 1040, 1003, 438, 440, 700, 951, 297, 360, 416, 416, 416, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [291, 418, 322, 1220, 853, 296, 693, 296, 355, 456, 945]
+Error decoding tokens: cannot reshape array of size 65 into shape (7)
+Tokens: [391, 439, 298, 530, 273, 317, 1522, 277, 390, 268, 247, 265, 326, 278, 258, 1498, 266, 258, 438, 2022, 296, 258, 390, 258, 403]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [377, 1037, 424, 294, 482, 292, 257, 477, 407, 358, 702, 293, 355, 345, 953, 395, 416, 945]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [294, 317, 335, 1502, 268, 255, 265, 258, 1317, 296, 279, 1128, 333, 258, 295, 274, 258, 295, 273, 259, 1169, 777, 335, 777, 321]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [370, 497, 450, 576, 429, 272, 1393, 278, 1136, 286, 926, 360, 530, 261, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [309, 588, 302, 1040, 299, 287, 1026, 729, 953, 953, 416, 689]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [1568, 335, 271, 840, 550]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [321, 291, 393, 344, 64837, 429, 265, 1220, 345, 287, 316, 1892, 416, 261, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [321, 473, 400, 308, 15983, 429, 760, 1646, 273, 261, 276]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [359, 464, 400, 314, 64837, 429, 265, 273, 1894, 392, 530, 261, 259]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [400, 472, 335, 965, 413, 261, 259]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [373, 447, 393, 357, 840, 550]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [439, 461, 404, 371, 1037, 355, 326, 360, 261, 1608]
+Error decoding tokens: cannot reshape array of size 32 into shape (7)
+Tokens: [321, 427, 404, 532, 456, 550]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [300, 455, 393, 41088, 853, 261, 550]
+Error decoding tokens: cannot reshape array of size 96 into shape (7)
+Tokens: [359, 429, 445, 970, 434, 335, 429, 265, 303, 401, 310, 311, 327, 278, 353, 286, 568, 413, 811, 413, 413, 288]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [341, 393, 300, 29510, 748, 290, 681, 423, 505, 258, 326, 258, 308, 290, 395, 258, 438, 1926, 1879]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [1766, 341, 339, 64837, 429, 266, 293, 1269, 360, 416, 515, 261, 256]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [1446, 874, 57709, 1642, 266, 293, 268, 247, 451, 268, 247, 451, 268, 248, 266, 258, 486, 266, 258, 438, 777, 291, 258, 682, 2044, 416]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [334, 1914, 424, 261, 827]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [313, 334, 344, 1896, 392, 261, 259]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [300, 424, 52773, 424, 389, 429, 358, 280, 417, 1714, 953, 953, 953, 261]
+Error decoding tokens: cannot reshape array of size 26 into shape (7)
+Tokens: [1308, 373, 601, 550]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [348, 447, 400, 595, 1003, 283, 278, 311, 333, 261, 550]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [373, 461, 348, 852, 551, 266, 395, 261, 1608]
+Error decoding tokens: cannot reshape array of size 43 into shape (7)
+Tokens: [256, 572, 335, 995, 2010, 853, 576, 258, 256]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [304, 455, 341, 319, 64837, 429, 602, 1084, 416, 261, 1447]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [282, 439, 348, 328, 289, 373, 424, 1911, 1761, 403, 271, 286, 1139, 1711, 395, 416, 276]
+Error decoding tokens: cannot reshape array of size 102 into shape (7)
+Tokens: [309, 455, 1032, 369, 308, 321, 424, 1591, 417, 362, 733, 1793, 953, 395, 261, 256]
+Error decoding tokens: Decoded DCT coefficients have shape (5, 7), expected (10, 7)
+Tokens: [300, 518, 359, 629, 827]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [299, 469, 373, 398, 54434, 424, 266, 712, 278, 313, 395, 290, 636, 395, 416, 499]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [378, 344, 54699, 1053, 550, 827]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [334, 1642, 653, 1819, 280, 2011, 442, 355, 416, 301, 396]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [300, 497, 359, 678, 1896, 416, 261, 259]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [452, 344, 384, 64837, 429, 424, 304, 442, 313, 310, 273, 700, 274, 355, 416, 413, 499]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [429, 351, 411, 1447, 660, 429, 295, 301, 353, 311, 702, 274, 333, 729, 395, 261, 257]
+Error decoding tokens: cannot reshape array of size 64 into shape (7)
+Tokens: [393, 398, 384, 1040, 327, 278, 680, 261, 257]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [304, 398, 393, 1447, 588, 429, 301, 733, 1793, 355, 261, 260]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [384, 447, 412, 64837, 512, 429, 277, 326, 279, 535, 392, 413, 261, 1608]
+Error decoding tokens: cannot reshape array of size 25 into shape (7)
+Tokens: [404, 443, 412, 564, 748, 315]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [300, 398, 393, 1447, 540, 429, 271, 488, 278, 333, 355, 1139, 392, 261, 257]
+Error decoding tokens: cannot reshape array of size 82 into shape (7)
+Tokens: [434, 266, 400, 616, 550, 364, 309, 1974, 549, 277, 359, 1127, 505, 910, 265, 1683, 304, 279, 862, 274, 259, 593, 777, 289, 273, 1906, 2022]
+Error decoding tokens: cannot reshape array of size 22 into shape (7)
+Tokens: [445, 309, 404, 600, 948, 965, 256]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [459, 300, 450, 576, 429, 1281, 1078, 274, 327, 278, 1743, 392, 355, 530, 689]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [443, 424, 404, 422, 429, 266, 294, 440, 274, 313, 399, 1490, 297, 287, 301, 360, 619, 396]
+Error decoding tokens: cannot reshape array of size 62 into shape (7)
+Tokens: [1367, 256]
+Error decoding tokens: cannot reshape array of size 43 into shape (7)
+Tokens: [461, 364, 317, 394, 818, 429, 317, 358, 280, 356, 486, 293, 278, 311, 274, 360, 416, 416]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [348, 348, 391, 546, 429, 266, 513, 962, 360, 702, 273, 416, 413, 499]
+Error decoding tokens: Decoded DCT coefficients have shape (13, 7), expected (10, 7)
+Tokens: [335, 308, 370, 29510, 1947, 265, 925, 353, 311, 273, 457, 777, 996, 1261, 1213, 360, 413, 945]
+Error decoding tokens: cannot reshape array of size 29 into shape (7)
+Tokens: [319, 840, 550]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [271, 298, 423, 653, 1447, 424, 442, 295, 278, 257, 431, 278, 353, 287, 287, 395, 286, 286, 396]
+Error decoding tokens: cannot reshape array of size 54 into shape (7)
+Tokens: [1819, 625, 429, 728, 777]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [291, 557, 595, 497, 429, 348, 442, 333, 257, 431, 297, 875, 297, 360, 1100, 392, 276]
+Error decoding tokens: cannot reshape array of size 30 into shape (7)INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 58592) closed

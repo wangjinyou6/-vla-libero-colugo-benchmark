@@ -1,0 +1,3 @@
+model,episodes,successes,success_rate
+openvla-oft,500,472,0.944
+worldvla,500,458,0.916

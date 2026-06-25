@@ -1,0 +1,23 @@
+{
+  "conda_envs": "# conda environments:\n#\nbase                  *  /root/miniconda3\ncalvin_venv              /root/miniconda3/envs/calvin_venv\ncolugo                   /root/miniconda3/envs/colugo\nlibero                   /root/miniconda3/envs/libero\nsimpler_env              /root/miniconda3/envs/simpler_env",
+  "created_at": "2026-05-27 23:04:40 +0800",
+  "git": {
+    "openpi": "c23745b5ad24e98f66967ea795a07b2588ed6c79\n M packages/openpi-client/src/openpi_client/websocket_client_policy.py",
+    "openvla_oft": "e4287e94541f459edc4feabc4e181f537cd569a8\n M experiments/robot/openvla_utils.py",
+    "worldvla": "e548ccc2977ba4fc06013de18192fa6245e454a4\n?? ckpts/"
+  },
+  "gpu": "0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n1, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n2, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n3, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n4, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n5, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n6, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB\n7, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB",
+  "models": [
+    "worldvla",
+    "openvla-oft",
+    "pi0-fast"
+  ],
+  "notes": "Verified rerun for abnormal worldvla/pi0-fast/openvla-oft LIBERO-10 scores.",
+  "paths": {
+    "bench_root": "/root/autodl-tmp/libero_benchmark_runs",
+    "openpi": "/root/autodl-tmp/openpi",
+    "openvla_oft": "/root/autodl-tmp/openvla-oft",
+    "worldvla": "/root/autodl-tmp/WorldVLA-official"
+  },
+  "run_root": "/root/autodl-tmp/libero_benchmark_runs/verified/verified_libero10_20260527_230440"
+}

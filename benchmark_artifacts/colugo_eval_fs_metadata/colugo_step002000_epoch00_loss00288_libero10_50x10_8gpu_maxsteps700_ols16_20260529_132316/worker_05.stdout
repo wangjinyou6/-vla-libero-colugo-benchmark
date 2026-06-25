@@ -1,0 +1,137 @@
+[2026-05-29T13:28:18] [worker 5 gpu 5] starting with 62 assignments
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/wandb/sdk/internal/internal_api.py:30: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+2026-05-29 13:28:20.849669: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-29 13:28:20.885381: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-05-29 13:28:20.885707: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-05-29 13:28:20.886713: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-05-29 13:28:20.891347: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-29 13:28:21.435192: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-05-29 13:28:22.478192: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2256] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+05/29 [13:28:30] INFO     | >> [*] Loading from local checkpoint     load.py:154
+                          path                                                  
+                          `/root/autodl-tmp/colugo_eval_cache/colugo            
+                          _step002000_epoch00_loss00288_maxsteps700_            
+                          eval/checkpoints/step-002000-epoch-00-loss            
+                          =0.0288.pt`                                           
+                 INFO     | >> [*] Found Config =>> Loading &        load.py:202
+                          Freezing prism-dinosiglip-224px+7b with:              
+                                       Vision Backbone =>>                      
+                          dinosiglip-vit-so-224px                               
+                                       LLM Backbone    =>>                      
+                          llama2-7b-pure                                        
+                                       Arch Specifier  =>>                      
+                          no-align+fused-gelu-mlp                               
+                                       Checkpoint Path =>>                      
+                          `/root/autodl-tmp/colugo_eval_cache/colugo            
+                          _step002000_epoch00_loss00288_maxsteps700_            
+                          eval/checkpoints/step-002000-epoch-00-loss            
+                          =0.0288.pt`                                           
+                 INFO     | >> [*] Loading Vision Backbone           load.py:211
+                          dinosiglip-vit-so-224px                               
+05/29 [13:28:37] INFO     | >> [*] Loading Pretrained LLM            load.py:218
+                          llama2-7b-pure via HF Transformers                    
+                 INFO     | >>     |=> Building empty llama2 LLM base_llm.py:143
+                          from                                                  
+                          `/root/autodl-tmp/Colugo/prismatic/mod                
+                          els/backbones/llm/llama2_config`                      
+                 INFO     | >>     |=> Loading llama2 (Fast)     base_llm.py:162
+                          Tokenizer via the AutoTokenizer API                   
+05/29 [13:28:40] INFO     | >> [*] Loading VLA                       load.py:227
+                          prism-dinosiglip-224px+7b from Checkpoint             
+[92mLoading ActionModel from checkpoint.[0m
+[92mLoading FutureGuidence from checkpoint.[0m
+[2026-05-29T13:29:10] [worker 5 gpu 5] model loaded
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+05/29 [13:29:10] WARNING  | >> No private macro file found!        __init__.py:7
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+                 WARNING  | >> It is recommended to use a private  __init__.py:8
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /root/miniconda3/envs/colugo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+                 WARNING  | >> To setup, run: python               __init__.py:9
+                          /root/miniconda3/envs/colugo/lib/python3              
+                          .10/site-packages/robosuite/scripts/setu              
+                          p_macros.py                                           
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2026-05-29T13:29:12] [worker 5 gpu 5] task 0: Libero | episodes=6
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[2026-05-29T13:29:30] [worker 5 gpu 5] task=00 episode=05 success=0 steps=710 elapsed=18.0s exception=
+[2026-05-29T13:29:38] [worker 5 gpu 5] task=00 episode=13 success=1 steps=277 elapsed=7.6s exception=
+[2026-05-29T13:29:46] [worker 5 gpu 5] task=00 episode=21 success=1 steps=283 elapsed=8.0s exception=
+[2026-05-29T13:29:54] [worker 5 gpu 5] task=00 episode=29 success=1 steps=283 elapsed=7.8s exception=
+[2026-05-29T13:30:02] [worker 5 gpu 5] task=00 episode=37 success=1 steps=295 elapsed=7.8s exception=
+[2026-05-29T13:30:09] [worker 5 gpu 5] task=00 episode=45 success=1 steps=266 elapsed=7.5s exception=
+[2026-05-29T13:30:10] [worker 5 gpu 5] task 1: Libero | episodes=6
+[2026-05-29T13:30:17] [worker 5 gpu 5] task=01 episode=03 success=1 steps=247 elapsed=6.6s exception=
+[2026-05-29T13:30:24] [worker 5 gpu 5] task=01 episode=11 success=1 steps=248 elapsed=6.7s exception=
+[2026-05-29T13:30:37] [worker 5 gpu 5] task=01 episode=19 success=1 steps=258 elapsed=6.9s exception=
+[2026-05-29T13:30:43] [worker 5 gpu 5] task=01 episode=27 success=1 steps=240 elapsed=6.7s exception=
+[2026-05-29T13:30:50] [worker 5 gpu 5] task=01 episode=35 success=1 steps=250 elapsed=6.9s exception=
+[2026-05-29T13:31:01] [worker 5 gpu 5] task=01 episode=43 success=1 steps=424 elapsed=10.8s exception=
+[2026-05-29T13:31:02] [worker 5 gpu 5] task 2: Libero | episodes=7
+[2026-05-29T13:31:09] [worker 5 gpu 5] task=02 episode=01 success=1 steps=240 elapsed=5.7s exception=
+[2026-05-29T13:31:16] [worker 5 gpu 5] task=02 episode=09 success=1 steps=257 elapsed=6.2s exception=
+[2026-05-29T13:31:22] [worker 5 gpu 5] task=02 episode=17 success=1 steps=269 elapsed=6.2s exception=
+[2026-05-29T13:31:28] [worker 5 gpu 5] task=02 episode=25 success=1 steps=243 elapsed=5.6s exception=
+[2026-05-29T13:31:33] [worker 5 gpu 5] task=02 episode=33 success=1 steps=223 elapsed=5.2s exception=
+[2026-05-29T13:31:38] [worker 5 gpu 5] task=02 episode=41 success=1 steps=223 elapsed=5.2s exception=
+[2026-05-29T13:31:44] [worker 5 gpu 5] task=02 episode=49 success=1 steps=249 elapsed=5.8s exception=
+[2026-05-29T13:31:45] [worker 5 gpu 5] task 3: Libero | episodes=6
+[2026-05-29T13:31:52] [worker 5 gpu 5] task=03 episode=07 success=1 steps=217 elapsed=5.8s exception=
+[2026-05-29T13:31:57] [worker 5 gpu 5] task=03 episode=15 success=1 steps=213 elapsed=5.6s exception=
+[2026-05-29T13:32:03] [worker 5 gpu 5] task=03 episode=23 success=1 steps=235 elapsed=6.2s exception=
+[2026-05-29T13:32:10] [worker 5 gpu 5] task=03 episode=31 success=1 steps=235 elapsed=6.2s exception=
+[2026-05-29T13:32:15] [worker 5 gpu 5] task=03 episode=39 success=1 steps=220 elapsed=5.8s exception=
+[2026-05-29T13:32:21] [worker 5 gpu 5] task=03 episode=47 success=1 steps=232 elapsed=5.9s exception=
+[2026-05-29T13:32:23] [worker 5 gpu 5] task 4: Libero | episodes=6
+[2026-05-29T13:32:30] [worker 5 gpu 5] task=04 episode=05 success=1 steps=249 elapsed=6.8s exception=
+[2026-05-29T13:32:36] [worker 5 gpu 5] task=04 episode=13 success=1 steps=229 elapsed=6.4s exception=
+[2026-05-29T13:32:42] [worker 5 gpu 5] task=04 episode=21 success=1 steps=226 elapsed=6.3s exception=
+[2026-05-29T13:32:49] [worker 5 gpu 5] task=04 episode=29 success=1 steps=239 elapsed=7.2s exception=
+[2026-05-29T13:32:57] [worker 5 gpu 5] task=04 episode=37 success=1 steps=249 elapsed=7.5s exception=
+[2026-05-29T13:33:04] [worker 5 gpu 5] task=04 episode=45 success=1 steps=233 elapsed=6.7s exception=
+[2026-05-29T13:33:05] [worker 5 gpu 5] task 5: Libero | episodes=6
+[2026-05-29T13:33:09] [worker 5 gpu 5] task=05 episode=03 success=1 steps=168 elapsed=4.1s exception=
+[2026-05-29T13:33:13] [worker 5 gpu 5] task=05 episode=11 success=1 steps=166 elapsed=4.2s exception=
+[2026-05-29T13:33:18] [worker 5 gpu 5] task=05 episode=19 success=1 steps=170 elapsed=4.2s exception=
+[2026-05-29T13:33:22] [worker 5 gpu 5] task=05 episode=27 success=1 steps=182 elapsed=4.3s exception=
+[2026-05-29T13:33:27] [worker 5 gpu 5] task=05 episode=35 success=1 steps=183 elapsed=4.5s exception=
+[2026-05-29T13:33:31] [worker 5 gpu 5] task=05 episode=43 success=1 steps=163 elapsed=4.1s exception=
+[2026-05-29T13:33:32] [worker 5 gpu 5] task 6: Libero | episodes=7
+[2026-05-29T13:33:38] [worker 5 gpu 5] task=06 episode=01 success=1 steps=226 elapsed=5.8s exception=
+[2026-05-29T13:33:44] [worker 5 gpu 5] task=06 episode=09 success=1 steps=235 elapsed=6.2s exception=
+[2026-05-29T13:33:50] [worker 5 gpu 5] task=06 episode=17 success=1 steps=233 elapsed=5.9s exception=
+[2026-05-29T13:33:56] [worker 5 gpu 5] task=06 episode=25 success=1 steps=235 elapsed=6.1s exception=
+[2026-05-29T13:34:02] [worker 5 gpu 5] task=06 episode=33 success=1 steps=237 elapsed=6.1s exception=
+[2026-05-29T13:34:08] [worker 5 gpu 5] task=06 episode=41 success=1 steps=248 elapsed=6.2s exception=
+[2026-05-29T13:34:14] [worker 5 gpu 5] task=06 episode=49 success=1 steps=225 elapsed=6.0s exception=
+[2026-05-29T13:34:15] [worker 5 gpu 5] task 7: Libero | episodes=6
+[2026-05-29T13:34:22] [worker 5 gpu 5] task=07 episode=07 success=1 steps=242 elapsed=6.1s exception=
+[2026-05-29T13:34:28] [worker 5 gpu 5] task=07 episode=15 success=1 steps=244 elapsed=6.2s exception=
+[2026-05-29T13:34:35] [worker 5 gpu 5] task=07 episode=23 success=1 steps=296 elapsed=7.1s exception=
+[2026-05-29T13:34:41] [worker 5 gpu 5] task=07 episode=31 success=1 steps=250 elapsed=6.3s exception=
+[2026-05-29T13:34:47] [worker 5 gpu 5] task=07 episode=39 success=1 steps=240 elapsed=6.0s exception=
+[2026-05-29T13:35:02] [worker 5 gpu 5] task=07 episode=47 success=0 steps=710 elapsed=15.2s exception=
+[2026-05-29T13:35:03] [worker 5 gpu 5] task 8: Libero | episodes=6
+[2026-05-29T13:35:16] [worker 5 gpu 5] task=08 episode=05 success=1 steps=599 elapsed=13.2s exception=
+[2026-05-29T13:35:25] [worker 5 gpu 5] task=08 episode=13 success=1 steps=390 elapsed=9.0s exception=
+[2026-05-29T13:35:41] [worker 5 gpu 5] task=08 episode=21 success=0 steps=710 elapsed=15.8s exception=
+[2026-05-29T13:35:50] [worker 5 gpu 5] task=08 episode=29 success=1 steps=370 elapsed=8.5s exception=
+[2026-05-29T13:36:05] [worker 5 gpu 5] task=08 episode=37 success=0 steps=710 elapsed=15.5s exception=
+[2026-05-29T13:36:21] [worker 5 gpu 5] task=08 episode=45 success=0 steps=710 elapsed=15.6s exception=
+[2026-05-29T13:36:22] [worker 5 gpu 5] task 9: Libero | episodes=6
+[2026-05-29T13:36:38] [worker 5 gpu 5] task=09 episode=03 success=0 steps=710 elapsed=16.6s exception=
+[2026-05-29T13:36:45] [worker 5 gpu 5] task=09 episode=11 success=1 steps=267 elapsed=6.8s exception=
+[2026-05-29T13:36:52] [worker 5 gpu 5] task=09 episode=19 success=1 steps=253 elapsed=6.4s exception=
+[2026-05-29T13:36:58] [worker 5 gpu 5] task=09 episode=27 success=1 steps=259 elapsed=6.6s exception=
+[2026-05-29T13:37:05] [worker 5 gpu 5] task=09 episode=35 success=1 steps=259 elapsed=6.5s exception=
+[2026-05-29T13:37:11] [worker 5 gpu 5] task=09 episode=43 success=1 steps=250 elapsed=6.4s exception=
+[2026-05-29T13:37:12] [worker 5 gpu 5] finished 62 episodes

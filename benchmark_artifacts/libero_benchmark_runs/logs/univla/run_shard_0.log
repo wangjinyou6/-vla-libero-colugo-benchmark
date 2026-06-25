@@ -1,0 +1,303 @@
+[*] Instantiating Pretrained VLA model
+[*] Loading in BF16 with Flash-Attention Enabled
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Evaluating univla: shard 0/8, 500 total planned episodes
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 48.707, "episode_idx": 0, "error": null, "global_episode_idx": 0, "model": "univla", "num_shards": 8, "num_steps": 276, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 46.52, "episode_idx": 8, "error": null, "global_episode_idx": 8, "model": "univla", "num_shards": 8, "num_steps": 253, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 46.395, "episode_idx": 16, "error": null, "global_episode_idx": 16, "model": "univla", "num_shards": 8, "num_steps": 262, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 51.85, "episode_idx": 24, "error": null, "global_episode_idx": 24, "model": "univla", "num_shards": 8, "num_steps": 260, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 48.923, "episode_idx": 32, "error": null, "global_episode_idx": 32, "model": "univla", "num_shards": 8, "num_steps": 284, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 53.032, "episode_idx": 40, "error": null, "global_episode_idx": 40, "model": "univla", "num_shards": 8, "num_steps": 281, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 49.065, "episode_idx": 48, "error": null, "global_episode_idx": 48, "model": "univla", "num_shards": 8, "num_steps": 269, "seed": 7, "shard_rank": 0, "success": true, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 51.681, "episode_idx": 6, "error": null, "global_episode_idx": 56, "model": "univla", "num_shards": 8, "num_steps": 280, "seed": 7, "shard_rank": 0, "success": true, "task_id": 1, "task_name": "put both the cream cheese box and the butter in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 54.496, "episode_idx": 14, "error": null, "global_episode_idx": 64, "model": "univla", "num_shards": 8, "num_steps": 256, "seed": 7, "shard_rank": 0, "success": true, "task_id": 1, "task_name": "put both the cream cheese box and the butter in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 69.908, "episode_idx": 22, "error": null, "global_episode_idx": 72, "model": "univla", "num_shards": 8, "num_steps": 309, "seed": 7, "shard_rank": 0, "success": true, "task_id": 1, "task_name": "put both the cream cheese box and the butter in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 50.44, "episode_idx": 30, "error": null, "global_episode_idx": 80, "model": "univla", "num_shards": 8, "num_steps": 267, "seed": 7, "shard_rank": 0, "success": true, "task_id": 1, "task_name": "put both the cream cheese box and the butter in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 42.715, "episode_idx": 38, "error": null, "global_episode_idx": 88, "model": "univla", "num_shards": 8, "num_steps": 236, "seed": 7, "shard_rank": 0, "success": true, "task_id": 1, "task_name": "put both the cream cheese box and the butter in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 55.926, "episode_idx": 46, "error": null, "global_episode_idx": 96, "model": "univla", "num_shards": 8, "num_steps": 291, "seed": 7, "shard_rank": 0, "success": true, "task_id": 1, "task_name": "put both the cream cheese box and the butter in the basket", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 47.743, "episode_idx": 4, "error": null, "global_episode_idx": 104, "model": "univla", "num_shards": 8, "num_steps": 226, "seed": 7, "shard_rank": 0, "success": true, "task_id": 2, "task_name": "turn on the stove and put the moka pot on it", "task_suite": "libero_10"}
+{"elapsed_sec": 47.823, "episode_idx": 12, "error": null, "global_episode_idx": 112, "model": "univla", "num_shards": 8, "num_steps": 236, "seed": 7, "shard_rank": 0, "success": true, "task_id": 2, "task_name": "turn on the stove and put the moka pot on it", "task_suite": "libero_10"}
+{"elapsed_sec": 61.121, "episode_idx": 20, "error": null, "global_episode_idx": 120, "model": "univla", "num_shards": 8, "num_steps": 262, "seed": 7, "shard_rank": 0, "success": true, "task_id": 2, "task_name": "turn on the stove and put the moka pot on it", "task_suite": "libero_10"}
+{"elapsed_sec": 57.03, "episode_idx": 28, "error": null, "global_episode_idx": 128, "model": "univla", "num_shards": 8, "num_steps": 276, "seed": 7, "shard_rank": 0, "success": true, "task_id": 2, "task_name": "turn on the stove and put the moka pot on it", "task_suite": "libero_10"}
+{"elapsed_sec": 54.412, "episode_idx": 36, "error": null, "global_episode_idx": 136, "model": "univla", "num_shards": 8, "num_steps": 267, "seed": 7, "shard_rank": 0, "success": true, "task_id": 2, "task_name": "turn on the stove and put the moka pot on it", "task_suite": "libero_10"}
+{"elapsed_sec": 53.25, "episode_idx": 44, "error": null, "global_episode_idx": 144, "model": "univla", "num_shards": 8, "num_steps": 294, "seed": 7, "shard_rank": 0, "success": true, "task_id": 2, "task_name": "turn on the stove and put the moka pot on it", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 41.973, "episode_idx": 2, "error": null, "global_episode_idx": 152, "model": "univla", "num_shards": 8, "num_steps": 226, "seed": 7, "shard_rank": 0, "success": true, "task_id": 3, "task_name": "put the black bowl in the bottom drawer of the cabinet and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 60.628, "episode_idx": 10, "error": null, "global_episode_idx": 160, "model": "univla", "num_shards": 8, "num_steps": 271, "seed": 7, "shard_rank": 0, "success": true, "task_id": 3, "task_name": "put the black bowl in the bottom drawer of the cabinet and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 47.153, "episode_idx": 18, "error": null, "global_episode_idx": 168, "model": "univla", "num_shards": 8, "num_steps": 231, "seed": 7, "shard_rank": 0, "success": true, "task_id": 3, "task_name": "put the black bowl in the bottom drawer of the cabinet and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 42.751, "episode_idx": 26, "error": null, "global_episode_idx": 176, "model": "univla", "num_shards": 8, "num_steps": 216, "seed": 7, "shard_rank": 0, "success": true, "task_id": 3, "task_name": "put the black bowl in the bottom drawer of the cabinet and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 43.822, "episode_idx": 34, "error": null, "global_episode_idx": 184, "model": "univla", "num_shards": 8, "num_steps": 231, "seed": 7, "shard_rank": 0, "success": true, "task_id": 3, "task_name": "put the black bowl in the bottom drawer of the cabinet and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 46.087, "episode_idx": 42, "error": null, "global_episode_idx": 192, "model": "univla", "num_shards": 8, "num_steps": 254, "seed": 7, "shard_rank": 0, "success": true, "task_id": 3, "task_name": "put the black bowl in the bottom drawer of the cabinet and close it", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 101.935, "episode_idx": 0, "error": null, "global_episode_idx": 200, "model": "univla", "num_shards": 8, "num_steps": 560, "seed": 7, "shard_rank": 0, "success": false, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+{"elapsed_sec": 106.841, "episode_idx": 8, "error": null, "global_episode_idx": 208, "model": "univla", "num_shards": 8, "num_steps": 560, "seed": 7, "shard_rank": 0, "success": false, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+{"elapsed_sec": 53.428, "episode_idx": 16, "error": null, "global_episode_idx": 216, "model": "univla", "num_shards": 8, "num_steps": 325, "seed": 7, "shard_rank": 0, "success": true, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+{"elapsed_sec": 45.738, "episode_idx": 24, "error": null, "global_episode_idx": 224, "model": "univla", "num_shards": 8, "num_steps": 231, "seed": 7, "shard_rank": 0, "success": true, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+{"elapsed_sec": 41.799, "episode_idx": 32, "error": null, "global_episode_idx": 232, "model": "univla", "num_shards": 8, "num_steps": 227, "seed": 7, "shard_rank": 0, "success": true, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+{"elapsed_sec": 127.914, "episode_idx": 40, "error": null, "global_episode_idx": 240, "model": "univla", "num_shards": 8, "num_steps": 560, "seed": 7, "shard_rank": 0, "success": false, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+{"elapsed_sec": 47.7, "episode_idx": 48, "error": null, "global_episode_idx": 248, "model": "univla", "num_shards": 8, "num_steps": 227, "seed": 7, "shard_rank": 0, "success": true, "task_id": 4, "task_name": "put the white mug on the left plate and put the yellow and white mug on the right plate", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 32.313, "episode_idx": 6, "error": null, "global_episode_idx": 256, "model": "univla", "num_shards": 8, "num_steps": 179, "seed": 7, "shard_rank": 0, "success": true, "task_id": 5, "task_name": "pick up the book and place it in the back compartment of the caddy", "task_suite": "libero_10"}
+{"elapsed_sec": 35.129, "episode_idx": 14, "error": null, "global_episode_idx": 264, "model": "univla", "num_shards": 8, "num_steps": 203, "seed": 7, "shard_rank": 0, "success": true, "task_id": 5, "task_name": "pick up the book and place it in the back compartment of the caddy", "task_suite": "libero_10"}
+{"elapsed_sec": 34.2, "episode_idx": 22, "error": null, "global_episode_idx": 272, "model": "univla", "num_shards": 8, "num_steps": 185, "seed": 7, "shard_rank": 0, "success": true, "task_id": 5, "task_name": "pick up the book and place it in the back compartment of the caddy", "task_suite": "libero_10"}
+{"elapsed_sec": 36.904, "episode_idx": 30, "error": null, "global_episode_idx": 280, "model": "univla", "num_shards": 8, "num_steps": 192, "seed": 7, "shard_rank": 0, "success": true, "task_id": 5, "task_name": "pick up the book and place it in the back compartment of the caddy", "task_suite": "libero_10"}
+{"elapsed_sec": 37.451, "episode_idx": 38, "error": null, "global_episode_idx": 288, "model": "univla", "num_shards": 8, "num_steps": 194, "seed": 7, "shard_rank": 0, "success": true, "task_id": 5, "task_name": "pick up the book and place it in the back compartment of the caddy", "task_suite": "libero_10"}
+{"elapsed_sec": 36.395, "episode_idx": 46, "error": null, "global_episode_idx": 296, "model": "univla", "num_shards": 8, "num_steps": 194, "seed": 7, "shard_rank": 0, "success": true, "task_id": 5, "task_name": "pick up the book and place it in the back compartment of the caddy", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 54.624, "episode_idx": 4, "error": null, "global_episode_idx": 304, "model": "univla", "num_shards": 8, "num_steps": 261, "seed": 7, "shard_rank": 0, "success": true, "task_id": 6, "task_name": "put the white mug on the plate and put the chocolate pudding to the right of the plate", "task_suite": "libero_10"}
+{"elapsed_sec": 104.613, "episode_idx": 12, "error": null, "global_episode_idx": 312, "model": "univla", "num_shards": 8, "num_steps": 405, "seed": 7, "shard_rank": 0, "success": true, "task_id": 6, "task_name": "put the white mug on the plate and put the chocolate pudding to the right of the plate", "task_suite": "libero_10"}
+{"elapsed_sec": 106.162, "episode_idx": 20, "error": null, "global_episode_idx": 320, "model": "univla", "num_shards": 8, "num_steps": 560, "seed": 7, "shard_rank": 0, "success": false, "task_id": 6, "task_name": "put the white mug on the plate and put the chocolate pudding to the right of the plate", "task_suite": "libero_10"}
+{"elapsed_sec": 103.704, "episode_idx": 28, "error": null, "global_episode_idx": 328, "model": "univla", "num_shards": 8, "num_steps": 560, "seed": 7, "shard_rank": 0, "success": false, "task_id": 6, "task_name": "put the white mug on the plate and put the chocolate pudding to the right of the plate", "task_suite": "libero_10"}
+{"elapsed_sec": 55.347, "episode_idx": 36, "error": null, "global_episode_idx": 336, "model": "univla", "num_shards": 8, "num_steps": 274, "seed": 7, "shard_rank": 0, "success": true, "task_id": 6, "task_name": "put the white mug on the plate and put the chocolate pudding to the right of the plate", "task_suite": "libero_10"}
+{"elapsed_sec": 46.369, "episode_idx": 44, "error": null, "global_episode_idx": 344, "model": "univla", "num_shards": 8, "num_steps": 245, "seed": 7, "shard_rank": 0, "success": true, "task_id": 6, "task_name": "put the white mug on the plate and put the chocolate pudding to the right of the plate", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 49.427, "episode_idx": 2, "error": null, "global_episode_idx": 352, "model": "univla", "num_shards": 8, "num_steps": 245, "seed": 7, "shard_rank": 0, "success": true, "task_id": 7, "task_name": "put both the alphabet soup and the cream cheese box in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 56.722, "episode_idx": 10, "error": null, "global_episode_idx": 360, "model": "univla", "num_shards": 8, "num_steps": 303, "seed": 7, "shard_rank": 0, "success": true, "task_id": 7, "task_name": "put both the alphabet soup and the cream cheese box in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 52.391, "episode_idx": 18, "error": null, "global_episode_idx": 368, "model": "univla", "num_shards": 8, "num_steps": 242, "seed": 7, "shard_rank": 0, "success": true, "task_id": 7, "task_name": "put both the alphabet soup and the cream cheese box in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 58.881, "episode_idx": 26, "error": null, "global_episode_idx": 376, "model": "univla", "num_shards": 8, "num_steps": 282, "seed": 7, "shard_rank": 0, "success": true, "task_id": 7, "task_name": "put both the alphabet soup and the cream cheese box in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 51.792, "episode_idx": 34, "error": null, "global_episode_idx": 384, "model": "univla", "num_shards": 8, "num_steps": 252, "seed": 7, "shard_rank": 0, "success": true, "task_id": 7, "task_name": "put both the alphabet soup and the cream cheese box in the basket", "task_suite": "libero_10"}
+{"elapsed_sec": 44.602, "episode_idx": 42, "error": null, "global_episode_idx": 392, "model": "univla", "num_shards": 8, "num_steps": 260, "seed": 7, "shard_rank": 0, "success": true, "task_id": 7, "task_name": "put both the alphabet soup and the cream cheese box in the basket", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 83.942, "episode_idx": 0, "error": null, "global_episode_idx": 400, "model": "univla", "num_shards": 8, "num_steps": 402, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+{"elapsed_sec": 88.411, "episode_idx": 8, "error": null, "global_episode_idx": 408, "model": "univla", "num_shards": 8, "num_steps": 409, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+{"elapsed_sec": 77.259, "episode_idx": 16, "error": null, "global_episode_idx": 416, "model": "univla", "num_shards": 8, "num_steps": 393, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+{"elapsed_sec": 97.281, "episode_idx": 24, "error": null, "global_episode_idx": 424, "model": "univla", "num_shards": 8, "num_steps": 440, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+{"elapsed_sec": 94.201, "episode_idx": 32, "error": null, "global_episode_idx": 432, "model": "univla", "num_shards": 8, "num_steps": 489, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+{"elapsed_sec": 80.308, "episode_idx": 40, "error": null, "global_episode_idx": 440, "model": "univla", "num_shards": 8, "num_steps": 400, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+{"elapsed_sec": 93.224, "episode_idx": 48, "error": null, "global_episode_idx": 448, "model": "univla", "num_shards": 8, "num_steps": 407, "seed": 7, "shard_rank": 0, "success": true, "task_id": 8, "task_name": "put both moka pots on the stove", "task_suite": "libero_10"}
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/LIBERO/libero/datasets does not exist!
+{"elapsed_sec": 36.642, "episode_idx": 6, "error": null, "global_episode_idx": 456, "model": "univla", "num_shards": 8, "num_steps": 239, "seed": 7, "shard_rank": 0, "success": true, "task_id": 9, "task_name": "put the yellow and white mug in the microwave and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 41.593, "episode_idx": 14, "error": null, "global_episode_idx": 464, "model": "univla", "num_shards": 8, "num_steps": 261, "seed": 7, "shard_rank": 0, "success": true, "task_id": 9, "task_name": "put the yellow and white mug in the microwave and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 37.364, "episode_idx": 22, "error": null, "global_episode_idx": 472, "model": "univla", "num_shards": 8, "num_steps": 285, "seed": 7, "shard_rank": 0, "success": true, "task_id": 9, "task_name": "put the yellow and white mug in the microwave and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 73.459, "episode_idx": 30, "error": null, "global_episode_idx": 480, "model": "univla", "num_shards": 8, "num_steps": 560, "seed": 7, "shard_rank": 0, "success": false, "task_id": 9, "task_name": "put the yellow and white mug in the microwave and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 30.61, "episode_idx": 38, "error": null, "global_episode_idx": 488, "model": "univla", "num_shards": 8, "num_steps": 253, "seed": 7, "shard_rank": 0, "success": true, "task_id": 9, "task_name": "put the yellow and white mug in the microwave and close it", "task_suite": "libero_10"}
+{"elapsed_sec": 35.555, "episode_idx": 46, "error": null, "global_episode_idx": 496, "model": "univla", "num_shards": 8, "num_steps": 295, "seed": 7, "shard_rank": 0, "success": true, "task_id": 9, "task_name": "put the yellow and white mug in the microwave and close it", "task_suite": "libero_10"}
+2026-05-27 06:14:20.273724: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-27 06:14:20.313725: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-05-27 06:14:20.313751: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-05-27 06:14:20.314650: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-05-27 06:14:20.319674: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-27 06:14:20.909111: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /root/miniconda3/envs/colugo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/utils/hub.py:124: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/wandb/util.py:118: SentryHubDeprecationWarning: `sentry_sdk.Hub` is deprecated and will be removed in a future major release. Please consult our 1.x to 2.x migration guide for details on how to migrate `Hub` usage to the new API: https://docs.sentry.io/platforms/python/migration/1.x-to-2.x
+  sentry_hub = sentry_sdk.Hub(sentry_client)
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/wandb/sdk/internal/internal_api.py:30: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/pkg_resources/__init__.py:3148: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/pkg_resources/__init__.py:3148: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+2026-05-27 06:14:25.890156: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2256] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.67it/s]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  3.29it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  3.90it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  4.25it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.88it/s]
+
+tasks:   0%|          | 0/10 [00:00<?, ?it/s]
+
+task 0:   0%|          | 0/7 [00:00<?, ?it/s][A
+
+task 0:  14%|█▍        | 1/7 [00:48<04:52, 48.71s/it][A
+
+task 0:  29%|██▊       | 2/7 [01:35<03:57, 47.42s/it][A
+
+task 0:  43%|████▎     | 3/7 [02:21<03:07, 46.95s/it][A
+
+task 0:  57%|█████▋    | 4/7 [03:13<02:26, 48.89s/it][A
+
+task 0:  71%|███████▏  | 5/7 [04:02<01:37, 48.90s/it][A
+
+task 0:  86%|████████▌ | 6/7 [04:55<00:50, 50.30s/it][A
+
+task 0: 100%|██████████| 7/7 [05:44<00:00, 49.90s/it][A
+
+                                                     [A
+tasks:  10%|█         | 1/10 [05:46<51:59, 346.61s/it]
+
+task 1:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 1:  17%|█▋        | 1/6 [00:51<04:18, 51.68s/it][A
+
+task 1:  33%|███▎      | 2/6 [01:46<03:33, 53.34s/it][A
+
+task 1:  50%|█████     | 3/6 [02:56<03:02, 60.90s/it][A
+
+task 1:  67%|██████▋   | 4/6 [03:46<01:53, 56.77s/it][A
+
+task 1:  83%|████████▎ | 5/6 [04:29<00:51, 51.70s/it][A
+
+task 1: 100%|██████████| 6/6 [05:25<00:00, 53.14s/it][A
+
+                                                     [A
+tasks:  20%|██        | 2/10 [11:13<44:38, 334.85s/it]
+
+task 2:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 2:  17%|█▋        | 1/6 [00:47<03:58, 47.74s/it][A
+
+task 2:  33%|███▎      | 2/6 [01:35<03:11, 47.79s/it][A
+
+task 2:  50%|█████     | 3/6 [02:36<02:41, 53.88s/it][A
+
+task 2:  67%|██████▋   | 4/6 [03:33<01:50, 55.12s/it][A
+
+task 2:  83%|████████▎ | 5/6 [04:28<00:54, 54.87s/it][A
+
+task 2: 100%|██████████| 6/6 [05:21<00:00, 54.32s/it][A
+
+                                                     [A
+tasks:  30%|███       | 3/10 [16:35<38:23, 329.06s/it]
+
+task 3:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 3:  17%|█▋        | 1/6 [00:41<03:29, 41.97s/it][A
+
+task 3:  33%|███▎      | 2/6 [01:42<03:31, 52.95s/it][A
+
+task 3:  50%|█████     | 3/6 [02:29<02:30, 50.30s/it][A
+
+task 3:  67%|██████▋   | 4/6 [03:12<01:34, 47.32s/it][A
+
+task 3:  83%|████████▎ | 5/6 [03:56<00:46, 46.06s/it][A
+
+task 3: 100%|██████████| 6/6 [04:42<00:00, 46.07s/it][A
+
+                                                     [A
+tasks:  40%|████      | 4/10 [21:19<31:07, 311.28s/it]
+
+task 4:   0%|          | 0/7 [00:00<?, ?it/s][A
+
+task 4:  14%|█▍        | 1/7 [01:41<10:11, 101.94s/it][A
+
+task 4:  29%|██▊       | 2/7 [03:28<08:44, 104.82s/it][A
+
+task 4:  43%|████▎     | 3/7 [04:22<05:25, 81.35s/it] [A
+
+task 4:  57%|█████▋    | 4/7 [05:07<03:21, 67.29s/it][A
+
+task 4:  71%|███████▏  | 5/7 [05:49<01:56, 58.10s/it][A
+
+task 4:  86%|████████▌ | 6/7 [07:57<01:21, 81.84s/it][A
+
+task 4: 100%|██████████| 7/7 [08:45<00:00, 70.68s/it][A
+
+                                                     [A
+tasks:  50%|█████     | 5/10 [30:06<32:25, 389.10s/it]
+
+task 5:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 5:  17%|█▋        | 1/6 [00:32<02:41, 32.31s/it][A
+
+task 5:  33%|███▎      | 2/6 [01:07<02:15, 33.97s/it][A
+
+task 5:  50%|█████     | 3/6 [01:41<01:42, 34.08s/it][A
+
+task 5:  67%|██████▋   | 4/6 [02:18<01:10, 35.19s/it][A
+
+task 5:  83%|████████▎ | 5/6 [02:55<00:36, 36.01s/it][A
+
+task 5: 100%|██████████| 6/6 [03:32<00:00, 36.14s/it][A
+
+                                                     [A
+tasks:  60%|██████    | 6/10 [33:40<21:58, 329.57s/it]
+
+task 6:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 6:  17%|█▋        | 1/6 [00:54<04:33, 54.63s/it][A
+
+task 6:  33%|███▎      | 2/6 [02:39<05:36, 84.03s/it][A
+
+task 6:  50%|█████     | 3/6 [04:25<04:42, 94.14s/it][A
+
+task 6:  67%|██████▋   | 4/6 [06:09<03:15, 97.91s/it][A
+
+task 6:  83%|████████▎ | 5/6 [07:04<01:22, 82.56s/it][A
+
+task 6: 100%|██████████| 6/6 [07:50<00:00, 70.26s/it][A
+
+                                                     [A
+tasks:  70%|███████   | 7/10 [41:32<18:48, 376.25s/it]
+
+task 7:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 7:  17%|█▋        | 1/6 [00:49<04:07, 49.43s/it][A
+
+task 7:  33%|███▎      | 2/6 [01:46<03:34, 53.72s/it][A
+
+task 7:  50%|█████     | 3/6 [02:38<02:39, 53.11s/it][A
+
+task 7:  67%|██████▋   | 4/6 [03:37<01:50, 55.39s/it][A
+
+task 7:  83%|████████▎ | 5/6 [04:29<00:54, 54.09s/it][A
+
+task 7: 100%|██████████| 6/6 [05:13<00:00, 50.87s/it][A
+
+                                                     [A
+tasks:  80%|████████  | 8/10 [46:47<11:53, 356.77s/it]
+
+task 8:   0%|          | 0/7 [00:00<?, ?it/s][A
+
+task 8:  14%|█▍        | 1/7 [01:23<08:23, 83.94s/it][A
+
+task 8:  29%|██▊       | 2/7 [02:52<07:12, 86.57s/it][A
+
+task 8:  43%|████▎     | 3/7 [04:09<05:29, 82.32s/it][A
+
+task 8:  57%|█████▋    | 4/7 [05:46<04:24, 88.23s/it][A
+
+task 8:  71%|███████▏  | 5/7 [07:21<03:00, 90.38s/it][A
+
+task 8:  86%|████████▌ | 6/7 [08:41<01:26, 86.96s/it][A
+
+task 8: 100%|██████████| 7/7 [10:14<00:00, 89.01s/it][A
+
+                                                     [A
+tasks:  90%|█████████ | 9/10 [57:03<07:17, 437.64s/it]
+
+task 9:   0%|          | 0/6 [00:00<?, ?it/s][A
+
+task 9:  17%|█▋        | 1/6 [00:36<03:03, 36.64s/it][A
+
+task 9:  33%|███▎      | 2/6 [01:18<02:38, 39.55s/it][A
+
+task 9:  50%|█████     | 3/6 [01:55<01:55, 38.55s/it][A
+
+task 9:  67%|██████▋   | 4/6 [03:09<01:44, 52.33s/it][A
+
+task 9:  83%|████████▎ | 5/6 [03:39<00:44, 44.50s/it][A
+
+task 9: 100%|██████████| 6/6 [04:15<00:00, 41.46s/it][A
+
+                                                     [A
+tasks: 100%|██████████| 10/10 [1:01:19<00:00, 381.75s/it]
+tasks: 100%|██████████| 10/10 [1:01:19<00:00, 368.00s/it]
+
+

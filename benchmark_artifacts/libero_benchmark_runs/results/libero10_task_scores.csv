@@ -1,0 +1,61 @@
+model,task_id,task_name,episodes,successes,success_rate
+openvla,0,put both the alphabet soup and the tomato sauce in the basket,50,31,0.62
+openvla,1,put both the cream cheese box and the butter in the basket,50,30,0.6
+openvla,2,turn on the stove and put the moka pot on it,50,27,0.54
+openvla,3,put the black bowl in the bottom drawer of the cabinet and close it,50,29,0.58
+openvla,4,put the white mug on the left plate and put the yellow and white mug on the right plate,50,22,0.44
+openvla,5,pick up the book and place it in the back compartment of the caddy,50,38,0.76
+openvla,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,50,21,0.42
+openvla,7,put both the alphabet soup and the cream cheese box in the basket,50,33,0.66
+openvla,8,put both moka pots on the stove,50,17,0.34
+openvla,9,put the yellow and white mug in the microwave and close it,50,19,0.38
+openvla-oft,0,put both the alphabet soup and the tomato sauce in the basket,50,3,0.06
+openvla-oft,1,put both the cream cheese box and the butter in the basket,50,11,0.22
+openvla-oft,2,turn on the stove and put the moka pot on it,50,17,0.34
+openvla-oft,3,put the black bowl in the bottom drawer of the cabinet and close it,50,5,0.1
+openvla-oft,4,put the white mug on the left plate and put the yellow and white mug on the right plate,50,0,0.0
+openvla-oft,5,pick up the book and place it in the back compartment of the caddy,50,7,0.14
+openvla-oft,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,50,0,0.0
+openvla-oft,7,put both the alphabet soup and the cream cheese box in the basket,50,22,0.44
+openvla-oft,8,put both moka pots on the stove,50,0,0.0
+openvla-oft,9,put the yellow and white mug in the microwave and close it,50,2,0.04
+pi0,0,put both the alphabet soup and the tomato sauce in the basket,50,42,0.84
+pi0,1,put both the cream cheese box and the butter in the basket,50,47,0.94
+pi0,2,turn on the stove and put the moka pot on it,50,40,0.8
+pi0,3,put the black bowl in the bottom drawer of the cabinet and close it,50,49,0.98
+pi0,4,put the white mug on the left plate and put the yellow and white mug on the right plate,50,41,0.82
+pi0,5,pick up the book and place it in the back compartment of the caddy,50,48,0.96
+pi0,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,50,39,0.78
+pi0,7,put both the alphabet soup and the cream cheese box in the basket,50,47,0.94
+pi0,8,put both moka pots on the stove,50,13,0.26
+pi0,9,put the yellow and white mug in the microwave and close it,50,39,0.78
+pi0-fast,0,put both the alphabet soup and the tomato sauce in the basket,50,0,0.0
+pi0-fast,1,put both the cream cheese box and the butter in the basket,50,0,0.0
+pi0-fast,2,turn on the stove and put the moka pot on it,50,0,0.0
+pi0-fast,3,put the black bowl in the bottom drawer of the cabinet and close it,50,9,0.18
+pi0-fast,4,put the white mug on the left plate and put the yellow and white mug on the right plate,50,0,0.0
+pi0-fast,5,pick up the book and place it in the back compartment of the caddy,50,1,0.02
+pi0-fast,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,50,0,0.0
+pi0-fast,7,put both the alphabet soup and the cream cheese box in the basket,50,0,0.0
+pi0-fast,8,put both moka pots on the stove,50,0,0.0
+pi0-fast,9,put the yellow and white mug in the microwave and close it,50,0,0.0
+pi0.5,0,put both the alphabet soup and the tomato sauce in the basket,50,46,0.92
+pi0.5,1,put both the cream cheese box and the butter in the basket,50,50,1.0
+pi0.5,2,turn on the stove and put the moka pot on it,50,47,0.94
+pi0.5,3,put the black bowl in the bottom drawer of the cabinet and close it,50,49,0.98
+pi0.5,4,put the white mug on the left plate and put the yellow and white mug on the right plate,50,49,0.98
+pi0.5,5,pick up the book and place it in the back compartment of the caddy,50,46,0.92
+pi0.5,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,50,46,0.92
+pi0.5,7,put both the alphabet soup and the cream cheese box in the basket,50,50,1.0
+pi0.5,8,put both moka pots on the stove,50,30,0.6
+pi0.5,9,put the yellow and white mug in the microwave and close it,50,49,0.98
+univla,0,put both the alphabet soup and the tomato sauce in the basket,50,46,0.92
+univla,1,put both the cream cheese box and the butter in the basket,50,49,0.98
+univla,2,turn on the stove and put the moka pot on it,50,48,0.96
+univla,3,put the black bowl in the bottom drawer of the cabinet and close it,50,49,0.98
+univla,4,put the white mug on the left plate and put the yellow and white mug on the right plate,50,38,0.76
+univla,5,pick up the book and place it in the back compartment of the caddy,50,47,0.94
+univla,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,50,44,0.88
+univla,7,put both the alphabet soup and the cream cheese box in the basket,50,49,0.98
+univla,8,put both moka pots on the stove,50,38,0.76
+univla,9,put the yellow and white mug in the microwave and close it,50,45,0.9

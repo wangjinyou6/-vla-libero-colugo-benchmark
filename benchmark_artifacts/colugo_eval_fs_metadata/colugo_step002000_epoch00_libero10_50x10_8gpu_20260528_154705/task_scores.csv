@@ -1,0 +1,11 @@
+task_id,task_name,task_description,successes,trials,success_rate,mean_steps_success,mean_steps_all
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,46,50,0.920000,290.870,310.000
+1,Libero,put both the cream cheese box and the butter in the basket,50,50,1.000000,265.540,265.540
+2,Libero,turn on the stove and put the moka pot on it,43,50,0.860000,269.860,306.280
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,46,50,0.920000,243.239,266.180
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,47,50,0.940000,255.872,272.320
+5,Libero,pick up the book and place it in the back compartment of the caddy,50,50,1.000000,176.760,176.760
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,43,50,0.860000,236.279,277.400
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,48,50,0.960000,269.479,279.900
+8,Libero,put both moka pots on the stove,27,50,0.540000,402.815,461.320
+9,Libero,put the yellow and white mug in the microwave and close it,46,50,0.920000,268.804,289.700

@@ -1,0 +1,13 @@
+# Colugo
+
+## Remote
+origin	https://github.com/forXuyx/Colugo.git (fetch)
+origin	https://github.com/forXuyx/Colugo.git (push)
+
+## HEAD
+24a6f6abde3f54c5592f67571e8ddace731d2ba0
+
+## Status
+?? eval_libero10_step030000_8gpu.sh
+?? scripts/eval_libero_colugo.py
+?? train.sh

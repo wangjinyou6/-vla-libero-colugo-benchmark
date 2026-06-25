@@ -1,0 +1,13 @@
+# LIBERO
+
+## Remote
+origin	https://github.com/Lifelong-Robot-Learning/LIBERO.git (fetch)
+origin	https://github.com/Lifelong-Robot-Learning/LIBERO.git (push)
+
+## HEAD
+8f1084e3132a39270c3a13ebe37270a43ece2a01
+
+## Status
+ M libero/libero/benchmark/__init__.py
+ M libero/lifelong/evaluate.py
+ M libero/lifelong/metric.py

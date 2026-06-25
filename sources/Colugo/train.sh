@@ -1,0 +1,19 @@
+torchrun --standalone --nnodes 1 --nproc-per-node 8 scripts/train.py \
+  --pretrained_checkpoint pretrained/openvla-7b-prismatic/checkpoints/step-295000-epoch-40-loss=0.2200.pt \
+  --vla.type prism-dinosiglip-224px+oxe+diffusion \
+  --vla.data_mix oxe_magic_soup_local \
+  --vla.expected_world_size 8 \
+  --vla.global_batch_size 256 \
+  --vla.per_device_batch_size 32 \
+  --vla.learning_rate 2e-5 \
+  --data_root_dir /autodl-fs/data/xu/data/oxe \
+  --run_root_dir /root/autodl-tmp/Colugo/run/pretrained \
+  --run_id <optional_run_id_for_wandb> \
+  --image_aug <True_or_False> \
+  --wandb_project <your_wandb_project> \
+  --wandb_entity <your_wandb_entity> \
+  --save_interval <num_of_steps_to_save_checkpoint> \
+  --repeated_diffusion_steps 8 \
+  --Ta 16 \
+  --action_model_type DiT-L \
+  --is_resume False

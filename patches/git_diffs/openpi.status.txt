@@ -1,0 +1,11 @@
+# openpi
+
+## Remote
+origin	https://github.com/Physical-Intelligence/openpi.git (fetch)
+origin	https://github.com/Physical-Intelligence/openpi.git (push)
+
+## HEAD
+c23745b5ad24e98f66967ea795a07b2588ed6c79
+
+## Status
+ M packages/openpi-client/src/openpi_client/websocket_client_policy.py

@@ -1,0 +1,10 @@
+# openvla
+
+## Remote
+origin	https://github.com/openvla/openvla.git (fetch)
+origin	https://github.com/openvla/openvla.git (push)
+
+## HEAD
+c8f03f48af692657d3060c19588038c7220e9af9
+
+## Status

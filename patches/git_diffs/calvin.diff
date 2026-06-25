@@ -1,0 +1,26 @@
+diff --git a/calvin_models/requirements.txt b/calvin_models/requirements.txt
+index 8282805..eb00d73 100644
+--- a/calvin_models/requirements.txt
++++ b/calvin_models/requirements.txt
+@@ -16,7 +16,7 @@ MulticoreTSNE
+ gitpython
+ scipy
+ sentence-transformers
+-setuptools==57.5.0
++# setuptools==57.5.0
+ gym
+ moviepy
+ tqdm
+diff --git a/install.sh b/install.sh
+index fa33622..5ae72eb 100755
+--- a/install.sh
++++ b/install.sh
+@@ -1,7 +1,7 @@
+ #!/bin/bash
+ 
+ # Wheel is never depended on, but always needed. MulticoreTSNE requires lower CMake version
+-pip install wheel cmake==3.18.4
++pip install wheel cmake==3.18.4.post1
+ 
+ cd calvin_env/tacto
+ pip install -e .

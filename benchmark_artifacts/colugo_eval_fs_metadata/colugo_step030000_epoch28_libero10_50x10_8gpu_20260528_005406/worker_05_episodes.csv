@@ -1,0 +1,13 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,5,5,1,275,,11.364,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,13,13,1,270,,10.431,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,21,21,1,285,,11.460,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,29,29,1,322,,12.296,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,37,37,1,258,,10.103,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,45,45,1,273,,10.609,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,3,3,1,267,,10.361,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,11,11,1,262,,10.032,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,19,19,1,338,,12.597,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,27,27,1,255,,9.663,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,35,35,1,255,,9.763,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,43,43,1,298,,11.500,5,5

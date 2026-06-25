@@ -1,0 +1,137 @@
+/root/autodl-tmp/libero_benchmark_runs/envs/openpi_eval_venv/lib/python3.11/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO:root:Using train config: TrainConfig(name='pi0_fast_libero', project_name='openpi', exp_name=<PropagatingMissingType id='139814289865424'>, model=Pi0FASTConfig(action_dim=7, action_horizon=10, max_token_len=180, dtype='bfloat16', paligemma_variant='gemma_2b', fast_model_tokenizer=None, fast_model_tokenizer_kwargs={'fast_tokenizer_path': 'physical-intelligence/fast'}), weight_loader=CheckpointWeightLoader(params_path='gs://openpi-assets/checkpoints/pi0_fast_base/params'), pytorch_weight_path=None, pytorch_training_precision='bfloat16', lr_schedule=CosineDecaySchedule(warmup_steps=1000, peak_lr=2.5e-05, decay_steps=30000, decay_lr=2.5e-06), optimizer=AdamW(b1=0.9, b2=0.95, eps=1e-08, weight_decay=1e-10, clip_gradient_norm=1.0), ema_decay=0.99, freeze_filter=Nothing(), data=LeRobotLiberoDataConfig(repo_id='physical-intelligence/libero', assets=AssetsConfig(assets_dir=None, asset_id=None), base_config=DataConfig(repo_id=None, asset_id=None, norm_stats=None, repack_transforms=Group(inputs=(), outputs=()), data_transforms=Group(inputs=(), outputs=()), model_transforms=Group(inputs=(), outputs=()), use_quantile_norm=False, action_sequence_keys=('actions',), prompt_from_task=True, rlds_data_dir=None, action_space=None, datasets=()), extra_delta_transform=True), assets_base_dir='./assets', checkpoint_base_dir='./checkpoints', seed=42, batch_size=32, num_workers=2, num_train_steps=30000, log_interval=100, save_interval=1000, keep_period=5000, overwrite=False, resume=False, wandb_enabled=True, policy_metadata=None, fsdp_devices=1)
+INFO:root:Loading model...
+INFO:2026-05-28 00:40:11,563:jax._src.xla_bridge:925: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:jax._src.xla_bridge:Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-05-28 00:40:11,563:jax._src.xla_bridge:925: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:jax._src.xla_bridge:Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at 0x7f2ad73dcc10>
+INFO:absl:Restoring checkpoint from /root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0][thread=MainThread] No metadata found for any process_index, checkpoint_dir=/root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/params. time elapsed=0.00034618377685546875 seconds. If the checkpoint does not contain jax.Array then it is expected. If checkpoint contains jax.Array then it should lead to an error eventually; if no error is raised then it is a bug.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 972.9 MiB/s (total bytes: 5.4 GiB) (time elapsed: 5 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 5.73 seconds from /root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/params.
+A new version of the following files was downloaded from https://huggingface.co/physical-intelligence/fast:
+- processing_action_tokenizer.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/physical-intelligence/fast:
+- processing_action_tokenizer.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+INFO:root:Norm stats not found in /root/autodl-tmp/openpi/assets/pi0_fast_libero/physical-intelligence/libero, skipping.
+INFO:root:Loaded norm stats from /root/autodl-tmp/libero_benchmark_runs/weights/openpi_cache/openpi-assets/checkpoints/pi0_fast_libero/assets/physical-intelligence/libero
+INFO:root:Creating server (host: autodl-container-saw1l6b25s-12735ccf, ip: 127.0.0.1)
+INFO:websockets.server:server listening on 0.0.0.0:18000
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 34148) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 34148) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 43976) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 43976) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46788) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46788) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 35548) opened
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [319, 489, 443, 422, 291, 308, 308, 344, 324, 1642, 880, 268, 104, 265, 290, 1506, 777, 299, 278, 428, 289, 2022, 2044, 278, 875]
+Error decoding tokens: cannot reshape array of size 25 into shape (7)
+Tokens: [295, 1642, 540, 748, 315]
+Error decoding tokens: Decoded DCT coefficients have shape (19, 7), expected (10, 7)
+Tokens: [421, 461, 369, 675, 858, 364, 429, 271, 1530, 316, 293, 451, 286, 430, 729, 392, 273, 360, 499]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [334, 518, 422, 411, 439, 450, 429, 574, 228626, 918, 326, 258, 524, 551, 261, 257]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [319, 1896, 429, 321, 295, 804, 257, 378, 299, 449, 257, 334, 417, 589, 265, 290, 875, 297, 258, 295, 297, 1193, 274, 693, 274, 258, 476, 258, 356]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [455, 1040, 429, 364, 271, 736, 301, 610, 291, 759, 2002, 1246, 268, 248, 742, 1909, 266, 258, 438, 266, 258, 403, 258, 682, 2044, 416]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [443, 1037, 429, 666, 1629, 610, 528, 301, 278, 324, 279, 345, 416, 395, 274, 360, 530, 288]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [678, 364, 391, 351, 57709, 263, 226, 300, 296, 279, 311, 543, 392, 953, 413, 261, 256]
+Error decoding tokens: cannot reshape array of size 55 into shape (7)
+Tokens: [396, 415]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [422, 271, 429, 334, 283, 1383, 945]
+Error decoding tokens: cannot reshape array of size 93 into shape (7)
+Tokens: [389, 1905, 378, 295, 40136, 1947, 295, 335, 282, 593, 280, 382, 287, 442, 700, 301, 360, 515, 266, 416, 395, 288]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [443, 370, 348, 1220, 300, 308, 302, 273, 289, 424, 304, 641, 278, 293, 555, 278, 1306, 301, 360, 258, 437, 290, 395, 258, 403, 1926]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [348, 314, 322, 966, 348, 291, 424, 946, 280, 681, 310, 731, 279, 395, 413, 601, 396]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [369, 344, 308, 576, 424, 304, 775, 313, 311, 702, 1061, 360, 416, 274, 360, 416, 274, 360, 945]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [369, 398, 319, 573, 429, 304, 1218, 278, 310, 435, 279, 340, 530, 258, 524, 695, 392, 276]
+Error decoding tokens: cannot reshape array of size 78 into shape (7)
+Tokens: [334, 372, 291, 989, 471, 257, 256, 424, 295, 440, 700, 297, 360, 333, 258, 516, 268, 247, 516, 428, 294, 288, 437]
+Error decoding tokens: cannot reshape array of size 95 into shape (7)
+Tokens: [384, 289, 370, 323, 373, 369, 429, 905, 258, 402, 296, 1193, 297, 693, 273, 360, 413, 499]
+Error decoding tokens: cannot reshape array of size 83 into shape (7)
+Tokens: [1647, 335, 1540, 1447, 512, 364, 266, 322, 313, 1136, 258, 358, 311, 700, 297, 360, 413, 499]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [393, 263, 227, 64837, 404, 429, 289, 803, 1206, 360, 261, 260]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [1914, 424, 429, 364, 283, 1803, 273, 345, 258, 525, 327, 650, 355, 601, 360, 619, 355, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [309, 1590, 695, 258, 545, 271, 258, 558, 953, 953, 953, 395, 945]
+Error decoding tokens: cannot reshape array of size 47 into shape (7)
+Tokens: [253701, 254397, 1947, 1469, 853, 258, 256]
+Error decoding tokens: cannot reshape array of size 71 into shape (7)
+Tokens: [372, 1040, 424, 389, 371, 1976, 552, 303, 382, 767, 1308, 301, 268, 103, 265, 258, 486, 777, 294, 777, 291, 258, 679, 2044, 413]
+Error decoding tokens: cannot reshape array of size 18 into shape (7)
+Tokens: [291, 1703]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [295, 518, 294, 629, 456, 286, 471, 499]
+Error decoding tokens: cannot reshape array of size 30 into shape (7)
+Tokens: [309, 1275]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [377, 384, 357, 475, 605, 635, 404, 384, 265, 1353, 257, 1742, 358, 268, 104, 727, 278, 999, 290, 268, 103, 290, 258, 298, 345, 1498, 265, 274, 1155, 265, 258, 356, 278, 589, 266, 392]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [309, 1932, 532, 540, 678, 424, 359, 1494, 278, 310, 292, 279, 340, 834, 951, 413, 416, 413, 416, 777]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [309, 1932, 512, 540, 675, 424, 370, 272, 309, 301, 257, 466, 277, 279, 513, 280, 355, 416, 273, 416, 1213, 416, 413, 258]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [309, 1932, 489, 302, 660, 429, 341, 272, 482, 1506, 440, 279, 416, 340, 392, 273, 355, 499]
+Error decoding tokens: cannot reshape array of size 81 into shape (7)
+Tokens: [239150, 255091, 1947, 539, 261, 777, 256]
+Error decoding tokens: cannot reshape array of size 18 into shape (7)
+Tokens: [372, 1703]
+Error decoding tokens: cannot reshape array of size 55 into shape (7)
+Tokens: [456, 261, 1608]
+Error decoding tokens: cannot reshape array of size 110 into shape (7)
+Tokens: [294, 1472, 1065, 84403, 1703, 1947, 280, 304, 1027, 310, 1193, 274, 258, 505, 355, 471, 416, 945]
+Error decoding tokens: cannot reshape array of size 120 into shape (7)
+Tokens: [405, 1048, 294, 932, 335, 342, 272, 268, 242, 777, 334, 777, 295, 931, 951, 931, 951, 931]
+Error decoding tokens: cannot reshape array of size 20 into shape (7)
+Tokens: [448, 391, 359, 344, 344, 1447]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [533, 1040, 429, 331, 827]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [304, 459, 364, 344, 283, 557, 429, 265, 359, 272, 184093, 748, 582, 311, 345, 278, 326, 360, 931, 416, 276]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [102316, 21775, 583, 296, 302, 429, 271, 314, 528, 292, 486, 599, 278, 1016, 521, 292, 931, 273, 700, 515, 392, 945]
+Error decoding tokens: cannot reshape array of size 69 into shape (7)
+Tokens: [300, 503, 393, 339, 309, 207995, 429, 328, 289, 401, 273, 718, 358, 449, 293, 333, 278, 358, 327, 278, 457, 700, 301, 360, 456, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)
+Tokens: [271, 1896, 429, 302, 334, 435, 257, 904, 274, 268, 247, 777, 804, 258, 486, 777, 294, 777, 291, 258, 679, 2044, 413]
+Error decoding tokens: cannot reshape array of size 23 into shape (7)
+Tokens: [391, 373, 319, 456, 777]
+Error decoding tokens: Decoded DCT coefficients have shape (9, 7), expected (10, 7)
+Tokens: [319, 373, 271, 965, 853, 853, 689]
+Error decoding tokens: cannot reshape array of size 67 into shape (7)
+Tokens: [303, 393, 265, 495, 370, 502, 429, 1087, 396]
+Error decoding tokens: cannot reshape array of size 90 into shape (7)
+Tokens: [299, 1932, 512, 994, 424, 300, 1679, 875, 293, 345, 313, 479, 619, 471, 276]
+Error decoding tokens: cannot reshape array of size 94 into shape (7)
+Tokens: [317, 1999, 748, 429, 309, 311, 353, 274, 777, 326, 530, 360, 261, 257]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [319, 489, 443, 422, 291, 308, 308, 344, 324, 1642, 880, 268, 104, 265, 290, 1506, 777, 299, 278, 428, 289, 2022, 2044, 278, 875]
+Error decoding tokens: cannot reshape array of size 25 into shape (7)
+Tokens: [295, 1642, 540, 748, 315]
+Error decoding tokens: Decoded DCT coefficients have shape (19, 7), expected (10, 7)
+Tokens: [421, 461, 369, 675, 858, 364, 429, 271, 1530, 316, 293, 451, 286, 430, 729, 392, 273, 360, 499]
+Error decoding tokens: cannot reshape array of size 68 into shape (7)
+Tokens: [334, 518, 422, 411, 439, 450, 429, 574, 228626, 918, 326, 258, 524, 551, 261, 257]
+Error decoding tokens: Decoded DCT coefficients have shape (11, 7), expected (10, 7)INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 35548) closed

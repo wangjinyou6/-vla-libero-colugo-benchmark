@@ -1,0 +1,14 @@
+[2026-05-27T20:54:51] [worker 0 gpu 0] starting with 1 assignments
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 649, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 519, in main
+    return worker_main(args)
+           ^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 366, in worker_main
+    model = load_colugo(args)
+            ^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 211, in load_colugo
+    from transformers.modeling_utils import PreTrainedModel
+ModuleNotFoundError: No module named 'transformers'

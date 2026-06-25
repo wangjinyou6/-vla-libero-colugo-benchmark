@@ -1,0 +1,82 @@
+diff --git a/prismatic/vla/datasets/rlds/oxe/configs.py b/prismatic/vla/datasets/rlds/oxe/configs.py
+index 10d673d..8bd2f15 100644
+--- a/prismatic/vla/datasets/rlds/oxe/configs.py
++++ b/prismatic/vla/datasets/rlds/oxe/configs.py
+@@ -649,6 +649,35 @@ OXE_DATASET_CONFIGS = {
+         "state_encoding": StateEncoding.POS_EULER,
+         "action_encoding": ActionEncoding.EEF_POS,
+     },
++    ### LIBERO Finetuning Datasets
++    "libero_10_no_noops": {
++        "image_obs_keys": {"primary": "image", "secondary": None, "wrist": "wrist_image"},
++        "depth_obs_keys": {"primary": None, "secondary": None, "wrist": None},
++        "state_obs_keys": ["proprio"],
++        "state_encoding": StateEncoding.POS_EULER,
++        "action_encoding": ActionEncoding.EEF_POS,
++    },
++    "libero_goal_no_noops": {
++        "image_obs_keys": {"primary": "image", "secondary": None, "wrist": "wrist_image"},
++        "depth_obs_keys": {"primary": None, "secondary": None, "wrist": None},
++        "state_obs_keys": ["proprio"],
++        "state_encoding": StateEncoding.POS_EULER,
++        "action_encoding": ActionEncoding.EEF_POS,
++    },
++    "libero_object_no_noops": {
++        "image_obs_keys": {"primary": "image", "secondary": None, "wrist": "wrist_image"},
++        "depth_obs_keys": {"primary": None, "secondary": None, "wrist": None},
++        "state_obs_keys": ["proprio"],
++        "state_encoding": StateEncoding.POS_EULER,
++        "action_encoding": ActionEncoding.EEF_POS,
++    },
++    "libero_spatial_no_noops": {
++        "image_obs_keys": {"primary": "image", "secondary": None, "wrist": "wrist_image"},
++        "depth_obs_keys": {"primary": None, "secondary": None, "wrist": None},
++        "state_obs_keys": ["proprio"],
++        "state_encoding": StateEncoding.POS_EULER,
++        "action_encoding": ActionEncoding.EEF_POS,
++    },
+     ### Custom Finetuning Datasets
+     "custom_finetuning": {
+         "image_obs_keys": {"primary": "image", "secondary": None, "wrist": None},
+diff --git a/prismatic/vla/datasets/rlds/oxe/mixtures.py b/prismatic/vla/datasets/rlds/oxe/mixtures.py
+index e40e839..4c2c329 100644
+--- a/prismatic/vla/datasets/rlds/oxe/mixtures.py
++++ b/prismatic/vla/datasets/rlds/oxe/mixtures.py
+@@ -186,6 +186,12 @@ OXE_NAMED_MIXTURES: Dict[str, List[Tuple[str, float]]] = {
+     "droid": [
+         ("droid", 1.0),
+     ],
++    "libero": [
++        ("libero_10_no_noops", 1.0),
++        ("libero_goal_no_noops", 1.0),
++        ("libero_object_no_noops", 1.0),
++        ("libero_spatial_no_noops", 1.0),
++    ],
+     # === T-DROID Dataset ===
+     "tdroid_carrot_in_bowl": [
+         ("tdroid_carrot_in_bowl", 1.0),
+diff --git a/prismatic/vla/datasets/rlds/oxe/transforms.py b/prismatic/vla/datasets/rlds/oxe/transforms.py
+index c2f79e7..ed67a31 100644
+--- a/prismatic/vla/datasets/rlds/oxe/transforms.py
++++ b/prismatic/vla/datasets/rlds/oxe/transforms.py
+@@ -851,6 +851,11 @@ def calvin_dataset_transform(trajectory: Dict[str, Any]) -> Dict[str, Any]:
+     return trajectory
+ 
+ 
++def libero_dataset_transform(trajectory: Dict[str, Any]) -> Dict[str, Any]:
++    trajectory["observation"]["proprio"] = trajectory["observation"]["state"]
++    return trajectory
++
++
+ # === Registry ===
+ OXE_STANDARDIZATION_TRANSFORMS = {
+     "bridge_oxe": bridge_oxe_dataset_transform,
+@@ -931,4 +936,8 @@ OXE_STANDARDIZATION_TRANSFORMS = {
+     "close": ur_transform,
+     "fold": ur_transform,
+     "calvin": calvin_dataset_transform,
++    "libero_10_no_noops": libero_dataset_transform,
++    "libero_goal_no_noops": libero_dataset_transform,
++    "libero_object_no_noops": libero_dataset_transform,
++    "libero_spatial_no_noops": libero_dataset_transform,
+ }

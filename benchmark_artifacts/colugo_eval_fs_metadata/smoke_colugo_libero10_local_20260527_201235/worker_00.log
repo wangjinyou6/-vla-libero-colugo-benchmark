@@ -1,0 +1,5 @@
+[2026-05-27T20:12:36] [worker 0 gpu 0] starting with 1 assignments
+[2026-05-27T20:13:26] [worker 0 gpu 0] model loaded
+[2026-05-27T20:13:29] [worker 0 gpu 0] task 0: Libero | episodes=1
+[2026-05-27T20:13:30] [worker 0 gpu 0] task=00 episode=00 success=0 steps=10 elapsed=1.7s exception=RuntimeError('mat1 and mat2 must have the same dtype, but got BFloat16 and Float')
+[2026-05-27T20:13:31] [worker 0 gpu 0] finished 1 episodes

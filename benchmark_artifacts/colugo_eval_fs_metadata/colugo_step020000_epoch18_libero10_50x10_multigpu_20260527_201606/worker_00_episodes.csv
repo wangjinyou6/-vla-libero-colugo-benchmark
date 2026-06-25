@@ -1,0 +1,28 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,0,0,0,530,,19.152,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,8,8,0,530,,19.207,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,16,16,0,530,,19.015,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,24,24,0,530,,18.771,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,32,32,0,530,,18.915,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,40,40,0,530,,18.524,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,48,48,0,530,,19.004,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,6,6,0,530,,19.207,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,14,14,0,530,,19.382,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,22,22,0,530,,20.094,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,30,30,0,530,,19.390,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,38,38,0,530,,19.174,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,46,46,0,530,,19.190,0,0
+2,Libero,turn on the stove and put the moka pot on it,4,4,0,530,,17.631,0,0
+2,Libero,turn on the stove and put the moka pot on it,12,12,0,530,,17.912,0,0
+2,Libero,turn on the stove and put the moka pot on it,20,20,0,530,,17.972,0,0
+2,Libero,turn on the stove and put the moka pot on it,28,28,0,530,,17.672,0,0
+2,Libero,turn on the stove and put the moka pot on it,36,36,0,530,,17.690,0,0
+2,Libero,turn on the stove and put the moka pot on it,44,44,0,530,,17.547,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,2,2,0,530,,17.576,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,10,10,0,530,,18.343,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,18,18,0,530,,18.086,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,26,26,0,530,,18.112,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,34,34,0,530,,17.997,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,42,42,0,530,,18.169,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,0,0,0,530,,18.586,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,8,8,0,530,,18.448,0,0

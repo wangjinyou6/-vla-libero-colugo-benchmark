@@ -1,0 +1,74 @@
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/wandb/sdk/internal/internal_api.py:30: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+2026-05-27 04:02:53.207554: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-27 04:02:53.241928: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-05-27 04:02:53.241944: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-05-27 04:02:53.242836: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-05-27 04:02:53.247565: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-27 04:02:53.858189: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /root/miniconda3/envs/colugo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/utils/hub.py:124: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+2026-05-27 04:02:57.893038: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2256] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/configuration_utils.py", line 716, in _get_config_dict
+    config_dict = cls._dict_from_json_file(resolved_config_file)
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/configuration_utils.py", line 815, in _dict_from_json_file
+    return json.loads(text)
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/json_numpy.py", line 97, in loads
+    return _loads(
+  File "/root/miniconda3/envs/colugo/lib/python3.10/json/__init__.py", line 359, in loads
+    return cls(**kw).decode(s)
+  File "/root/miniconda3/envs/colugo/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/root/miniconda3/envs/colugo/lib/python3.10/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1296 column 31 (char 24563)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/autodl-tmp/libero_benchmark_runs/scripts/eval_openvla_oft_jsonl.py", line 169, in <module>
+    main()
+  File "/root/autodl-tmp/libero_benchmark_runs/scripts/eval_openvla_oft_jsonl.py", line 97, in main
+    model, action_head, proprio_projector, noisy_action_projector, processor = initialize_model(cfg)
+  File "/root/autodl-tmp/openvla-oft/experiments/robot/libero/run_libero_eval.py", line 149, in initialize_model
+    model = get_model(cfg)
+  File "/root/autodl-tmp/openvla-oft/experiments/robot/robot_utils.py", line 69, in get_model
+    model = get_vla(cfg)
+  File "/root/autodl-tmp/openvla-oft/experiments/robot/openvla_utils.py", line 282, in get_vla
+    vla = AutoModelForVision2Seq.from_pretrained(
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 523, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 942, in from_pretrained
+    return config_class.from_pretrained(pretrained_model_name_or_path, **kwargs)
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/configuration_utils.py", line 602, in from_pretrained
+    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/configuration_utils.py", line 631, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/root/miniconda3/envs/colugo/lib/python3.10/site-packages/transformers/configuration_utils.py", line 719, in _get_config_dict
+    raise EnvironmentError(
+OSError: It looks like the config file at '/root/autodl-tmp/libero_benchmark_runs/weights/openvla-oft/openvla-7b-oft-finetuned-libero-10/config.json' is not a valid JSON file.
+
+ERROR conda.cli.main_run:execute(124): `conda run python /root/autodl-tmp/libero_benchmark_runs/scripts/eval_openvla_oft_jsonl.py --repo-root /root/autodl-tmp/openvla-oft --model-name openvla-oft --pretrained-checkpoint /root/autodl-tmp/libero_benchmark_runs/weights/openvla-oft/openvla-7b-oft-finetuned-libero-10 --task-suite-name libero_10 --num-trials-per-task 50 --seed 7 --shard-rank 3 --num-shards 8 --jsonl-log /root/autodl-tmp/libero_benchmark_runs/logs/openvla-oft/run_shard_3.jsonl` failed. (See above for error)
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /root/autodl-tmp/libero_benchmark_runs/weights/openvla-oft/openvla-7b-oft-finetuned-libero-10/config.json.back.20260527_040308
+Updated config.json at: /root/autodl-tmp/libero_benchmark_runs/weights/openvla-oft/openvla-7b-oft-finetuned-libero-10/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+

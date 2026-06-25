@@ -1,0 +1,6 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,0,0,1,271,,10.744,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,1,1,1,393,,14.497,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,2,2,1,249,,9.800,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,3,3,1,296,,11.341,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,4,4,0,530,,19.339,0,0

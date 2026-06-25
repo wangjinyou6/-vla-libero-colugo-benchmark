@@ -1,0 +1,17 @@
+Launching worker 0 on GPU 0: 63 episodes
+Launching worker 1 on GPU 1: 63 episodes
+Launching worker 2 on GPU 2: 63 episodes
+Launching worker 3 on GPU 3: 63 episodes
+Launching worker 4 on GPU 4: 62 episodes
+Launching worker 5 on GPU 5: 62 episodes
+Launching worker 6 on GPU 6: 62 episodes
+Launching worker 7 on GPU 7: 62 episodes
+Worker 0 on GPU 0 finished
+Worker 1 on GPU 1 finished
+Worker 2 on GPU 2 finished
+Worker 3 on GPU 3 finished
+Worker 4 on GPU 4 finished
+Worker 5 on GPU 5 finished
+Worker 6 on GPU 6 finished
+Worker 7 on GPU 7 finished
+Evaluation complete. Results: /root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_libero10_50x10_8gpu_20260528_154705

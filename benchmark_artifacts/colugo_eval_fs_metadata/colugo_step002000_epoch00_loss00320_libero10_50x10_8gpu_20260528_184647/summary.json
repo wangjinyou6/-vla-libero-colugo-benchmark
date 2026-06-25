@@ -1,0 +1,139 @@
+{
+  "started_at": "2026-05-28T18:48:25",
+  "ended_at": "2026-05-28T19:07:46",
+  "checkpoint": "/root/autodl-tmp/colugo_eval_cache/colugo_step002000_epoch00_loss00320_eval/checkpoints/step-002000-epoch-00-loss=0.0320.pt",
+  "stats_path": "/root/autodl-tmp/colugo_eval_cache/colugo_step002000_epoch00_loss00320_eval/dataset_statistics_libero.json",
+  "unnorm_key": "libero_10_no_noops",
+  "task_suite_name": "libero_10",
+  "num_trials_per_task": 50,
+  "task_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "gpus": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "total_successes": 416,
+  "total_trials": 500,
+  "success_rate": 0.832,
+  "tasks": [
+    {
+      "task_id": 0,
+      "task_name": "Libero",
+      "task_description": "put both the alphabet soup and the tomato sauce in the basket",
+      "successes": 41,
+      "trials": 50,
+      "success_rate": "0.820000",
+      "mean_steps_success": "288.024",
+      "mean_steps_all": "331.580"
+    },
+    {
+      "task_id": 1,
+      "task_name": "Libero",
+      "task_description": "put both the cream cheese box and the butter in the basket",
+      "successes": 49,
+      "trials": 50,
+      "success_rate": "0.980000",
+      "mean_steps_success": "274.184",
+      "mean_steps_all": "279.300"
+    },
+    {
+      "task_id": 2,
+      "task_name": "Libero",
+      "task_description": "turn on the stove and put the moka pot on it",
+      "successes": 41,
+      "trials": 50,
+      "success_rate": "0.820000",
+      "mean_steps_success": "265.000",
+      "mean_steps_all": "312.700"
+    },
+    {
+      "task_id": 3,
+      "task_name": "Libero",
+      "task_description": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "successes": 34,
+      "trials": 50,
+      "success_rate": "0.680000",
+      "mean_steps_success": "228.471",
+      "mean_steps_all": "324.960"
+    },
+    {
+      "task_id": 4,
+      "task_name": "Libero",
+      "task_description": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      "successes": 44,
+      "trials": 50,
+      "success_rate": "0.880000",
+      "mean_steps_success": "251.273",
+      "mean_steps_all": "284.720"
+    },
+    {
+      "task_id": 5,
+      "task_name": "Libero",
+      "task_description": "pick up the book and place it in the back compartment of the caddy",
+      "successes": 50,
+      "trials": 50,
+      "success_rate": "1.000000",
+      "mean_steps_success": "180.480",
+      "mean_steps_all": "180.480"
+    },
+    {
+      "task_id": 6,
+      "task_name": "Libero",
+      "task_description": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      "successes": 41,
+      "trials": 50,
+      "success_rate": "0.820000",
+      "mean_steps_success": "235.805",
+      "mean_steps_all": "288.760"
+    },
+    {
+      "task_id": 7,
+      "task_name": "Libero",
+      "task_description": "put both the alphabet soup and the cream cheese box in the basket",
+      "successes": 49,
+      "trials": 50,
+      "success_rate": "0.980000",
+      "mean_steps_success": "262.000",
+      "mean_steps_all": "267.360"
+    },
+    {
+      "task_id": 8,
+      "task_name": "Libero",
+      "task_description": "put both moka pots on the stove",
+      "successes": 24,
+      "trials": 50,
+      "success_rate": "0.480000",
+      "mean_steps_success": "418.750",
+      "mean_steps_all": "476.600"
+    },
+    {
+      "task_id": 9,
+      "task_name": "Libero",
+      "task_description": "put the yellow and white mug in the microwave and close it",
+      "successes": 43,
+      "trials": 50,
+      "success_rate": "0.860000",
+      "mean_steps_success": "281.395",
+      "mean_steps_all": "316.200"
+    }
+  ],
+  "colugo_commit": "24a6f6abde3f54c5592f67571e8ddace731d2ba0",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "output_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00320_libero10_50x10_8gpu_20260528_184647"
+}

@@ -1,0 +1,2 @@
+task_id,task_name,task_description,successes,trials,success_rate,mean_steps_success,mean_steps_all
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,0,1,0.000000,0.000,90.000

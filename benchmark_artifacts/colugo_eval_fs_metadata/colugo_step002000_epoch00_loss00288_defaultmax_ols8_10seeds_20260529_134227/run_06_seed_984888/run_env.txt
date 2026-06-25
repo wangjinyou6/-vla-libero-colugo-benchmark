@@ -1,0 +1,15 @@
+CHECKPOINT_SRC=/root/autodl-fs/xyx_file/libero_train/step-002000-epoch-00-loss=0.0288.pt
+CONFIG_SRC=/root/autodl-fs/xyx_file/colugo_pretrained/config.json
+LIBERO_STATS_SRC=/root/autodl-fs/xyx_file/colugo_pretrained/dataset_statistics_libero.json
+CACHE_RUN_DIR=/root/autodl-tmp/colugo_eval_cache/colugo_step002000_epoch00_loss00288_maxsteps700_eval
+GPUS=0,1,2,3,4,5,6,7
+TASK_SUITE=libero_10
+TASK_IDS=0-9
+NUM_TRIALS_PER_TASK=50
+SEED=984888
+OPEN_LOOP_STEPS=8
+MAX_STEPS=<unset; default libero_10 max_steps=520>
+COPY_CHECKPOINT_LOCAL=1
+OUTPUT_DIR=/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_06_seed_984888
+LOAD_STAGGER_SECONDS=60
+CPU_THREADS_PER_WORKER=8

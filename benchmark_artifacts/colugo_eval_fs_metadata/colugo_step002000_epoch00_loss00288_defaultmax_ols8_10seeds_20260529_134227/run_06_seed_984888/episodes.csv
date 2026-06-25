@@ -1,0 +1,501 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,0,0,1,310,,11.576,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,1,1,1,267,,10.550,1,1
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,2,2,1,326,,12.518,2,2
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,3,3,1,263,,10.741,3,3
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,4,4,1,301,,11.561,4,4
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,5,5,0,530,,20.902,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,6,6,1,297,,11.245,6,6
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,7,7,1,259,,10.308,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,8,8,1,314,,11.880,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,9,9,1,261,,10.132,1,1
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,10,10,1,290,,11.197,2,2
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,11,11,1,276,,10.497,3,3
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,12,12,1,275,,10.593,4,4
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,13,13,1,259,,10.886,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,14,14,0,530,,18.722,6,6
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,15,15,1,285,,10.848,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,16,16,1,291,,10.847,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,17,17,1,306,,11.707,1,1
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,18,18,1,360,,12.898,2,2
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,19,19,1,278,,10.571,3,3
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,20,20,1,291,,10.844,4,4
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,21,21,1,272,,10.910,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,22,22,1,250,,9.786,6,6
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,23,23,1,264,,10.205,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,24,24,1,247,,9.355,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,25,25,1,266,,10.392,1,1
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,26,26,0,530,,18.190,2,2
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,27,27,1,295,,11.156,3,3
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,28,28,1,402,,14.938,4,4
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,29,29,1,307,,12.256,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,30,30,1,256,,10.002,6,6
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,31,31,0,530,,18.868,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,32,32,0,530,,18.958,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,33,33,1,259,,9.809,1,1
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,34,34,1,278,,10.176,2,2
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,35,35,1,262,,10.107,3,3
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,36,36,1,275,,10.674,4,4
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,37,37,1,270,,10.602,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,38,38,0,530,,18.529,6,6
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,39,39,1,271,,10.558,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,40,40,1,285,,10.493,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,41,41,0,530,,18.805,1,1
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,42,42,1,296,,11.275,2,2
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,43,43,1,273,,10.445,3,3
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,44,44,1,284,,10.626,4,4
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,45,45,1,274,,11.124,5,5
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,46,46,1,256,,9.816,6,6
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,47,47,1,266,,10.093,7,7
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,48,48,1,251,,9.492,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,49,49,1,338,,12.782,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,0,0,1,248,,9.190,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,1,1,1,283,,10.704,3,3
+1,Libero,put both the cream cheese box and the butter in the basket,2,2,1,253,,9.540,4,4
+1,Libero,put both the cream cheese box and the butter in the basket,3,3,1,258,,10.286,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,4,4,1,256,,9.500,6,6
+1,Libero,put both the cream cheese box and the butter in the basket,5,5,1,258,,9.801,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,6,6,1,255,,9.594,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,7,7,0,530,,18.384,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,8,8,1,276,,10.185,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,9,9,1,264,,10.009,3,3
+1,Libero,put both the cream cheese box and the butter in the basket,10,10,1,253,,9.589,4,4
+1,Libero,put both the cream cheese box and the butter in the basket,11,11,1,271,,10.709,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,12,12,1,270,,9.887,6,6
+1,Libero,put both the cream cheese box and the butter in the basket,13,13,1,277,,10.524,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,14,14,1,273,,9.948,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,15,15,1,256,,9.591,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,16,16,1,257,,9.631,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,17,17,1,323,,12.311,3,3
+1,Libero,put both the cream cheese box and the butter in the basket,18,18,1,255,,9.513,4,4
+1,Libero,put both the cream cheese box and the butter in the basket,19,19,1,275,,11.076,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,20,20,1,274,,10.113,6,6
+1,Libero,put both the cream cheese box and the butter in the basket,21,21,1,259,,9.966,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,22,22,1,299,,11.272,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,23,23,1,257,,9.700,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,24,24,1,252,,9.280,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,25,25,1,268,,9.939,3,3
+1,Libero,put both the cream cheese box and the butter in the basket,26,26,1,246,,9.342,4,4
+1,Libero,put both the cream cheese box and the butter in the basket,27,27,1,249,,9.831,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,28,28,1,261,,9.505,6,6
+1,Libero,put both the cream cheese box and the butter in the basket,29,29,1,280,,10.320,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,30,30,1,258,,9.758,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,31,31,1,249,,9.282,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,32,32,1,334,,11.871,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,33,33,1,511,,18.357,3,3
+1,Libero,put both the cream cheese box and the butter in the basket,34,34,1,241,,9.103,4,4
+1,Libero,put both the cream cheese box and the butter in the basket,35,35,1,261,,10.460,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,36,36,1,262,,9.592,6,6
+1,Libero,put both the cream cheese box and the butter in the basket,37,37,1,249,,9.364,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,38,38,1,250,,9.654,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,39,39,1,273,,10.160,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,40,40,1,258,,9.733,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,41,41,1,299,,11.371,3,3
+1,Libero,put both the cream cheese box and the butter in the basket,42,42,0,530,,18.897,4,4
+1,Libero,put both the cream cheese box and the butter in the basket,43,43,1,260,,10.494,5,5
+1,Libero,put both the cream cheese box and the butter in the basket,44,44,1,283,,10.277,6,6
+1,Libero,put both the cream cheese box and the butter in the basket,45,45,1,264,,9.935,7,7
+1,Libero,put both the cream cheese box and the butter in the basket,46,46,1,248,,9.281,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,47,47,1,257,,9.768,1,1
+1,Libero,put both the cream cheese box and the butter in the basket,48,48,1,256,,9.453,2,2
+1,Libero,put both the cream cheese box and the butter in the basket,49,49,1,254,,9.683,3,3
+2,Libero,turn on the stove and put the moka pot on it,0,0,1,230,,7.818,4,4
+2,Libero,turn on the stove and put the moka pot on it,1,1,1,255,,8.834,5,5
+2,Libero,turn on the stove and put the moka pot on it,2,2,1,256,,8.452,6,6
+2,Libero,turn on the stove and put the moka pot on it,3,3,1,280,,9.273,7,7
+2,Libero,turn on the stove and put the moka pot on it,4,4,1,250,,8.364,0,0
+2,Libero,turn on the stove and put the moka pot on it,5,5,1,265,,8.746,1,1
+2,Libero,turn on the stove and put the moka pot on it,6,6,1,279,,9.306,2,2
+2,Libero,turn on the stove and put the moka pot on it,7,7,0,530,,17.839,3,3
+2,Libero,turn on the stove and put the moka pot on it,8,8,1,249,,8.253,4,4
+2,Libero,turn on the stove and put the moka pot on it,9,9,0,530,,17.738,5,5
+2,Libero,turn on the stove and put the moka pot on it,10,10,1,260,,8.958,6,6
+2,Libero,turn on the stove and put the moka pot on it,11,11,1,260,,8.688,7,7
+2,Libero,turn on the stove and put the moka pot on it,12,12,1,288,,9.353,0,0
+2,Libero,turn on the stove and put the moka pot on it,13,13,1,276,,9.370,1,1
+2,Libero,turn on the stove and put the moka pot on it,14,14,1,244,,8.284,2,2
+2,Libero,turn on the stove and put the moka pot on it,15,15,1,240,,8.151,3,3
+2,Libero,turn on the stove and put the moka pot on it,16,16,1,306,,10.226,4,4
+2,Libero,turn on the stove and put the moka pot on it,17,17,1,490,,16.777,5,5
+2,Libero,turn on the stove and put the moka pot on it,18,18,1,288,,9.605,6,6
+2,Libero,turn on the stove and put the moka pot on it,19,19,1,261,,8.690,7,7
+2,Libero,turn on the stove and put the moka pot on it,20,20,1,262,,8.685,0,0
+2,Libero,turn on the stove and put the moka pot on it,21,21,1,241,,8.071,1,1
+2,Libero,turn on the stove and put the moka pot on it,22,22,1,227,,7.726,2,2
+2,Libero,turn on the stove and put the moka pot on it,23,23,1,307,,10.522,3,3
+2,Libero,turn on the stove and put the moka pot on it,24,24,1,275,,9.363,4,4
+2,Libero,turn on the stove and put the moka pot on it,25,25,1,279,,9.608,5,5
+2,Libero,turn on the stove and put the moka pot on it,26,26,1,265,,8.853,6,6
+2,Libero,turn on the stove and put the moka pot on it,27,27,1,258,,8.708,7,7
+2,Libero,turn on the stove and put the moka pot on it,28,28,1,234,,7.915,0,0
+2,Libero,turn on the stove and put the moka pot on it,29,29,1,288,,9.626,1,1
+2,Libero,turn on the stove and put the moka pot on it,30,30,1,267,,9.064,2,2
+2,Libero,turn on the stove and put the moka pot on it,31,31,1,268,,9.160,3,3
+2,Libero,turn on the stove and put the moka pot on it,32,32,1,252,,8.630,4,4
+2,Libero,turn on the stove and put the moka pot on it,33,33,0,530,,18.145,5,5
+2,Libero,turn on the stove and put the moka pot on it,34,34,1,256,,8.554,6,6
+2,Libero,turn on the stove and put the moka pot on it,35,35,1,269,,9.102,7,7
+2,Libero,turn on the stove and put the moka pot on it,36,36,1,386,,12.747,0,0
+2,Libero,turn on the stove and put the moka pot on it,37,37,1,261,,8.796,1,1
+2,Libero,turn on the stove and put the moka pot on it,38,38,1,379,,12.882,2,2
+2,Libero,turn on the stove and put the moka pot on it,39,39,1,339,,11.421,3,3
+2,Libero,turn on the stove and put the moka pot on it,40,40,1,299,,10.233,4,4
+2,Libero,turn on the stove and put the moka pot on it,41,41,1,239,,8.710,5,5
+2,Libero,turn on the stove and put the moka pot on it,42,42,1,247,,8.334,6,6
+2,Libero,turn on the stove and put the moka pot on it,43,43,1,311,,10.311,7,7
+2,Libero,turn on the stove and put the moka pot on it,44,44,1,341,,11.366,0,0
+2,Libero,turn on the stove and put the moka pot on it,45,45,1,256,,8.708,1,1
+2,Libero,turn on the stove and put the moka pot on it,46,46,1,273,,9.460,2,2
+2,Libero,turn on the stove and put the moka pot on it,47,47,1,293,,10.034,3,3
+2,Libero,turn on the stove and put the moka pot on it,48,48,1,267,,8.943,4,4
+2,Libero,turn on the stove and put the moka pot on it,49,49,1,271,,9.578,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,0,0,1,248,,8.886,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,1,1,1,230,,8.580,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,2,2,1,249,,8.922,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,3,3,1,244,,8.950,1,1
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,4,4,1,230,,8.366,2,2
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,5,5,1,220,,8.329,3,3
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,6,6,0,530,,17.783,4,4
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,7,7,1,224,,8.633,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,8,8,1,250,,9.159,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,9,9,1,233,,8.423,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,10,10,1,239,,8.771,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,11,11,1,236,,8.994,1,1
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,12,12,1,229,,8.569,2,2
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,13,13,1,278,,10.342,3,3
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,14,14,1,263,,9.489,4,4
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,15,15,1,238,,9.063,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,16,16,1,239,,8.564,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,17,17,1,236,,8.668,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,18,18,1,218,,8.081,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,19,19,1,230,,8.605,1,1
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,20,20,1,225,,8.436,2,2
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,21,21,1,251,,9.538,3,3
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,22,22,0,530,,17.705,4,4
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,23,23,1,261,,10.043,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,24,24,1,233,,8.458,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,25,25,1,224,,8.315,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,26,26,0,530,,17.408,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,27,27,1,251,,9.119,1,1
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,28,28,0,530,,17.547,2,2
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,29,29,1,234,,8.863,3,3
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,30,30,1,253,,9.466,4,4
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,31,31,1,234,,9.034,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,32,32,0,530,,18.223,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,33,33,1,236,,8.642,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,34,34,1,280,,10.052,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,35,35,1,234,,8.680,1,1
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,36,36,1,227,,8.553,2,2
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,37,37,1,222,,8.310,3,3
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,38,38,1,224,,8.034,4,4
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,39,39,1,219,,8.518,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,40,40,1,221,,8.204,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,41,41,1,220,,7.952,7,7
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,42,42,0,530,,17.715,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,43,43,1,250,,8.945,1,1
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,44,44,1,251,,9.399,2,2
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,45,45,1,225,,8.434,3,3
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,46,46,1,271,,9.744,4,4
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,47,47,1,212,,8.156,5,5
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,48,48,1,227,,8.531,6,6
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,49,49,1,234,,8.651,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,0,0,1,240,,9.007,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,1,1,1,232,,8.733,1,1
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,2,2,1,266,,9.975,2,2
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,3,3,1,258,,10.057,3,3
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,4,4,1,232,,8.680,4,4
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,5,5,1,309,,12.075,5,5
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,6,6,1,238,,8.934,6,6
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,7,7,0,530,,18.837,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,8,8,1,234,,9.094,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,9,9,1,260,,9.708,1,1
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,10,10,1,253,,9.757,2,2
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,11,11,1,255,,9.589,3,3
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,12,12,1,234,,9.004,4,4
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,13,13,1,232,,9.309,5,5
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,14,14,1,239,,9.729,6,6
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,15,15,1,335,,12.253,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,16,16,1,245,,9.296,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,17,17,1,255,,9.545,1,1
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,18,18,1,242,,9.259,2,2
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,19,19,0,530,,19.113,3,3
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,20,20,1,246,,9.250,4,4
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,21,21,1,211,,8.781,5,5
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,22,22,1,242,,9.994,6,6
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,23,23,1,243,,9.202,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,24,24,1,274,,10.340,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,25,25,0,530,,18.643,1,1
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,26,26,0,530,,18.452,2,2
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,27,27,1,221,,8.645,3,3
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,28,28,1,240,,9.238,4,4
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,29,29,1,242,,9.682,5,5
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,30,30,1,232,,8.826,6,6
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,31,31,1,253,,9.353,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,32,32,1,239,,9.290,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,33,33,1,260,,10.780,1,1
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,34,34,1,245,,9.579,2,2
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,35,35,1,237,,9.249,3,3
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,36,36,0,530,,18.529,4,4
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,37,37,1,282,,11.333,5,5
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,38,38,1,239,,8.920,6,6
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,39,39,1,225,,8.290,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,40,40,1,310,,11.823,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,41,41,1,255,,9.720,1,1
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,42,42,1,255,,9.424,2,2
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,43,43,1,255,,9.798,3,3
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,44,44,1,246,,9.243,4,4
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,45,45,0,530,,19.417,5,5
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,46,46,1,246,,9.135,6,6
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,47,47,1,256,,9.410,7,7
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,48,48,1,238,,9.086,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,49,49,0,530,,19.225,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,0,0,1,194,,6.878,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,1,1,1,175,,6.106,3,3
+5,Libero,pick up the book and place it in the back compartment of the caddy,2,2,1,170,,5.966,4,4
+5,Libero,pick up the book and place it in the back compartment of the caddy,3,3,1,165,,6.174,5,5
+5,Libero,pick up the book and place it in the back compartment of the caddy,4,4,1,171,,5.927,6,6
+5,Libero,pick up the book and place it in the back compartment of the caddy,5,5,1,169,,5.665,7,7
+5,Libero,pick up the book and place it in the back compartment of the caddy,6,6,0,530,,17.107,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,7,7,1,173,,6.056,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,8,8,1,165,,5.744,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,9,9,1,174,,6.311,3,3
+5,Libero,pick up the book and place it in the back compartment of the caddy,10,10,1,166,,5.694,4,4
+5,Libero,pick up the book and place it in the back compartment of the caddy,11,11,1,170,,6.523,5,5
+5,Libero,pick up the book and place it in the back compartment of the caddy,12,12,1,168,,5.759,6,6
+5,Libero,pick up the book and place it in the back compartment of the caddy,13,13,0,530,,16.942,7,7
+5,Libero,pick up the book and place it in the back compartment of the caddy,14,14,1,197,,6.839,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,15,15,1,160,,5.654,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,16,16,1,162,,5.749,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,17,17,1,176,,6.036,3,3
+5,Libero,pick up the book and place it in the back compartment of the caddy,18,18,1,170,,5.929,4,4
+5,Libero,pick up the book and place it in the back compartment of the caddy,19,19,1,185,,6.801,5,5
+5,Libero,pick up the book and place it in the back compartment of the caddy,20,20,1,182,,6.272,6,6
+5,Libero,pick up the book and place it in the back compartment of the caddy,21,21,1,171,,5.929,7,7
+5,Libero,pick up the book and place it in the back compartment of the caddy,22,22,1,179,,6.245,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,23,23,1,167,,5.937,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,24,24,1,182,,6.216,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,25,25,1,181,,6.371,3,3
+5,Libero,pick up the book and place it in the back compartment of the caddy,26,26,1,159,,5.474,4,4
+5,Libero,pick up the book and place it in the back compartment of the caddy,27,27,1,207,,7.796,5,5
+5,Libero,pick up the book and place it in the back compartment of the caddy,28,28,1,166,,5.636,6,6
+5,Libero,pick up the book and place it in the back compartment of the caddy,29,29,1,167,,5.674,7,7
+5,Libero,pick up the book and place it in the back compartment of the caddy,30,30,1,221,,7.559,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,31,31,1,183,,6.297,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,32,32,1,191,,6.561,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,33,33,1,197,,6.946,3,3
+5,Libero,pick up the book and place it in the back compartment of the caddy,34,34,1,195,,6.658,4,4
+5,Libero,pick up the book and place it in the back compartment of the caddy,35,35,1,178,,6.677,5,5
+5,Libero,pick up the book and place it in the back compartment of the caddy,36,36,1,190,,6.475,6,6
+5,Libero,pick up the book and place it in the back compartment of the caddy,37,37,1,181,,6.116,7,7
+5,Libero,pick up the book and place it in the back compartment of the caddy,38,38,1,173,,6.065,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,39,39,1,162,,5.795,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,40,40,1,170,,6.067,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,41,41,1,172,,6.119,3,3
+5,Libero,pick up the book and place it in the back compartment of the caddy,42,42,1,158,,5.636,4,4
+5,Libero,pick up the book and place it in the back compartment of the caddy,43,43,1,166,,6.199,5,5
+5,Libero,pick up the book and place it in the back compartment of the caddy,44,44,1,174,,6.020,6,6
+5,Libero,pick up the book and place it in the back compartment of the caddy,45,45,1,182,,6.227,7,7
+5,Libero,pick up the book and place it in the back compartment of the caddy,46,46,1,159,,5.612,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,47,47,1,164,,5.863,1,1
+5,Libero,pick up the book and place it in the back compartment of the caddy,48,48,1,177,,5.999,2,2
+5,Libero,pick up the book and place it in the back compartment of the caddy,49,49,1,173,,6.132,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,0,0,1,232,,8.315,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,1,1,234,,8.850,5,5
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,2,2,1,226,,8.047,6,6
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,3,3,1,217,,7.787,7,7
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,4,4,1,230,,8.387,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,5,5,1,232,,8.464,1,1
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,6,6,1,215,,7.711,2,2
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,7,7,1,220,,7.969,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,8,8,1,225,,8.126,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,9,9,0,530,,18.290,5,5
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,10,1,238,,8.456,6,6
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,11,11,1,319,,10.942,7,7
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,12,12,1,222,,8.278,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,13,13,1,216,,7.843,1,1
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,14,14,0,530,,17.836,2,2
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,15,15,1,254,,9.429,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,16,16,1,272,,9.774,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,17,17,1,382,,14.118,5,5
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,18,18,1,230,,8.127,6,6
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,19,19,1,223,,7.829,7,7
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,20,20,0,530,,19.002,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,21,21,0,530,,17.702,1,1
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,22,22,1,201,,7.436,2,2
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,23,23,1,218,,8.251,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,24,24,1,268,,9.420,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,25,25,1,273,,10.242,5,5
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,26,26,0,530,,18.083,6,6
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,27,27,0,530,,17.521,7,7
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,28,28,1,275,,9.936,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,29,29,1,217,,8.042,1,1
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,30,30,1,225,,8.091,2,2
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,31,31,1,232,,8.767,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,32,32,1,229,,8.168,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,33,33,1,234,,8.982,5,5
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,34,34,0,530,,18.543,6,6
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,35,35,1,324,,11.290,7,7
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,36,36,1,266,,9.716,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,37,37,1,202,,7.552,1,1
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,38,38,0,530,,18.030,2,2
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,39,39,1,265,,9.844,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,40,40,1,225,,8.060,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,41,41,1,228,,9.022,5,5
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,42,42,1,217,,7.667,6,6
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,43,43,1,230,,8.279,7,7
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,44,44,1,244,,8.805,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,45,45,1,230,,8.463,1,1
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,46,46,1,225,,8.124,2,2
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,47,47,1,251,,9.266,3,3
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,48,48,1,213,,8.080,4,4
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,49,49,1,395,,14.558,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,0,0,1,250,,8.532,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,1,1,1,262,,9.287,7,7
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,2,2,1,275,,9.715,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,3,3,1,273,,9.801,1,1
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,4,4,1,282,,9.694,2,2
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,5,5,1,298,,10.302,3,3
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,6,6,1,281,,9.681,4,4
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,7,7,1,254,,9.237,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,8,8,0,530,,18.025,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,9,9,1,273,,9.335,7,7
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,10,10,1,318,,11.036,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,11,11,1,255,,8.954,1,1
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,12,12,1,504,,16.664,2,2
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,13,13,1,265,,9.433,3,3
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,14,14,1,283,,9.854,4,4
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,15,15,1,250,,9.295,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,16,16,1,256,,8.704,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,17,17,1,244,,8.491,7,7
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,18,18,1,234,,8.623,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,19,19,1,263,,9.134,1,1
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,20,20,1,241,,8.450,2,2
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,21,21,1,250,,8.958,3,3
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,22,22,1,264,,9.130,4,4
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,23,23,0,530,,17.951,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,24,24,1,386,,13.524,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,25,25,1,273,,9.430,7,7
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,26,26,1,278,,9.773,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,27,27,1,279,,9.717,1,1
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,28,28,1,270,,9.544,2,2
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,29,29,0,530,,17.632,3,3
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,30,30,1,291,,9.918,4,4
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,31,31,1,267,,9.906,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,32,32,1,267,,9.369,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,33,33,1,278,,9.588,7,7
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,34,34,0,530,,17.447,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,35,35,1,275,,9.727,1,1
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,36,36,1,243,,8.682,2,2
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,37,37,1,267,,9.658,3,3
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,38,38,1,269,,9.285,4,4
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,39,39,1,226,,8.534,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,40,40,1,236,,8.483,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,41,41,1,243,,8.361,7,7
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,42,42,1,257,,9.006,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,43,43,1,262,,9.309,1,1
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,44,44,1,274,,9.756,2,2
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,45,45,1,297,,10.246,3,3
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,46,46,1,256,,8.754,4,4
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,47,47,1,248,,9.157,5,5
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,48,48,1,241,,8.410,6,6
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,49,49,1,265,,8.982,7,7
+8,Libero,put both moka pots on the stove,0,0,1,371,,12.500,0,0
+8,Libero,put both moka pots on the stove,1,1,0,530,,17.071,1,1
+8,Libero,put both moka pots on the stove,2,2,0,530,,17.316,2,2
+8,Libero,put both moka pots on the stove,3,3,1,366,,12.439,3,3
+8,Libero,put both moka pots on the stove,4,4,0,530,,17.223,4,4
+8,Libero,put both moka pots on the stove,5,5,0,530,,18.056,5,5
+8,Libero,put both moka pots on the stove,6,6,0,530,,16.929,6,6
+8,Libero,put both moka pots on the stove,7,7,1,415,,13.494,7,7
+8,Libero,put both moka pots on the stove,8,8,0,530,,17.534,0,0
+8,Libero,put both moka pots on the stove,9,9,0,530,,17.591,1,1
+8,Libero,put both moka pots on the stove,10,10,1,389,,13.023,2,2
+8,Libero,put both moka pots on the stove,11,11,1,376,,13.163,3,3
+8,Libero,put both moka pots on the stove,12,12,0,530,,17.470,4,4
+8,Libero,put both moka pots on the stove,13,13,1,510,,17.638,5,5
+8,Libero,put both moka pots on the stove,14,14,1,364,,11.917,6,6
+8,Libero,put both moka pots on the stove,15,15,1,358,,11.766,7,7
+8,Libero,put both moka pots on the stove,16,16,1,455,,15.338,0,0
+8,Libero,put both moka pots on the stove,17,17,1,434,,14.683,1,1
+8,Libero,put both moka pots on the stove,18,18,1,412,,13.865,2,2
+8,Libero,put both moka pots on the stove,19,19,1,424,,14.214,3,3
+8,Libero,put both moka pots on the stove,20,20,0,530,,17.432,4,4
+8,Libero,put both moka pots on the stove,21,21,0,530,,17.930,5,5
+8,Libero,put both moka pots on the stove,22,22,1,394,,13.020,6,6
+8,Libero,put both moka pots on the stove,23,23,1,422,,13.770,7,7
+8,Libero,put both moka pots on the stove,24,24,1,402,,13.528,0,0
+8,Libero,put both moka pots on the stove,25,25,1,413,,13.791,1,1
+8,Libero,put both moka pots on the stove,26,26,0,530,,16.950,2,2
+8,Libero,put both moka pots on the stove,27,27,0,530,,18.097,3,3
+8,Libero,put both moka pots on the stove,28,28,0,530,,17.199,4,4
+8,Libero,put both moka pots on the stove,29,29,0,530,,18.142,5,5
+8,Libero,put both moka pots on the stove,30,30,1,497,,15.965,6,6
+8,Libero,put both moka pots on the stove,31,31,1,384,,12.627,7,7
+8,Libero,put both moka pots on the stove,32,32,1,413,,14.170,0,0
+8,Libero,put both moka pots on the stove,33,33,1,410,,13.984,1,1
+8,Libero,put both moka pots on the stove,34,34,1,360,,11.982,2,2
+8,Libero,put both moka pots on the stove,35,35,0,530,,17.824,3,3
+8,Libero,put both moka pots on the stove,36,36,1,409,,13.341,4,4
+8,Libero,put both moka pots on the stove,37,37,0,530,,18.080,5,5
+8,Libero,put both moka pots on the stove,38,38,0,530,,16.801,6,6
+8,Libero,put both moka pots on the stove,39,39,0,530,,17.621,7,7
+8,Libero,put both moka pots on the stove,40,40,1,389,,13.093,0,0
+8,Libero,put both moka pots on the stove,41,41,0,530,,17.514,1,1
+8,Libero,put both moka pots on the stove,42,42,0,530,,17.256,2,2
+8,Libero,put both moka pots on the stove,43,43,1,472,,16.017,3,3
+8,Libero,put both moka pots on the stove,44,44,1,349,,11.623,4,4
+8,Libero,put both moka pots on the stove,45,45,1,364,,12.630,5,5
+8,Libero,put both moka pots on the stove,46,46,0,530,,16.986,6,6
+8,Libero,put both moka pots on the stove,47,47,1,410,,13.705,7,7
+8,Libero,put both moka pots on the stove,48,48,0,530,,17.667,0,0
+8,Libero,put both moka pots on the stove,49,49,1,376,,12.490,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,0,0,1,256,,9.306,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,1,1,1,246,,8.979,3,3
+9,Libero,put the yellow and white mug in the microwave and close it,2,2,1,293,,10.252,4,4
+9,Libero,put the yellow and white mug in the microwave and close it,3,3,1,277,,10.026,5,5
+9,Libero,put the yellow and white mug in the microwave and close it,4,4,1,301,,10.365,6,6
+9,Libero,put the yellow and white mug in the microwave and close it,5,5,1,244,,8.720,7,7
+9,Libero,put the yellow and white mug in the microwave and close it,6,6,1,232,,8.323,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,7,7,1,267,,9.555,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,8,8,1,276,,9.699,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,9,9,1,264,,9.527,3,3
+9,Libero,put the yellow and white mug in the microwave and close it,10,10,1,245,,8.648,4,4
+9,Libero,put the yellow and white mug in the microwave and close it,11,11,1,274,,10.015,5,5
+9,Libero,put the yellow and white mug in the microwave and close it,12,12,1,258,,9.127,6,6
+9,Libero,put the yellow and white mug in the microwave and close it,13,13,0,530,,18.409,7,7
+9,Libero,put the yellow and white mug in the microwave and close it,14,14,1,259,,9.296,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,15,15,1,322,,11.636,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,16,16,1,250,,9.032,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,17,17,1,274,,10.108,3,3
+9,Libero,put the yellow and white mug in the microwave and close it,18,18,1,296,,10.219,4,4
+9,Libero,put the yellow and white mug in the microwave and close it,19,19,1,339,,12.150,5,5
+9,Libero,put the yellow and white mug in the microwave and close it,20,20,1,271,,9.468,6,6
+9,Libero,put the yellow and white mug in the microwave and close it,21,21,1,281,,9.815,7,7
+9,Libero,put the yellow and white mug in the microwave and close it,22,22,0,530,,18.272,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,23,23,1,254,,9.118,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,24,24,1,251,,8.879,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,25,25,0,530,,19.100,3,3
+9,Libero,put the yellow and white mug in the microwave and close it,26,26,1,284,,9.915,4,4
+9,Libero,put the yellow and white mug in the microwave and close it,27,27,1,294,,10.639,5,5
+9,Libero,put the yellow and white mug in the microwave and close it,28,28,1,272,,9.601,6,6
+9,Libero,put the yellow and white mug in the microwave and close it,29,29,1,309,,10.848,7,7
+9,Libero,put the yellow and white mug in the microwave and close it,30,30,1,303,,10.932,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,31,31,1,254,,9.254,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,32,32,1,263,,9.156,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,33,33,1,269,,10.058,3,3
+9,Libero,put the yellow and white mug in the microwave and close it,34,34,1,240,,8.417,4,4
+9,Libero,put the yellow and white mug in the microwave and close it,35,35,1,243,,9.098,5,5
+9,Libero,put the yellow and white mug in the microwave and close it,36,36,1,322,,11.052,6,6
+9,Libero,put the yellow and white mug in the microwave and close it,37,37,1,274,,9.627,7,7
+9,Libero,put the yellow and white mug in the microwave and close it,38,38,1,287,,10.112,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,39,39,1,265,,9.563,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,40,40,1,281,,9.934,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,41,41,1,287,,10.502,3,3
+9,Libero,put the yellow and white mug in the microwave and close it,42,42,1,271,,9.553,4,4
+9,Libero,put the yellow and white mug in the microwave and close it,43,43,1,250,,9.355,5,5
+9,Libero,put the yellow and white mug in the microwave and close it,44,44,1,272,,9.596,6,6
+9,Libero,put the yellow and white mug in the microwave and close it,45,45,1,308,,10.753,7,7
+9,Libero,put the yellow and white mug in the microwave and close it,46,46,1,242,,8.843,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,47,47,1,238,,8.784,1,1
+9,Libero,put the yellow and white mug in the microwave and close it,48,48,1,290,,10.278,2,2
+9,Libero,put the yellow and white mug in the microwave and close it,49,49,1,269,,9.751,3,3

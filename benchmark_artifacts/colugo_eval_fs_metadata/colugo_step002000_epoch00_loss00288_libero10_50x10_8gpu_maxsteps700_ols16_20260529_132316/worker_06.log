@@ -1,0 +1,75 @@
+[2026-05-29T13:29:18] [worker 6 gpu 6] starting with 62 assignments
+[2026-05-29T13:30:16] [worker 6 gpu 6] model loaded
+[2026-05-29T13:30:18] [worker 6 gpu 6] task 0: Libero | episodes=6
+[2026-05-29T13:30:26] [worker 6 gpu 6] task=00 episode=06 success=1 steps=274 elapsed=8.1s exception=
+[2026-05-29T13:30:38] [worker 6 gpu 6] task=00 episode=14 success=1 steps=328 elapsed=8.8s exception=
+[2026-05-29T13:30:46] [worker 6 gpu 6] task=00 episode=22 success=1 steps=258 elapsed=7.4s exception=
+[2026-05-29T13:31:04] [worker 6 gpu 6] task=00 episode=30 success=0 steps=710 elapsed=17.6s exception=
+[2026-05-29T13:31:14] [worker 6 gpu 6] task=00 episode=38 success=1 steps=271 elapsed=7.9s exception=
+[2026-05-29T13:31:21] [worker 6 gpu 6] task=00 episode=46 success=1 steps=265 elapsed=7.2s exception=
+[2026-05-29T13:31:23] [worker 6 gpu 6] task 1: Libero | episodes=6
+[2026-05-29T13:31:30] [worker 6 gpu 6] task=01 episode=04 success=1 steps=250 elapsed=7.0s exception=
+[2026-05-29T13:31:37] [worker 6 gpu 6] task=01 episode=12 success=1 steps=251 elapsed=7.0s exception=
+[2026-05-29T13:31:44] [worker 6 gpu 6] task=01 episode=20 success=1 steps=250 elapsed=7.0s exception=
+[2026-05-29T13:31:51] [worker 6 gpu 6] task=01 episode=28 success=1 steps=251 elapsed=7.0s exception=
+[2026-05-29T13:31:58] [worker 6 gpu 6] task=01 episode=36 success=1 steps=259 elapsed=7.0s exception=
+[2026-05-29T13:32:05] [worker 6 gpu 6] task=01 episode=44 success=1 steps=266 elapsed=7.1s exception=
+[2026-05-29T13:32:06] [worker 6 gpu 6] task 2: Libero | episodes=6
+[2026-05-29T13:32:12] [worker 6 gpu 6] task=02 episode=02 success=1 steps=255 elapsed=6.1s exception=
+[2026-05-29T13:32:18] [worker 6 gpu 6] task=02 episode=10 success=1 steps=259 elapsed=6.2s exception=
+[2026-05-29T13:32:24] [worker 6 gpu 6] task=02 episode=18 success=1 steps=270 elapsed=6.4s exception=
+[2026-05-29T13:32:31] [worker 6 gpu 6] task=02 episode=26 success=1 steps=277 elapsed=6.4s exception=
+[2026-05-29T13:32:36] [worker 6 gpu 6] task=02 episode=34 success=1 steps=237 elapsed=5.7s exception=
+[2026-05-29T13:32:43] [worker 6 gpu 6] task=02 episode=42 success=1 steps=254 elapsed=6.0s exception=
+[2026-05-29T13:32:44] [worker 6 gpu 6] task 3: Libero | episodes=7
+[2026-05-29T13:32:50] [worker 6 gpu 6] task=03 episode=00 success=1 steps=229 elapsed=5.9s exception=
+[2026-05-29T13:32:56] [worker 6 gpu 6] task=03 episode=08 success=1 steps=219 elapsed=5.9s exception=
+[2026-05-29T13:33:02] [worker 6 gpu 6] task=03 episode=16 success=1 steps=237 elapsed=6.5s exception=
+[2026-05-29T13:33:08] [worker 6 gpu 6] task=03 episode=24 success=1 steps=225 elapsed=6.3s exception=
+[2026-05-29T13:33:15] [worker 6 gpu 6] task=03 episode=32 success=1 steps=230 elapsed=6.2s exception=
+[2026-05-29T13:33:21] [worker 6 gpu 6] task=03 episode=40 success=1 steps=229 elapsed=6.2s exception=
+[2026-05-29T13:33:28] [worker 6 gpu 6] task=03 episode=48 success=1 steps=245 elapsed=6.6s exception=
+[2026-05-29T13:33:29] [worker 6 gpu 6] task 4: Libero | episodes=6
+[2026-05-29T13:33:36] [worker 6 gpu 6] task=04 episode=06 success=1 steps=238 elapsed=6.8s exception=
+[2026-05-29T13:33:43] [worker 6 gpu 6] task=04 episode=14 success=1 steps=241 elapsed=6.7s exception=
+[2026-05-29T13:33:49] [worker 6 gpu 6] task=04 episode=22 success=1 steps=233 elapsed=6.6s exception=
+[2026-05-29T13:33:56] [worker 6 gpu 6] task=04 episode=30 success=1 steps=231 elapsed=6.4s exception=
+[2026-05-29T13:34:03] [worker 6 gpu 6] task=04 episode=38 success=1 steps=268 elapsed=7.4s exception=
+[2026-05-29T13:34:10] [worker 6 gpu 6] task=04 episode=46 success=1 steps=239 elapsed=6.7s exception=
+[2026-05-29T13:34:11] [worker 6 gpu 6] task 5: Libero | episodes=6
+[2026-05-29T13:34:16] [worker 6 gpu 6] task=05 episode=04 success=1 steps=186 elapsed=4.7s exception=
+[2026-05-29T13:34:20] [worker 6 gpu 6] task=05 episode=12 success=1 steps=169 elapsed=4.1s exception=
+[2026-05-29T13:34:25] [worker 6 gpu 6] task=05 episode=20 success=1 steps=182 elapsed=4.5s exception=
+[2026-05-29T13:34:29] [worker 6 gpu 6] task=05 episode=28 success=1 steps=166 elapsed=4.3s exception=
+[2026-05-29T13:34:33] [worker 6 gpu 6] task=05 episode=36 success=1 steps=170 elapsed=4.4s exception=
+[2026-05-29T13:34:38] [worker 6 gpu 6] task=05 episode=44 success=1 steps=181 elapsed=4.6s exception=
+[2026-05-29T13:34:39] [worker 6 gpu 6] task 6: Libero | episodes=6
+[2026-05-29T13:34:46] [worker 6 gpu 6] task=06 episode=02 success=1 steps=232 elapsed=6.1s exception=
+[2026-05-29T13:34:52] [worker 6 gpu 6] task=06 episode=10 success=1 steps=264 elapsed=6.6s exception=
+[2026-05-29T13:34:58] [worker 6 gpu 6] task=06 episode=18 success=1 steps=239 elapsed=6.3s exception=
+[2026-05-29T13:35:04] [worker 6 gpu 6] task=06 episode=26 success=1 steps=214 elapsed=5.7s exception=
+[2026-05-29T13:35:10] [worker 6 gpu 6] task=06 episode=34 success=1 steps=218 elapsed=6.0s exception=
+[2026-05-29T13:35:16] [worker 6 gpu 6] task=06 episode=42 success=1 steps=227 elapsed=6.0s exception=
+[2026-05-29T13:35:17] [worker 6 gpu 6] task 7: Libero | episodes=7
+[2026-05-29T13:35:33] [worker 6 gpu 6] task=07 episode=00 success=0 steps=710 elapsed=15.3s exception=
+[2026-05-29T13:35:39] [worker 6 gpu 6] task=07 episode=08 success=1 steps=261 elapsed=6.3s exception=
+[2026-05-29T13:35:46] [worker 6 gpu 6] task=07 episode=16 success=1 steps=263 elapsed=6.6s exception=
+[2026-05-29T13:35:52] [worker 6 gpu 6] task=07 episode=24 success=1 steps=259 elapsed=6.7s exception=
+[2026-05-29T13:35:59] [worker 6 gpu 6] task=07 episode=32 success=1 steps=251 elapsed=6.5s exception=
+[2026-05-29T13:36:05] [worker 6 gpu 6] task=07 episode=40 success=1 steps=228 elapsed=6.0s exception=
+[2026-05-29T13:36:11] [worker 6 gpu 6] task=07 episode=48 success=1 steps=244 elapsed=6.4s exception=
+[2026-05-29T13:36:12] [worker 6 gpu 6] task 8: Libero | episodes=6
+[2026-05-29T13:36:28] [worker 6 gpu 6] task=08 episode=06 success=0 steps=710 elapsed=16.0s exception=
+[2026-05-29T13:36:37] [worker 6 gpu 6] task=08 episode=14 success=1 steps=381 elapsed=9.1s exception=
+[2026-05-29T13:36:49] [worker 6 gpu 6] task=08 episode=22 success=1 steps=503 elapsed=11.5s exception=
+[2026-05-29T13:37:05] [worker 6 gpu 6] task=08 episode=30 success=0 steps=710 elapsed=15.8s exception=
+[2026-05-29T13:37:21] [worker 6 gpu 6] task=08 episode=38 success=0 steps=710 elapsed=16.1s exception=
+[2026-05-29T13:37:30] [worker 6 gpu 6] task=08 episode=46 success=1 steps=380 elapsed=8.9s exception=
+[2026-05-29T13:37:31] [worker 6 gpu 6] task 9: Libero | episodes=6
+[2026-05-29T13:37:38] [worker 6 gpu 6] task=09 episode=04 success=1 steps=260 elapsed=6.6s exception=
+[2026-05-29T13:37:54] [worker 6 gpu 6] task=09 episode=12 success=0 steps=710 elapsed=16.6s exception=
+[2026-05-29T13:38:01] [worker 6 gpu 6] task=09 episode=20 success=1 steps=252 elapsed=6.5s exception=
+[2026-05-29T13:38:08] [worker 6 gpu 6] task=09 episode=28 success=1 steps=254 elapsed=6.6s exception=
+[2026-05-29T13:38:14] [worker 6 gpu 6] task=09 episode=36 success=1 steps=259 elapsed=6.5s exception=
+[2026-05-29T13:38:21] [worker 6 gpu 6] task=09 episode=44 success=1 steps=252 elapsed=6.5s exception=
+[2026-05-29T13:38:21] [worker 6 gpu 6] finished 62 episodes

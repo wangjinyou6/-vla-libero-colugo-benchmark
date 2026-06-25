@@ -1,0 +1,114 @@
+{
+  "num_runs": 10,
+  "seeds": [
+    553091,
+    533610,
+    155670,
+    903185,
+    543675,
+    984888,
+    538167,
+    971472,
+    264464,
+    626000
+  ],
+  "total_successes": 4416,
+  "total_trials": 5000,
+  "pooled_success_rate": 0.8832,
+  "mean_success_rate": 0.8832000000000001,
+  "std_success_rate_sample": 0.011477514248883927,
+  "min_success_rate": 0.868,
+  "max_success_rate": 0.902,
+  "rows": [
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_01_seed_553091",
+      "seed": 553091,
+      "successes": 442,
+      "trials": 500,
+      "success_rate": 0.884,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_02_seed_533610",
+      "seed": 533610,
+      "successes": 438,
+      "trials": 500,
+      "success_rate": 0.876,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_03_seed_155670",
+      "seed": 155670,
+      "successes": 446,
+      "trials": 500,
+      "success_rate": 0.892,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_04_seed_903185",
+      "seed": 903185,
+      "successes": 450,
+      "trials": 500,
+      "success_rate": 0.9,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_05_seed_543675",
+      "seed": 543675,
+      "successes": 438,
+      "trials": 500,
+      "success_rate": 0.876,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_06_seed_984888",
+      "seed": 984888,
+      "successes": 436,
+      "trials": 500,
+      "success_rate": 0.872,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_07_seed_538167",
+      "seed": 538167,
+      "successes": 441,
+      "trials": 500,
+      "success_rate": 0.882,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_08_seed_971472",
+      "seed": 971472,
+      "successes": 451,
+      "trials": 500,
+      "success_rate": 0.902,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_09_seed_264464",
+      "seed": 264464,
+      "successes": 434,
+      "trials": 500,
+      "success_rate": 0.868,
+      "open_loop_steps": 8,
+      "max_steps": null
+    },
+    {
+      "run_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step002000_epoch00_loss00288_defaultmax_ols8_10seeds_20260529_134227/run_10_seed_626000",
+      "seed": 626000,
+      "successes": 440,
+      "trials": 500,
+      "success_rate": 0.88,
+      "open_loop_steps": 8,
+      "max_steps": null
+    }
+  ]
+}

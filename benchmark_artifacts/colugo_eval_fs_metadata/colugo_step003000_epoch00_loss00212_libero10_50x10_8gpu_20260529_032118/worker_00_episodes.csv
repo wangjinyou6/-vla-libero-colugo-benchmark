@@ -1,0 +1,64 @@
+task_id,task_name,task_description,episode_idx,init_state_idx,success,steps,exception,elapsed_s,worker_rank,gpu_id
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,0,0,0,530,,18.822,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,8,8,1,263,,10.011,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,16,16,1,257,,9.586,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,24,24,1,261,,9.871,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,32,32,1,264,,10.091,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,40,40,1,286,,10.942,0,0
+0,Libero,put both the alphabet soup and the tomato sauce in the basket,48,48,1,251,,9.731,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,6,6,1,265,,9.666,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,14,14,1,258,,9.618,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,22,22,1,240,,9.008,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,30,30,1,305,,11.243,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,38,38,1,257,,9.473,0,0
+1,Libero,put both the cream cheese box and the butter in the basket,46,46,0,530,,18.937,0,0
+2,Libero,turn on the stove and put the moka pot on it,4,4,1,248,,8.221,0,0
+2,Libero,turn on the stove and put the moka pot on it,12,12,1,235,,7.979,0,0
+2,Libero,turn on the stove and put the moka pot on it,20,20,1,284,,9.576,0,0
+2,Libero,turn on the stove and put the moka pot on it,28,28,1,257,,8.688,0,0
+2,Libero,turn on the stove and put the moka pot on it,36,36,1,254,,8.609,0,0
+2,Libero,turn on the stove and put the moka pot on it,44,44,1,291,,10.005,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,2,2,1,244,,8.765,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,10,10,1,222,,8.112,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,18,18,1,216,,7.940,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,26,26,1,207,,7.640,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,34,34,1,223,,8.028,0,0
+3,Libero,put the black bowl in the bottom drawer of the cabinet and close it,42,42,0,530,,18.026,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,0,0,1,243,,9.284,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,8,8,1,227,,8.845,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,16,16,1,236,,9.037,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,24,24,1,250,,9.526,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,32,32,1,236,,8.909,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,40,40,0,530,,18.992,0,0
+4,Libero,put the white mug on the left plate and put the yellow and white mug on the right plate,48,48,1,242,,9.259,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,6,6,1,183,,6.404,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,14,14,1,204,,7.069,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,22,22,1,169,,5.908,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,30,30,1,182,,6.387,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,38,38,1,203,,7.016,0,0
+5,Libero,pick up the book and place it in the back compartment of the caddy,46,46,1,166,,5.819,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,4,4,1,250,,9.226,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,12,12,1,213,,7.853,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,20,20,0,530,,18.904,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,28,28,0,530,,17.991,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,36,36,0,530,,18.559,0,0
+6,Libero,put the white mug on the plate and put the chocolate pudding to the right of the plate,44,44,1,233,,8.353,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,2,2,1,266,,9.737,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,10,10,1,283,,10.239,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,18,18,1,236,,8.570,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,26,26,1,267,,9.739,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,34,34,1,248,,8.726,0,0
+7,Libero,put both the alphabet soup and the cream cheese box in the basket,42,42,1,273,,9.544,0,0
+8,Libero,put both moka pots on the stove,0,0,1,389,,13.076,0,0
+8,Libero,put both moka pots on the stove,8,8,1,424,,14.474,0,0
+8,Libero,put both moka pots on the stove,16,16,1,388,,13.639,0,0
+8,Libero,put both moka pots on the stove,24,24,0,530,,17.746,0,0
+8,Libero,put both moka pots on the stove,32,32,0,530,,17.710,0,0
+8,Libero,put both moka pots on the stove,40,40,0,530,,17.717,0,0
+8,Libero,put both moka pots on the stove,48,48,0,530,,17.691,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,6,6,1,269,,9.670,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,14,14,1,251,,9.125,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,22,22,0,530,,17.915,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,30,30,1,268,,9.817,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,38,38,1,261,,9.372,0,0
+9,Libero,put the yellow and white mug in the microwave and close it,46,46,1,255,,9.496,0,0

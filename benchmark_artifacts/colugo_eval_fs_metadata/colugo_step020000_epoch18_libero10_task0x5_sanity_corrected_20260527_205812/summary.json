@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-05-27T20:58:12",
+  "ended_at": "2026-05-27T21:00:17",
+  "checkpoint": "/root/autodl-tmp/colugo_eval_cache/colugo_pretrained/checkpoints/step-020000-epoch-18-loss=0.0713.pt",
+  "stats_path": "/root/autodl-tmp/colugo_eval_cache/colugo_pretrained/dataset_statistics_libero.json",
+  "unnorm_key": "libero_10_no_noops",
+  "task_suite_name": "libero_10",
+  "num_trials_per_task": 5,
+  "task_ids": [
+    0
+  ],
+  "gpus": [
+    "0"
+  ],
+  "total_successes": 4,
+  "total_trials": 5,
+  "success_rate": 0.8,
+  "tasks": [
+    {
+      "task_id": 0,
+      "task_name": "Libero",
+      "task_description": "put both the alphabet soup and the tomato sauce in the basket",
+      "successes": 4,
+      "trials": 5,
+      "success_rate": "0.800000",
+      "mean_steps_success": "302.250",
+      "mean_steps_all": "347.800"
+    }
+  ],
+  "colugo_commit": "24a6f6abde3f54c5592f67571e8ddace731d2ba0",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "output_dir": "/root/autodl-fs/xyx_file/libero_eval/colugo_step020000_epoch18_libero10_task0x5_sanity_corrected_20260527_205812"
+}

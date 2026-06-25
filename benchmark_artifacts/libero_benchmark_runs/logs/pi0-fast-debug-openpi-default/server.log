@@ -1,0 +1,12 @@
+/root/autodl-tmp/libero_benchmark_runs/envs/openpi_eval_venv/lib/python3.11/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/root/autodl-tmp/libero_benchmark_runs/scripts/serve_openpi_policy_custom.py", line 7, in <module>
+    from openpi.policies import policy_config as _policy_config
+  File "/root/autodl-tmp/openpi/src/openpi/policies/policy_config.py", line 11, in <module>
+    from openpi.training import checkpoints as _checkpoints
+  File "/root/autodl-tmp/openpi/src/openpi/training/checkpoints.py", line 16, in <module>
+    import openpi.training.data_loader as _data_loader
+  File "/root/autodl-tmp/openpi/src/openpi/training/data_loader.py", line 10, in <module>
+    import lerobot.common.datasets.lerobot_dataset as lerobot_dataset
+ModuleNotFoundError: No module named 'lerobot.common'

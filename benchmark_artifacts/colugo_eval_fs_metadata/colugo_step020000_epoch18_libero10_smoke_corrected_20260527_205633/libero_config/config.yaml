@@ -1,0 +1,5 @@
+benchmark_root: /root/autodl-tmp/LIBERO/libero/libero
+bddl_files: /root/autodl-tmp/LIBERO/libero/libero/bddl_files
+init_states: /root/autodl-tmp/LIBERO/libero/libero/init_files
+datasets: /root/autodl-fs/xyx_file/libero_eval/colugo_step020000_epoch18_libero10_smoke_corrected_20260527_205633/unused_datasets
+assets: /root/autodl-tmp/LIBERO/libero/libero/assets

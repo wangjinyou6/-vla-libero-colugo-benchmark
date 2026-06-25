@@ -1,0 +1,5 @@
+[2026-05-27T20:14:06] [worker 0 gpu 0] starting with 1 assignments
+[2026-05-27T20:14:57] [worker 0 gpu 0] model loaded
+[2026-05-27T20:14:58] [worker 0 gpu 0] task 0: Libero | episodes=1
+[2026-05-27T20:15:01] [worker 0 gpu 0] task=00 episode=00 success=0 steps=30 elapsed=2.4s exception=
+[2026-05-27T20:15:01] [worker 0 gpu 0] finished 1 episodes

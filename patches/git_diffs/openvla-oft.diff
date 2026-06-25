@@ -1,0 +1,65 @@
+diff --git a/experiments/robot/openvla_utils.py b/experiments/robot/openvla_utils.py
+index c14c9dc..073b263 100644
+--- a/experiments/robot/openvla_utils.py
++++ b/experiments/robot/openvla_utils.py
+@@ -9,6 +9,9 @@ from datetime import datetime
+ from pathlib import Path
+ from typing import Any, Dict, List, Optional, Tuple, Union
+ 
++import fcntl
++import tempfile
++
+ import json_numpy
+ import numpy as np
+ import requests
+@@ -71,24 +74,36 @@ def update_auto_map(pretrained_checkpoint: str) -> None:
+         print(f"Warning: No config.json found at {config_path}")
+         return
+ 
+-    # Create timestamped backup
+-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+-    backup_path = os.path.join(pretrained_checkpoint, f"config.json.back.{timestamp}")
+-    shutil.copy2(config_path, backup_path)
+-    print(f"Created backup of original config at: {os.path.abspath(backup_path)}")
+-
+-    # Read and update the config
+-    with open(config_path, "r") as f:
+-        config = json.load(f)
+-
+-    config["auto_map"] = {
++    desired_auto_map = {
+         "AutoConfig": "configuration_prismatic.OpenVLAConfig",
+         "AutoModelForVision2Seq": "modeling_prismatic.OpenVLAForActionPrediction",
+     }
+ 
+-    # Write back the updated config
+-    with open(config_path, "w") as f:
+-        json.dump(config, f, indent=2)
++    lock_path = f"{config_path}.lock"
++    with open(lock_path, "w") as lock_file:
++        fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
++
++        # Re-read under lock so concurrent processes never see a partial write.
++        with open(config_path, "r") as f:
++            config = json.load(f)
++
++        if config.get("auto_map") == desired_auto_map:
++            return
++
++        # Create timestamped backup once per actual update.
++        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
++        backup_path = os.path.join(pretrained_checkpoint, f"config.json.back.{timestamp}")
++        shutil.copy2(config_path, backup_path)
++        print(f"Created backup of original config at: {os.path.abspath(backup_path)}")
++
++        config["auto_map"] = desired_auto_map
++
++        # Atomic replace keeps readers on a valid JSON file at all times.
++        with tempfile.NamedTemporaryFile("w", dir=pretrained_checkpoint, delete=False) as tmp_file:
++            json.dump(config, tmp_file, indent=2)
++            tmp_file.write("\n")
++            tmp_path = tmp_file.name
++        os.replace(tmp_path, config_path)
+ 
+     print(f"Updated config.json at: {os.path.abspath(config_path)}")
+     print("Changes made:")

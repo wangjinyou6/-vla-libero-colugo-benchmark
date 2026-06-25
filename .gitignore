@@ -1,0 +1,46 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Environments and local config
+.env
+.env.*
+.venv/
+venv/
+envs/
+wandb/
+.hf_token
+
+# Large ML artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.pkl
+*.pickle
+checkpoints/
+checkpoint/
+ckpts/
+weights/
+pretrained/
+colugo_eval_cache/
+
+# Datasets/assets/videos/tmp
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+outputs/
+runs/
+tmp/

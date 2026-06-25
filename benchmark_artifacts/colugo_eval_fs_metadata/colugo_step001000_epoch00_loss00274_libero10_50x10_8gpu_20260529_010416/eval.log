@@ -1,0 +1,84 @@
+Copying checkpoint to local disk first. This avoids 8 workers reading 31G from /autodl-fs at the same time.
+  copied 0.4/30.5 GiB
+  copied 0.8/30.5 GiB
+  copied 1.1/30.5 GiB
+  copied 1.5/30.5 GiB
+  copied 2.0/30.5 GiB
+  copied 2.9/30.5 GiB
+  copied 3.2/30.5 GiB
+  copied 3.5/30.5 GiB
+  copied 4.0/30.5 GiB
+  copied 4.4/30.5 GiB
+  copied 5.1/30.5 GiB
+  copied 6.1/30.5 GiB
+  copied 7.2/30.5 GiB
+  copied 8.2/30.5 GiB
+  copied 8.6/30.5 GiB
+  copied 9.4/30.5 GiB
+  copied 10.4/30.5 GiB
+  copied 11.2/30.5 GiB
+  copied 11.9/30.5 GiB
+  copied 13.0/30.5 GiB
+  copied 14.2/30.5 GiB
+  copied 15.4/30.5 GiB
+  copied 16.4/30.5 GiB
+  copied 17.2/30.5 GiB
+  copied 18.4/30.5 GiB
+  copied 19.0/30.5 GiB
+  copied 19.6/30.5 GiB
+  copied 20.1/30.5 GiB
+  copied 20.4/30.5 GiB
+  copied 20.9/30.5 GiB
+  copied 21.5/30.5 GiB
+  copied 22.0/30.5 GiB
+  copied 22.5/30.5 GiB
+  copied 23.0/30.5 GiB
+  copied 23.5/30.5 GiB
+  copied 23.9/30.5 GiB
+  copied 24.4/30.5 GiB
+  copied 24.8/30.5 GiB
+  copied 25.2/30.5 GiB
+  copied 25.6/30.5 GiB
+  copied 26.1/30.5 GiB
+  copied 26.6/30.5 GiB
+  copied 27.0/30.5 GiB
+  copied 27.5/30.5 GiB
+  copied 27.9/30.5 GiB
+  copied 28.2/30.5 GiB
+  copied 28.5/30.5 GiB
+  copied 29.0/30.5 GiB
+  copied 29.4/30.5 GiB
+  copied 29.8/30.5 GiB
+  copied 30.1/30.5 GiB
+  copied 30.4/30.5 GiB
+  copied 30.5/30.5 GiB
+Launching Colugo LIBERO-10 evaluation
+  checkpoint:        /root/autodl-tmp/colugo_eval_cache/colugo_step001000_epoch00_loss00274_eval/checkpoints/step-001000-epoch-00-loss=0.0274.pt -> /root/autodl-tmp/colugo_eval_cache/colugo_step001000_epoch00_loss00274_eval/checkpoints/step-001000-epoch-00-loss=0.0274.pt
+  config:            /root/autodl-tmp/colugo_eval_cache/colugo_step001000_epoch00_loss00274_eval/config.json
+  libero stats:      /root/autodl-tmp/colugo_eval_cache/colugo_step001000_epoch00_loss00274_eval/dataset_statistics_libero.json
+  output_dir:        /root/autodl-fs/xyx_file/libero_eval/colugo_step001000_epoch00_loss00274_libero10_50x10_8gpu_20260529_010416
+  gpus:              0,1,2,3,4,5,6,7
+  tasks:             libero_10 task_ids=0-9
+  rollouts/task:     50
+  save_videos:       none
+Command: /root/miniconda3/envs/colugo/bin/python -u scripts/eval_libero_colugo.py --checkpoint /root/autodl-tmp/colugo_eval_cache/colugo_step001000_epoch00_loss00274_eval/checkpoints/step-001000-epoch-00-loss=0.0274.pt --stats_path /root/autodl-tmp/colugo_eval_cache/colugo_step001000_epoch00_loss00274_eval/dataset_statistics_libero.json --unnorm_key libero_10_no_noops --colugo_root /root/autodl-tmp/Colugo --libero_root /root/autodl-tmp/LIBERO --task_suite_name libero_10 --task_ids 0-9 --num_trials_per_task 50 --gpus 0\,1\,2\,3\,4\,5\,6\,7 --output_dir /root/autodl-fs/xyx_file/libero_eval/colugo_step001000_epoch00_loss00274_libero10_50x10_8gpu_20260529_010416 --num_steps_wait 10 --env_img_res 256 --open_loop_steps 8 --seed 7 --action_model_type DiT-L --action_dim 7 --Ta 16 --save_videos none --load_stagger_seconds 60 --cpu_threads_per_worker 8
+Launching worker 0 on GPU 0: 63 episodes
+Launching worker 1 on GPU 1: 63 episodes
+Launching worker 2 on GPU 2: 63 episodes
+Launching worker 3 on GPU 3: 63 episodes
+Launching worker 4 on GPU 4: 62 episodes
+Launching worker 5 on GPU 5: 62 episodes
+Launching worker 6 on GPU 6: 62 episodes
+Launching worker 7 on GPU 7: 62 episodes
+Worker 0 on GPU 0 finished
+Worker 1 on GPU 1 finished
+Worker 2 on GPU 2 finished
+Worker 3 on GPU 3 finished
+Worker 4 on GPU 4 finished
+Worker 5 on GPU 5 finished
+Worker 6 on GPU 6 finished
+Worker 7 on GPU 7 finished
+Evaluation complete. Results: /root/autodl-fs/xyx_file/libero_eval/colugo_step001000_epoch00_loss00274_libero10_50x10_8gpu_20260529_010416
+Done. Summary: /root/autodl-fs/xyx_file/libero_eval/colugo_step001000_epoch00_loss00274_libero10_50x10_8gpu_20260529_010416/summary.json
+Per-task scores: /root/autodl-fs/xyx_file/libero_eval/colugo_step001000_epoch00_loss00274_libero10_50x10_8gpu_20260529_010416/task_scores.csv
+Per-episode results: /root/autodl-fs/xyx_file/libero_eval/colugo_step001000_epoch00_loss00274_libero10_50x10_8gpu_20260529_010416/episodes.csv

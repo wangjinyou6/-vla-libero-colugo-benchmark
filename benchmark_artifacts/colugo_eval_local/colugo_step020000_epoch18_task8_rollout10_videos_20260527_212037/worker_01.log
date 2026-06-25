@@ -1,0 +1,9 @@
+[2026-05-27T21:20:47] [worker 1 gpu 1] starting with 5 assignments
+[2026-05-27T21:21:41] [worker 1 gpu 1] model loaded
+[2026-05-27T21:21:42] [worker 1 gpu 1] task 8: Libero | episodes=5
+[2026-05-27T21:22:01] [worker 1 gpu 1] task=08 episode=01 success=0 steps=530 elapsed=18.6s exception=
+[2026-05-27T21:22:19] [worker 1 gpu 1] task=08 episode=03 success=0 steps=530 elapsed=17.7s exception=
+[2026-05-27T21:22:38] [worker 1 gpu 1] task=08 episode=05 success=1 steps=529 elapsed=18.2s exception=
+[2026-05-27T21:22:56] [worker 1 gpu 1] task=08 episode=07 success=0 steps=530 elapsed=17.7s exception=
+[2026-05-27T21:23:14] [worker 1 gpu 1] task=08 episode=09 success=0 steps=530 elapsed=17.8s exception=
+[2026-05-27T21:23:15] [worker 1 gpu 1] finished 5 episodes

@@ -1,0 +1,337 @@
+diff --git a/rynnvla-002/libero_util/Chameleon_utils.py b/rynnvla-002/libero_util/Chameleon_utils.py
+index 98696d3..8916eac 100644
+--- a/rynnvla-002/libero_util/Chameleon_utils.py
++++ b/rynnvla-002/libero_util/Chameleon_utils.py
+@@ -189,11 +189,12 @@ def get_action_Chameleon_dis(model, cur_img, task_description, item_processor, h
+     #                                     do_sample=False,
+     #                                     eos_token_id=[8710],
+     #                                 )
+-    generation_config = GenerationConfig(max_new_tokens=action_steps*12,
++    generation_config = GenerationConfig(max_new_tokens=action_steps*7+2,
+                                         max_length=model.config.max_position_embeddings,
+                                         temperature=1,
+                                         top_k=None,
+                                         do_sample=False,
++                                        pad_token_id=8710,
+                                         eos_token_id=[8710],
+                                     )
+     input_ids = torch.tensor(tokens, dtype=torch.int64, device=model.device).unsqueeze(0)
+@@ -371,6 +372,7 @@ def get_action_Chameleon_dis_awm(model, cur_img, task_description, item_processo
+                                         temperature=1,
+                                         top_k=None,
+                                         do_sample=False,
++                                        pad_token_id=8710,
+                                         eos_token_id=[8710],
+                                     )
+     if 'img_only' in his_type:
+@@ -550,6 +552,7 @@ def get_action_Chameleon_dis_awm_ck(model, cur_img, task_description, item_proce
+                                         temperature=1,
+                                         top_k=None,
+                                         do_sample=False,
++                                        pad_token_id=8710,
+                                         eos_token_id=[8710],
+                                     )
+     if 'img_only' in his_type:
+@@ -1024,6 +1027,3 @@ def get_action_Chameleon_dis_awm_ck_continous_action(model, cur_img, cur_wrist_i
+     # import pdb; pdb.set_trace()
+     
+     return dis_action
+-
+-
+-
+diff --git a/rynnvla-002/model/chameleon/modeling_chameleon.py b/rynnvla-002/model/chameleon/modeling_chameleon.py
+index 8ea7669..2d44d7c 100644
+--- a/rynnvla-002/model/chameleon/modeling_chameleon.py
++++ b/rynnvla-002/model/chameleon/modeling_chameleon.py
+@@ -26,7 +26,6 @@ import torch.utils.checkpoint
+ from transformers.activations import ACT2FN
+ from transformers.cache_utils import Cache, StaticCache
+ from transformers.modeling_attn_mask_utils import AttentionMaskConverter
+-from transformers.modeling_flash_attention_utils import _flash_attention_forward
+ from transformers.modeling_outputs import BaseModelOutputWithPast, CausalLMOutputWithPast
+ from transformers.modeling_utils import PreTrainedModel
+ from transformers.pytorch_utils import ALL_LAYERNORM_LAYERS
+@@ -40,6 +39,33 @@ from transformers.utils import (
+     replace_return_docstrings,
+ )
+ 
++try:
++    from transformers.modeling_flash_attention_utils import _flash_attention_forward
++except ImportError:
++    def _flash_attention_forward(
++        query_states,
++        key_states,
++        value_states,
++        attention_mask,
++        q_len,
++        dropout=0.0,
++        sliding_window=None,
++        use_top_left_mask=True,
++        is_causal=True,
++    ):
++        del q_len, sliding_window, use_top_left_mask
++        if attention_mask is not None:
++            causal_mask = attention_mask[:, :, :, : key_states.shape[-2]]
++            query_states = query_states + causal_mask
++        return F.scaled_dot_product_attention(
++            query_states,
++            key_states,
++            value_states,
++            attn_mask=None,
++            dropout_p=dropout,
++            is_causal=is_causal,
++        )
++
+ from .configuration_chameleon import ChameleonConfig, ChameleonVQVAEConfig
+ 
+ if is_flash_attn_2_available():
+@@ -1417,12 +1443,20 @@ class ChameleonModel(ChameleonPreTrainedModel):
+ 
+         # When output attentions is True, sdpa implementation's forward method calls the eager implementation's forward
+         if self.config._attn_implementation == "sdpa" and not using_static_cache and not output_attentions:
+-            if AttentionMaskConverter._ignore_causal_mask_sdpa(
+-                attention_mask,
+-                inputs_embeds=input_tensor,
+-                past_key_values_length=past_seen_tokens,
+-                is_training=self.training,
+-            ):
++            try:
++                ignore_causal_mask = AttentionMaskConverter._ignore_causal_mask_sdpa(
++                    attention_mask,
++                    inputs_embeds=input_tensor,
++                    past_key_values_length=past_seen_tokens,
++                    is_training=self.training,
++                )
++            except TypeError:
++                ignore_causal_mask = AttentionMaskConverter._ignore_causal_mask_sdpa(
++                    attention_mask,
++                    inputs_embeds=input_tensor,
++                    past_key_values_length=past_seen_tokens,
++                )
++            if ignore_causal_mask:
+                 return None
+ 
+         dtype, device = input_tensor.dtype, input_tensor.device
+@@ -1891,4 +1925,4 @@ class ChameleonForConditionalGeneration(ChameleonPreTrainedModel):
+         modules = [
+             *list(self.model.layers),
+         ]
+-        return modules
+\ No newline at end of file
++        return modules
+diff --git a/rynnvla-002/model/modeling_xllmx_chameleon_ck.py b/rynnvla-002/model/modeling_xllmx_chameleon_ck.py
+index 63f0a7b..2c9cebb 100644
+--- a/rynnvla-002/model/modeling_xllmx_chameleon_ck.py
++++ b/rynnvla-002/model/modeling_xllmx_chameleon_ck.py
+@@ -1,6 +1,7 @@
+ import functools
+ import logging
+ import math
++import os
+ from typing import List
+ 
+ import torch
+@@ -23,6 +24,7 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+     def __init__(self, config):
+         super().__init__(config)
+         self.init_input_ids = None
++        self.disable_generation_att_mask = False
+ 
+     def forward(self, input_ids=None, labels=None, training=False, att_mask=True, **kwargs):
+ 
+@@ -32,7 +34,7 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+                 self.init_input_ids = input_ids
+             else:
+                 self.init_input_ids = torch.cat([self.init_input_ids, input_ids], dim=-1)
+-            if not att_mask:
++            if not att_mask or self.disable_generation_att_mask:
+                 attention_mask = None
+             else:
+                 attention_mask = self.generate_att_mask_3(self.init_input_ids)
+@@ -217,6 +219,30 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+ 
+     def generate_att_mask_3(self, input_ids):
+         batch_size, seq_len = input_ids.shape
++
++        def pair_token_blocks(starts, ends):
++            blocks = []
++            end_idx = 0
++            end_values = [int(pos) for pos in ends.tolist()]
++            for start in [int(pos) for pos in starts.tolist()]:
++                while end_idx < len(end_values) and end_values[end_idx] < start:
++                    end_idx += 1
++                if end_idx < len(end_values):
++                    end = end_values[end_idx]
++                    end_idx += 1
++                else:
++                    end = seq_len - 1
++                if end >= start:
++                    blocks.append((start, end))
++            return blocks
++
++        def drop_positions_in_blocks(positions, blocks):
++            if not blocks or positions.numel() == 0:
++                return positions
++            keep = torch.ones_like(positions, dtype=torch.bool)
++            for block_start, block_end in blocks:
++                keep &= ~((positions >= block_start) & (positions <= block_end))
++            return positions[keep]
+         
+         # 创建初始的下三角矩阵作为基础注意力掩码
+         mask = torch.tril(torch.ones(seq_len, seq_len, device=self.device))
+@@ -236,39 +262,18 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+             image_starts = torch.where(image_start[batch_idx])[0]
+             image_ends = torch.where(image_end[batch_idx])[0]
+             
+-            # 如果图像块的起始和结束位置不匹配
+-            if len(image_starts) > len(image_ends):
+-                # 将当前batch的最后一个位置作为缺失的结束标记
+-                last_position = seq_len - 1
+-                image_ends = torch.cat([image_ends, torch.tensor([last_position], dtype=torch.long, device=self.device)])
+-            elif len(image_starts) < len(image_ends):
+-                image_ends = image_ends[:-1]
+-            
+-            # 确保图像块的起始和结束位置匹配
+-            if len(image_starts) != len(image_ends):
+-                raise ValueError("Mismatched image start and end tokens in batch.")
+-            
+             # 存储图像块的起始和结束位置
+-            image_blocks.append(list(zip(image_starts.cpu().numpy(), image_ends.cpu().numpy())))
++            current_image_blocks = pair_token_blocks(image_starts, image_ends)
++            image_blocks.append(current_image_blocks)
+             
+             # 找到当前batch的动作块起始和结束位置
+             action_starts = torch.where(action_start[batch_idx])[0]
+             action_ends = torch.where(action_end[batch_idx])[0]
+-            
+-            # 如果动作块的起始和结束位置不匹配
+-            if len(action_starts) > len(action_ends):
+-                # 将当前batch的最后一个位置作为缺失的结束标记
+-                last_position = seq_len - 1
+-                action_ends = torch.cat([action_ends, torch.tensor([last_position], dtype=torch.long, device=self.device)])
+-            elif len(action_starts) < len(action_ends):
+-                action_ends = action_ends[:-1]
+-            
+-            # 确保动作块的起始和结束位置匹配
+-            if len(action_starts) != len(action_ends):
+-                raise ValueError("Mismatched action start and end tokens in batch.")
++            action_starts = drop_positions_in_blocks(action_starts, current_image_blocks)
++            action_ends = drop_positions_in_blocks(action_ends, current_image_blocks)
+             
+             # 存储动作块的起始和结束位置
+-            action_blocks.append(list(zip(action_starts.cpu().numpy(), action_ends.cpu().numpy())))
++            action_blocks.append(pair_token_blocks(action_starts, action_ends))
+ 
+         # 遍历每个batch并更新mask
+         for batch_idx in range(batch_size):
+@@ -307,7 +312,7 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+         # import pdb; pdb.set_trace()
+         self.init_input_ids = None
+         res = ChameleonForConditionalGeneration.generate(
+-            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=True, training=False, return_dict_in_generate=True
++            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=False, training=False, return_dict_in_generate=True
+         )
+         dis_tokens = res['sequences'][:, input_ids.shape[1]:]
+         # import pdb; pdb.set_trace()
+@@ -321,7 +326,7 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+         #     self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=True, training=False, return_dict_in_generate=True, use_cache=True, past_key_values=past_key_values
+         # )
+         res = ChameleonForConditionalGeneration.generate(
+-            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=True, training=False, return_dict_in_generate=True
++            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=False, training=False, return_dict_in_generate=True
+         )
+         dis_tokens = res['sequences'][:, input_ids.shape[1]:]
+         # dis_tokens = res['sequences']
+@@ -330,27 +335,85 @@ class ChameleonXLLMXForConditionalGeneration_ck(ChameleonForConditionalGeneratio
+     
+     def generate_dis_ma(self, input_ids, generation_config):
+         self.init_input_ids = None
+-        res = ChameleonForConditionalGeneration.generate(
+-            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=True, training=False, return_dict_in_generate=True
+-        )
++        self.disable_generation_att_mask = os.environ.get("WORLDVLA_DISABLE_GENERATION_ATT_MASK", "1") != "0"
++        try:
++            res = ChameleonForConditionalGeneration.generate(
++                self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=False, training=False, return_dict_in_generate=True
++            )
++        finally:
++            self.disable_generation_att_mask = False
+         dis_tokens = res['sequences'][:, input_ids.shape[1]:][0]
++        if os.environ.get("WORLDVLA_DEBUG_TOKENS") == "1":
++            start_positions = torch.where(dis_tokens == 10004)[0].detach().cpu().tolist()
++            end_positions = torch.where(dis_tokens == 15004)[0].detach().cpu().tolist()
++            debug_line = (
++                "[worldvla-debug] "
++                f"input_len={input_ids.shape[1]} generated_len={dis_tokens.numel()} "
++                f"starts={start_positions[:20]} ends={end_positions[:20]} "
++                f"input_tail={input_ids[0, -24:].detach().cpu().tolist()} "
++                f"generated_head={dis_tokens[:80].detach().cpu().tolist()} "
++                f"generated_tail={dis_tokens[-40:].detach().cpu().tolist()}"
++            )
++            debug_path = os.environ.get("WORLDVLA_DEBUG_TOKEN_FILE")
++            if debug_path:
++                with open(debug_path, "a") as debug_file:
++                    debug_file.write(debug_line + "\n")
++                    debug_file.flush()
++            else:
++                print(debug_line, flush=True)
+         decoded_actions = self.decode_token_ids_to_actions(dis_tokens)
+-        
++        action_dim = 7
+         action_sequences = []
++
++        def append_action_chunks(start, end):
++            token_ids = dis_tokens[start:end]
++            valid_token_mask = (token_ids >= 10005) & (token_ids <= 10260)
++            valid_positions = torch.where(valid_token_mask)[0]
++            if valid_positions.numel() == 0:
++                return
++            token_ids = token_ids[int(valid_positions[0]):]
++            invalid_positions = torch.where((token_ids < 10005) | (token_ids > 10260))[0]
++            if invalid_positions.numel() > 0:
++                token_ids = token_ids[:int(invalid_positions[0])]
++            action_tokens = self.decode_token_ids_to_actions(token_ids)
++            usable_len = (action_tokens.shape[0] // action_dim) * action_dim
++            for chunk_start in range(0, usable_len, action_dim):
++                action_sequences.append(action_tokens[chunk_start:chunk_start + action_dim])
++
++        start_index = None
+         for i, token in enumerate(dis_tokens):
++            token = int(token)
+             if token == 10004:
++                if start_index is not None:
++                    append_action_chunks(start_index + 1, i)
+                 start_index = i
+             elif token == 15004:
+-                end_index = i
+                 if start_index is not None:
+-                    action_sequences.append(decoded_actions[start_index+1:end_index])
++                    append_action_chunks(start_index + 1, i)
+                 start_index = None
++
++        if start_index is not None:
++            append_action_chunks(start_index + 1, dis_tokens.shape[0])
++
++        if not action_sequences:
++            action_token_mask = (dis_tokens >= 10005) & (dis_tokens <= 10260)
++            action_token_positions = torch.where(action_token_mask)[0]
++            if action_token_positions.numel() > 0:
++                first_action_token = int(action_token_positions[0])
++                action_token_ids = dis_tokens[first_action_token:]
++                non_action_positions = torch.where((action_token_ids < 10005) | (action_token_ids > 10260))[0]
++                if non_action_positions.numel() > 0:
++                    action_token_ids = action_token_ids[:int(non_action_positions[0])]
++                action_tokens = self.decode_token_ids_to_actions(action_token_ids)
++                usable_len = (action_tokens.shape[0] // action_dim) * action_dim
++                for chunk_start in range(0, usable_len, action_dim):
++                    action_sequences.append(action_tokens[chunk_start:chunk_start + action_dim])
+                 
+         return action_sequences
+     
+     def generate_dis_ma_fast(self, input_ids, generation_config):
+         res = ChameleonForConditionalGeneration.generate(
+-            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=True, training=False, return_dict_in_generate=True
++            self, input_ids=input_ids, generation_config=generation_config, output_hidden_states=False, training=False, return_dict_in_generate=True
+         )
+         dis_tokens = res['sequences'][:, input_ids.shape[1]:][0]
+         

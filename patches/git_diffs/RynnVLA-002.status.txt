@@ -1,0 +1,13 @@
+# RynnVLA-002
+
+## Remote
+origin	https://github.com/alibaba-damo-academy/RynnVLA-002.git (fetch)
+origin	https://github.com/alibaba-damo-academy/RynnVLA-002.git (push)
+
+## HEAD
+e548ccc2977ba4fc06013de18192fa6245e454a4
+
+## Status
+ M rynnvla-002/libero_util/Chameleon_utils.py
+ M rynnvla-002/model/chameleon/modeling_chameleon.py
+ M rynnvla-002/model/modeling_xllmx_chameleon_ck.py

@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-05-27T19:57:52",
+  "ended_at": "2026-05-27T19:58:16",
+  "checkpoint": "/root/autodl-fs/xyx_file/colugo_pretrained/checkpoints/step-020000-epoch-18-loss=0.0713.pt",
+  "stats_path": "/root/autodl-fs/xyx_file/colugo_pretrained/dataset_statistics_libero.json",
+  "unnorm_key": "libero_10_no_noops",
+  "task_suite_name": "libero_10",
+  "num_trials_per_task": 1,
+  "task_ids": [
+    0
+  ],
+  "gpus": [
+    "0"
+  ],
+  "total_successes": 0,
+  "total_trials": 0,
+  "success_rate": 0.0,
+  "tasks": [],
+  "colugo_commit": "24a6f6abde3f54c5592f67571e8ddace731d2ba0",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "output_dir": "/root/autodl-fs/xyx_file/libero_eval/smoke_colugo_libero10_20260527_195752"
+}

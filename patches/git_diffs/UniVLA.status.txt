@@ -1,0 +1,10 @@
+# UniVLA
+
+## Remote
+origin	https://github.com/OpenDriveLab/UniVLA.git (fetch)
+origin	https://github.com/OpenDriveLab/UniVLA.git (push)
+
+## HEAD
+0ab9e9dd3074ffa14fdd1a00aa2aa84e4f8e1352
+
+## Status

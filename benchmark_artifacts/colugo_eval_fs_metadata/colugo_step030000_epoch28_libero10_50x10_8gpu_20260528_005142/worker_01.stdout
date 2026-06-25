@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 649, in <module>
+    raise SystemExit(main())
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 519, in main
+    return worker_main(args)
+  File "/root/autodl-tmp/Colugo/scripts/eval_libero_colugo.py", line 344, in worker_main
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

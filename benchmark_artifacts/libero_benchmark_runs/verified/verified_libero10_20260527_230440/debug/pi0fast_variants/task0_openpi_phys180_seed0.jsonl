@@ -1,0 +1,1 @@
+{"elapsed_sec": 44.478, "episode_idx": 0, "error": null, "global_episode_idx": 0, "model": "pi0-fast", "num_shards": 500, "num_steps": 530, "seed": 0, "shard_rank": 0, "success": false, "task_id": 0, "task_name": "put both the alphabet soup and the tomato sauce in the basket", "task_suite": "libero_10"}
