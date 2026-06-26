@@ -29,6 +29,8 @@
 
 - `interview_docs/colugo_libero_interview_prompt.md`: the prompt used to generate the interview document.
 - `interview_docs/colugo_libero_interview_doc.md`: detailed Chinese interview/defense document.
+- `interview_docs/batch_fsdp_resource_analysis.md`: batch size, FSDP and resource-estimation supplement.
+- `interview_docs/data_alignment_training_interview_doc.md`: detailed data-alignment, mixture-ratio, training-method and compute-estimation supplement.
 
 ## Patches and Status
 

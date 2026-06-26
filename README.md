@@ -28,7 +28,7 @@
 - 10 seed 复评均值约 `0.8832`，区间约 `0.868-0.902`。
 - Verified baseline rerun：OpenVLA-OFT `0.944`，WorldVLA `0.916`。
 
-详细结果见 `benchmark_artifacts/RESULTS_SUMMARY.md`，面试表述见 `interview_docs/colugo_libero_interview_doc.md`。
+详细结果见 `benchmark_artifacts/RESULTS_SUMMARY.md`，面试表述见 `interview_docs/colugo_libero_interview_doc.md`；数据处理、混合数据对齐和训练/算力细节见 `interview_docs/data_alignment_training_interview_doc.md`。
 
 ## Quick Pointers
 
